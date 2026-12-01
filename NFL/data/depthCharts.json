@@ -84,7 +84,7 @@
     "Team": "1",
     "Position": "FS",
     "First": "4431005",
-    "Second": null,
+    "Second": "4360287",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -137,9 +137,9 @@
   {
     "Team": "1",
     "Position": "PR",
-    "First": "3917914",
-    "Second": "4361409",
-    "Third": "4870612",
+    "First": "4870612",
+    "Second": "3917914",
+    "Third": "4361409",
     "Fourth": null,
     "Fifth": null
   },
@@ -147,8 +147,8 @@
     "Team": "1",
     "Position": "KR",
     "First": "4035886",
-    "Second": "3917914",
-    "Third": "4870612",
+    "Second": "4870612",
+    "Third": "3917914",
     "Fourth": "4241474",
     "Fifth": null
   },
@@ -167,9 +167,9 @@
     "First": "4426502",
     "Second": "4870612",
     "Third": "4361409",
-    "Fourth": "4431210",
+    "Fourth": "4369886",
     "Fifth": "3917914",
-    "X": "4369886"
+    "X": "4431210"
   },
   {
     "Team": "1",
@@ -220,9 +220,9 @@
     "Team": "1",
     "Position": "QB",
     "First": "4360423",
-    "Second": "4241479",
-    "Third": "14012",
-    "Fourth": "5344782",
+    "Second": "14012",
+    "Third": "5344782",
+    "Fourth": null,
     "Fifth": null
   },
   {
@@ -474,8 +474,8 @@
     "Position": "TE",
     "First": "4385690",
     "Second": "3930086",
-    "Third": "4573699",
-    "Fourth": "4688552",
+    "Third": "4688552",
+    "Fourth": "4573699",
     "Fifth": null
   },
   {
@@ -527,25 +527,25 @@
     "Team": "3",
     "Position": "WLB",
     "First": "4036261",
-    "Second": "4245655",
-    "Third": "4241611",
-    "Fourth": null,
+    "Second": "4372576",
+    "Third": "4245655",
+    "Fourth": "4241611",
     "Fifth": null
   },
   {
     "Team": "3",
     "Position": "MLB",
     "First": "3121544",
-    "Second": "4430822",
-    "Third": "4911952",
+    "Second": "4911952",
+    "Third": null,
     "Fourth": null,
     "Fifth": null
   },
   {
     "Team": "3",
     "Position": "SLB",
-    "First": "4241007",
-    "Second": "4372576",
+    "First": "4430822",
+    "Second": "4241007",
     "Third": "4429970",
     "Fourth": null,
     "Fifth": null
@@ -771,7 +771,7 @@
     "Team": "4",
     "Position": "WLB",
     "First": "4427729",
-    "Second": "4570546",
+    "Second": "4427716",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -788,7 +788,7 @@
   {
     "Team": "4",
     "Position": "SLB",
-    "First": "4427716",
+    "First": "4570546",
     "Second": "3051746",
     "Third": null,
     "Fourth": null,
@@ -797,8 +797,8 @@
   {
     "Team": "4",
     "Position": "LCB",
-    "First": "4726127",
-    "Second": "4362502",
+    "First": "4426422",
+    "Second": "4726127",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -817,7 +817,7 @@
     "Position": "FS",
     "First": "4247726",
     "Second": "4429946",
-    "Third": "4240071",
+    "Third": null,
     "Fourth": null,
     "Fifth": null
   },
@@ -825,7 +825,7 @@
     "Team": "4",
     "Position": "RCB",
     "First": "4572036",
-    "Second": null,
+    "Second": "4362502",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -833,10 +833,10 @@
   {
     "Team": "4",
     "Position": "NB",
-    "First": "4426422",
-    "Second": "4365319",
-    "Third": "3125356",
-    "Fourth": "4240434",
+    "First": "4365319",
+    "Second": "3125356",
+    "Third": "4240434",
+    "Fourth": null,
     "Fifth": null
   },
   {
@@ -899,9 +899,9 @@
     "First": "4362628",
     "Second": "5092508",
     "Third": "4239993",
-    "Fourth": "4690070",
-    "Fifth": "4384852",
-    "X": "4368003"
+    "Fourth": "4384852",
+    "Fifth": "4368003",
+    "X": "4690070"
   },
   {
     "Team": "4",
@@ -962,8 +962,8 @@
     "Position": "TE",
     "First": "3116164",
     "Second": "3127310",
-    "Third": "4700712",
-    "Fourth": "5085189",
+    "Third": "5085189",
+    "Fourth": "4700712",
     "Fifth": "4427834",
     "X": "3050481"
   },
@@ -1123,11 +1123,11 @@
   {
     "Team": "5",
     "Position": "KR",
-    "First": "4808839",
-    "Second": "4613104",
-    "Third": "5081397",
-    "Fourth": "4722893",
-    "Fifth": "4601080"
+    "First": "4601080",
+    "Second": "4808839",
+    "Third": "4613104",
+    "Fourth": "5081397",
+    "Fifth": null
   },
   {
     "Team": "5",
@@ -1196,10 +1196,10 @@
   {
     "Team": "5",
     "Position": "QB",
-    "First": "3122840",
-    "Second": "4432762",
-    "Third": "4427238",
-    "Fourth": "4431325",
+    "First": "4432762",
+    "Second": "4427238",
+    "Third": "4431325",
+    "Fourth": "3122840",
     "Fifth": null
   },
   {
@@ -1216,8 +1216,8 @@
     "Position": "RB",
     "First": "4685702",
     "Second": "5081397",
-    "Third": "4722893",
-    "Fourth": "4601080",
+    "Third": "4601080",
+    "Fourth": null,
     "Fifth": null
   },
   {
@@ -1304,9 +1304,9 @@
   {
     "Team": "6",
     "Position": "SS",
-    "First": "3929850",
-    "Second": "4241921",
-    "Third": "4043089",
+    "First": "4043089",
+    "Second": "3929850",
+    "Third": "4241921",
     "Fourth": null,
     "Fifth": null
   },
@@ -1433,8 +1433,8 @@
     "Position": "RG",
     "First": "4685263",
     "Second": "4685120",
-    "Third": "3920591",
-    "Fourth": null,
+    "Third": "4685554",
+    "Fourth": "3920591",
     "Fifth": null
   },
   {
@@ -1483,256 +1483,11 @@
     "Fifth": null
   },
   {
-    "Team": "11",
-    "Position": "LDE",
-    "First": "3843843",
-    "Second": "4566154",
-    "Third": "4708238",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "LDT",
-    "First": "4058825",
-    "Second": "4692033",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "RDT",
-    "First": "4427635",
-    "Second": "3863182",
-    "Third": "3929641",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "RDE",
-    "First": "4426473",
-    "Second": "3051911",
-    "Third": "4240896",
-    "Fourth": "4685324",
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "WLB",
-    "First": "4692638",
-    "Second": "3917142",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "MLB",
-    "First": "4870598",
-    "Second": "4587724",
-    "Third": "4601021",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "SLB",
-    "First": "5088571",
-    "Second": "4374171",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "LCB",
-    "First": "4427250",
-    "Second": "4685970",
-    "Third": "4569607",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "SS",
-    "First": "4905664",
-    "Second": "4432789",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "FS",
-    "First": "4035861",
-    "Second": "4331768",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "RCB",
-    "First": "4037361",
-    "Second": "4695991",
-    "Third": "4361196",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "NB",
-    "First": "4682909",
-    "Second": "5153072",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "PK",
-    "First": "4571557",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "P",
-    "First": "3914922",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "H",
-    "First": "3914922",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "PR",
-    "First": "4429684",
-    "Second": "4061956",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "KR",
-    "First": "4686468",
-    "Second": "4429684",
-    "Third": "4061956",
-    "Fourth": "4683151",
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "LS",
-    "First": "2566045",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "WR",
-    "First": "3051889",
-    "Second": "4061956",
-    "Third": "4360078",
-    "Fourth": "4683151",
-    "Fifth": "3929785",
-    "X": "4050373"
-  },
-  {
-    "Team": "11",
-    "Position": "LT",
-    "First": "4362580",
-    "Second": "4361979",
-    "Third": "4570577",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "LG",
-    "First": "4838270",
-    "Second": "4370363",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "C",
-    "First": "4430957",
-    "Second": "4430815",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "RG",
-    "First": "4427298",
-    "Second": "4370363",
-    "Third": "4838270",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "RT",
-    "First": "4892240",
-    "Second": "4427298",
-    "Third": "4570577",
-    "Fourth": "4361979",
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "QB",
-    "First": "4429084",
-    "Second": "4683423",
-    "Third": "4039034",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "11",
-    "Position": "TE",
-    "First": "4431459",
-    "Second": "4362523",
-    "Third": "4722908",
-    "Fourth": "2971281",
-    "Fifth": "2998565",
-    "X": "4702120"
-  },
-  {
-    "Team": "11",
-    "Position": "RB",
-    "First": "4242335",
-    "Second": "4686468",
-    "Third": "4874509",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
     "Team": "10",
     "Position": "LDE",
     "First": "3138764",
     "Second": "4870707",
-    "Third": "2982313",
+    "Third": null,
     "Fourth": null,
     "Fifth": null
   },
@@ -1767,7 +1522,7 @@
     "Team": "10",
     "Position": "WLB",
     "First": "4429834",
-    "Second": "4567403",
+    "Second": null,
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -1776,8 +1531,8 @@
     "Team": "10",
     "Position": "MLB",
     "First": "4870805",
-    "Second": "4573318",
-    "Third": null,
+    "Second": "4426698",
+    "Third": "4573318",
     "Fourth": null,
     "Fifth": null
   },
@@ -1822,7 +1577,7 @@
     "Position": "RCB",
     "First": "4429607",
     "Second": "4695280",
-    "Third": null,
+    "Third": "4431426",
     "Fourth": null,
     "Fifth": null
   },
@@ -1876,7 +1631,7 @@
     "Position": "KR",
     "First": "4431268",
     "Second": "4367567",
-    "Third": null,
+    "Third": "4431353",
     "Fourth": null,
     "Fifth": null
   },
@@ -1966,255 +1721,9 @@
     "Team": "10",
     "Position": "RB",
     "First": "3916148",
-    "Second": "4367567",
-    "Third": "4685555",
+    "Second": "4685555",
+    "Third": "4367567",
     "Fourth": "4428557",
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "LDE",
-    "First": "4373423",
-    "Second": "4429136",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "NT",
-    "First": "4820574",
-    "Second": "4240677",
-    "Third": "4259762",
-    "Fourth": "2983055",
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "RDE",
-    "First": "4361791",
-    "Second": "4887255",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "WLB",
-    "First": "4686906",
-    "Second": "4361776",
-    "Third": "4683059",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "LILB",
-    "First": "3124005",
-    "Second": "4036141",
-    "Third": "4036153",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "RILB",
-    "First": "4239947",
-    "Second": "4567406",
-    "Third": "4430438",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "SLB",
-    "First": "4361423",
-    "Second": "4683643",
-    "Third": "4685315",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "LCB",
-    "First": "4259493",
-    "Second": "4258206",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "SS",
-    "First": "4428863",
-    "Second": "4709980",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "FS",
-    "First": "4241470",
-    "Second": "4374037",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "RCB",
-    "First": "5076652",
-    "Second": "4430965",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "NB",
-    "First": "4688930",
-    "Second": "4427356",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "PK",
-    "First": "4869461",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "P",
-    "First": "4248789",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "H",
-    "First": "4248789",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "PR",
-    "First": "4430191",
-    "Second": "4701936",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "KR",
-    "First": "4430191",
-    "Second": "4259305",
-    "Third": "4431487",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "LS",
-    "First": "4422336",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "WR",
-    "First": "4248528",
-    "Second": "4430191",
-    "Third": "4362249",
-    "Fourth": "4701936",
-    "Fifth": "4259305",
-    "X": "4635009"
-  },
-  {
-    "Team": "9",
-    "Position": "LT",
-    "First": "3821571",
-    "Second": "2312707",
-    "Third": "4240090",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "LG",
-    "First": "2512477",
-    "Second": "4242390",
-    "Third": "4569661",
-    "Fourth": "4360887",
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "C",
-    "First": "4426411",
-    "Second": "2312707",
-    "Third": "4569661",
-    "Fourth": "4428037",
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "RG",
-    "First": "14931",
-    "Second": "4361904",
-    "Third": "2512477",
-    "Fourth": "4240090",
-    "Fifth": "4360887",
-    "X": "4428037"
-  },
-  {
-    "Team": "9",
-    "Position": "RT",
-    "First": "4873706",
-    "Second": "4240090",
-    "Third": "4361904",
-    "Fourth": "4240435",
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "QB",
-    "First": "4036378",
-    "Second": "14163",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "9",
-    "Position": "TE",
-    "First": "4572680",
-    "Second": "4431346",
-    "Third": "3054212",
-    "Fourth": "4428085",
-    "Fifth": "4360086",
-    "X": "4361027"
-  },
-  {
-    "Team": "9",
-    "Position": "RB",
-    "First": "4047365",
-    "Second": "4819231",
-    "Third": "4429023",
-    "Fourth": "3149687",
     "Fifth": null
   },
   {
@@ -2238,8 +1747,8 @@
   {
     "Team": "7",
     "Position": "RDE",
-    "First": "4039064",
-    "Second": "4683535",
+    "First": "4683535",
+    "Second": "4039064",
     "Third": "4066109",
     "Fourth": null,
     "Fifth": null
@@ -2365,8 +1874,8 @@
     "Team": "7",
     "Position": "KR",
     "First": "4686472",
-    "Second": "4568490",
-    "Third": "4362748",
+    "Second": "4362748",
+    "Third": "4568490",
     "Fourth": null,
     "Fifth": null
   },
@@ -2715,6 +2224,252 @@
     "Fifth": null
   },
   {
+    "Team": "9",
+    "Position": "LDE",
+    "First": "4373423",
+    "Second": "4429136",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "NT",
+    "First": "4820574",
+    "Second": "4240677",
+    "Third": "4259762",
+    "Fourth": "2983055",
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "RDE",
+    "First": "4361791",
+    "Second": "4887255",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "WLB",
+    "First": "4686906",
+    "Second": "4361776",
+    "Third": "4683059",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "LILB",
+    "First": "3124005",
+    "Second": "4036141",
+    "Third": "4036153",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "RILB",
+    "First": "4239947",
+    "Second": "4567406",
+    "Third": "4430438",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "SLB",
+    "First": "4361423",
+    "Second": "4683643",
+    "Third": "4685315",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "LCB",
+    "First": "4259493",
+    "Second": "4258206",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "SS",
+    "First": "4428863",
+    "Second": "4709980",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "FS",
+    "First": "4241470",
+    "Second": "4374037",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "RCB",
+    "First": "5076652",
+    "Second": "4430965",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "NB",
+    "First": "4688930",
+    "Second": "4427356",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "PK",
+    "First": "4869461",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "P",
+    "First": "4248789",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "H",
+    "First": "4248789",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "PR",
+    "First": "4430191",
+    "Second": "4701936",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "KR",
+    "First": "4430191",
+    "Second": "4259305",
+    "Third": "4431487",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "LS",
+    "First": "4422336",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "WR",
+    "First": "4248528",
+    "Second": "4259305",
+    "Third": "4362249",
+    "Fourth": "4701936",
+    "Fifth": "4635009",
+    "X": "4430191"
+  },
+  {
+    "Team": "9",
+    "Position": "LT",
+    "First": "3821571",
+    "Second": "2312707",
+    "Third": "4240090",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "LG",
+    "First": "2512477",
+    "Second": "4242390",
+    "Third": "4569661",
+    "Fourth": "4360887",
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "C",
+    "First": "4426411",
+    "Second": "2312707",
+    "Third": "4569661",
+    "Fourth": "4428037",
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "RG",
+    "First": "14931",
+    "Second": "4242390",
+    "Third": "4361904",
+    "Fourth": "4240090",
+    "Fifth": "2512477",
+    "X": "4428037"
+  },
+  {
+    "Team": "9",
+    "Position": "RT",
+    "First": "4873706",
+    "Second": "4240090",
+    "Third": "4361904",
+    "Fourth": "4240435",
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "QB",
+    "First": "4036378",
+    "Second": "14163",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "9",
+    "Position": "TE",
+    "First": "4572680",
+    "Second": "4431346",
+    "Third": "3054212",
+    "Fourth": "4428085",
+    "Fifth": "4360086",
+    "X": "4361027"
+  },
+  {
+    "Team": "9",
+    "Position": "RB",
+    "First": "4047365",
+    "Second": "4819231",
+    "Third": "3149687",
+    "Fourth": "4429023",
+    "Fifth": null
+  },
+  {
     "Team": "12",
     "Position": "LDE",
     "First": "4426659",
@@ -2825,8 +2580,8 @@
   {
     "Team": "12",
     "Position": "PK",
-    "First": "3055899",
-    "Second": null,
+    "First": "15683",
+    "Second": "3055899",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -2891,9 +2646,9 @@
     "Position": "LT",
     "First": "4566190",
     "Second": "4043041",
-    "Third": "4602984",
-    "Fourth": "4569659",
-    "Fifth": null
+    "Third": "3915106",
+    "Fourth": "4602984",
+    "Fifth": "4569659"
   },
   {
     "Team": "12",
@@ -2918,7 +2673,7 @@
     "Position": "RG",
     "First": "4242459",
     "Second": "4367645",
-    "Third": "4043039",
+    "Third": "4373280",
     "Fourth": "4370876",
     "Fifth": null
   },
@@ -2968,6 +2723,251 @@
     "Fifth": null
   },
   {
+    "Team": "11",
+    "Position": "LDE",
+    "First": "3843843",
+    "Second": "4566154",
+    "Third": "4708238",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "LDT",
+    "First": "4058825",
+    "Second": "4692033",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "RDT",
+    "First": "4427635",
+    "Second": "3863182",
+    "Third": "3929641",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "RDE",
+    "First": "4426473",
+    "Second": "3051911",
+    "Third": "4240896",
+    "Fourth": "4685324",
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "WLB",
+    "First": "4374171",
+    "Second": "4692638",
+    "Third": "3917142",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "MLB",
+    "First": "4870598",
+    "Second": "4601021",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "SLB",
+    "First": "5088571",
+    "Second": "4587724",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "LCB",
+    "First": "4427250",
+    "Second": "4695991",
+    "Third": "4569607",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "SS",
+    "First": "4905664",
+    "Second": "4432789",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "FS",
+    "First": "4035861",
+    "Second": "4331768",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "RCB",
+    "First": "4037361",
+    "Second": "4361196",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "NB",
+    "First": "4682909",
+    "Second": "5153072",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "PK",
+    "First": "4571557",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "P",
+    "First": "3914922",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "H",
+    "First": "3914922",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "PR",
+    "First": "4429684",
+    "Second": "4061956",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "KR",
+    "First": "4686468",
+    "Second": "4429684",
+    "Third": "4061956",
+    "Fourth": "4683151",
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "LS",
+    "First": "2566045",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "WR",
+    "First": "3051889",
+    "Second": "4061956",
+    "Third": "4360078",
+    "Fourth": "4429684",
+    "Fifth": "4050373",
+    "X": "3929785"
+  },
+  {
+    "Team": "11",
+    "Position": "LT",
+    "First": "4362580",
+    "Second": "4361979",
+    "Third": "4570577",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "LG",
+    "First": "4838270",
+    "Second": "4370363",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "C",
+    "First": "4430957",
+    "Second": "4430815",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "RG",
+    "First": "4427298",
+    "Second": "4370363",
+    "Third": "4838270",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "RT",
+    "First": "4892240",
+    "Second": "4361979",
+    "Third": "4427298",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "QB",
+    "First": "4429084",
+    "Second": "4683423",
+    "Third": "4039034",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "11",
+    "Position": "TE",
+    "First": "4431459",
+    "Second": "4362523",
+    "Third": "4722908",
+    "Fourth": "2971281",
+    "Fifth": "2998565",
+    "X": "4702120"
+  },
+  {
+    "Team": "11",
+    "Position": "RB",
+    "First": "4242335",
+    "Second": "4686468",
+    "Third": "4874509",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
     "Team": "13",
     "Position": "LDE",
     "First": "3045172",
@@ -2980,9 +2980,9 @@
     "Team": "13",
     "Position": "NT",
     "First": "2972342",
-    "Second": "4431414",
+    "Second": "4034530",
     "Third": "4430896",
-    "Fourth": null,
+    "Fourth": "4431414",
     "Fifth": null
   },
   {
@@ -3134,10 +3134,10 @@
     "Position": "WR",
     "First": "4428718",
     "Second": "4401805",
-    "Third": "5150247",
-    "Fourth": "4382466",
-    "Fifth": "4241983",
-    "X": "4432775"
+    "Third": "4382466",
+    "Fourth": "4432775",
+    "Fifth": "4603186",
+    "X": "5150247"
   },
   {
     "Team": "13",
@@ -3161,8 +3161,8 @@
     "Team": "13",
     "Position": "C",
     "First": "4360499",
-    "Second": "4875295",
-    "Third": "4431623",
+    "Second": "4431623",
+    "Third": null,
     "Fourth": null,
     "Fifth": null
   },
@@ -3199,7 +3199,7 @@
     "First": "4432665",
     "Second": "4429086",
     "Third": "4045305",
-    "Fourth": null,
+    "Fourth": "5155825",
     "Fifth": null
   },
   {
@@ -3223,9 +3223,9 @@
   {
     "Team": "14",
     "Position": "LDE",
-    "First": "4362245",
-    "Second": "4240123",
-    "Third": "4250621",
+    "First": "4250621",
+    "Second": "4362245",
+    "Third": "4240123",
     "Fourth": null,
     "Fifth": null
   },
@@ -3359,19 +3359,19 @@
     "Team": "14",
     "Position": "PR",
     "First": "4386544",
-    "Second": "4569382",
-    "Third": null,
+    "Second": "4431342",
+    "Third": "4569382",
     "Fourth": null,
     "Fifth": null
   },
   {
     "Team": "14",
     "Position": "KR",
-    "First": "4386544",
-    "Second": "4243003",
-    "Third": "5082269",
-    "Fourth": "4569382",
-    "Fifth": null
+    "First": "4243003",
+    "Second": "4386544",
+    "Third": "4431342",
+    "Fourth": "5082269",
+    "Fifth": "4569382"
   },
   {
     "Team": "14",
@@ -3386,11 +3386,11 @@
     "Team": "14",
     "Position": "WR",
     "First": "4710855",
-    "Second": "4386544",
-    "Third": "4426515",
+    "Second": "4360797",
+    "Third": "4569382",
     "Fourth": "4605951",
-    "Fifth": "16800",
-    "X": "4569382"
+    "Fifth": "4431342",
+    "X": "16800"
   },
   {
     "Team": "14",
@@ -3405,9 +3405,9 @@
     "Team": "14",
     "Position": "LG",
     "First": "4362474",
-    "Second": "4567175",
-    "Third": "3912189",
-    "Fourth": null,
+    "Second": "4360859",
+    "Third": "4567175",
+    "Fourth": "3912189",
     "Fifth": null
   },
   {
@@ -3451,17 +3451,271 @@
     "Position": "TE",
     "First": "2573401",
     "Second": "4242557",
-    "Third": "4426553",
-    "Fourth": "4833029",
-    "Fifth": "4570037"
+    "Third": "4833029",
+    "Fourth": "4034862",
+    "Fifth": "4426553",
+    "X": "4570037"
   },
   {
     "Team": "14",
     "Position": "RB",
-    "First": "4430737",
-    "Second": "4429096",
+    "First": "4429096",
+    "Second": "4430737",
     "Third": "4243003",
     "Fourth": "5082269",
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "LDE",
+    "First": "4431586",
+    "Second": "4259547",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "LDT",
+    "First": "4712462",
+    "Second": "4837188",
+    "Third": "4698109",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "RDT",
+    "First": "4894654",
+    "Second": "4569448",
+    "Third": "3057956",
+    "Fourth": "4683276",
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "RDE",
+    "First": "4046528",
+    "Second": "4433974",
+    "Third": "4569016",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "WLB",
+    "First": "4043130",
+    "Second": "3859006",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "MLB",
+    "First": "4566094",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "SLB",
+    "First": "4259804",
+    "Second": "4685637",
+    "Third": "4879212",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "LCB",
+    "First": "4432730",
+    "Second": "4036660",
+    "Third": "4567225",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "SS",
+    "First": "4431664",
+    "Second": "3932335",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "FS",
+    "First": "4880346",
+    "Second": "4880273",
+    "Third": "4872841",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "RCB",
+    "First": "4360488",
+    "Second": "4875079",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "NB",
+    "First": "4869579",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "PK",
+    "First": "3051909",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "P",
+    "First": "2977680",
+    "Second": "4876013",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "H",
+    "First": "2977680",
+    "Second": "4876013",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "PR",
+    "First": "4685307",
+    "Second": "4569603",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "KR",
+    "First": "4682745",
+    "Second": "4685307",
+    "Third": "4569603",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "LS",
+    "First": "4034729",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "WR",
+    "First": "4869645",
+    "Second": "4249417",
+    "Third": "4869961",
+    "Fourth": "4430681",
+    "Fifth": "4685307",
+    "X": "4569603"
+  },
+  {
+    "Team": "15",
+    "Position": "LT",
+    "First": "4567493",
+    "Second": "5144457",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "LG",
+    "First": "4870976",
+    "Second": "4373474",
+    "Third": "4426446",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "C",
+    "First": "4040537",
+    "Second": "4362064",
+    "Third": "4373474",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "RG",
+    "First": "4819257",
+    "Second": "4373474",
+    "Third": "4362135",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "RT",
+    "First": "4271632",
+    "Second": "5144457",
+    "Third": "4426446",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "QB",
+    "First": "4433971",
+    "Second": "4429435",
+    "Third": "4242512",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "TE",
+    "First": "4367209",
+    "Second": "4880236",
+    "Third": "4714379",
+    "Fourth": "4912052",
+    "Fifth": "4361438"
+  },
+  {
+    "Team": "15",
+    "Position": "RB",
+    "First": "4711533",
+    "Second": "4682745",
+    "Third": "4685246",
+    "Fourth": "4429160",
+    "Fifth": null
+  },
+  {
+    "Team": "15",
+    "Position": "FB",
+    "First": "4685116",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
     "Fifth": null
   },
   {
@@ -3630,11 +3884,11 @@
     "Team": "16",
     "Position": "WR",
     "First": "4262921",
-    "Second": "4565185",
+    "Second": "4430656",
     "Third": "4429205",
-    "Fourth": "4430656",
-    "Fifth": "3886598",
-    "X": "4360637"
+    "Fourth": "4360637",
+    "Fifth": "4565185",
+    "X": "4241983"
   },
   {
     "Team": "16",
@@ -3694,8 +3948,8 @@
     "Team": "16",
     "Position": "TE",
     "First": "4036133",
-    "Second": "4708049",
-    "Third": "4433959",
+    "Second": "4433959",
+    "Third": "4708049",
     "Fourth": "3921690",
     "Fifth": null
   },
@@ -3716,756 +3970,6 @@
     "Third": null,
     "Fourth": null,
     "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "LDE",
-    "First": "4431586",
-    "Second": "4259547",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "LDT",
-    "First": "4712462",
-    "Second": "4569448",
-    "Third": "4837188",
-    "Fourth": "4698109",
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "RDT",
-    "First": "4894654",
-    "Second": "3057956",
-    "Third": "4683276",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "RDE",
-    "First": "4046528",
-    "Second": "4433974",
-    "Third": "4569016",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "WLB",
-    "First": "4043130",
-    "Second": "3859006",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "MLB",
-    "First": "4566094",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "SLB",
-    "First": "4259804",
-    "Second": "4685637",
-    "Third": "4879212",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "LCB",
-    "First": "4432730",
-    "Second": "4036660",
-    "Third": "4567225",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "SS",
-    "First": "4431664",
-    "Second": "3932335",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "FS",
-    "First": "4880346",
-    "Second": "4880273",
-    "Third": "4872841",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "RCB",
-    "First": "4360488",
-    "Second": "4875079",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "NB",
-    "First": "4869579",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "PK",
-    "First": "3051909",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "P",
-    "First": "2977680",
-    "Second": "4876013",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "H",
-    "First": "2977680",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "PR",
-    "First": "4569603",
-    "Second": "4685307",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "KR",
-    "First": "4682745",
-    "Second": "4569603",
-    "Third": "4685307",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "LS",
-    "First": "4034729",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "WR",
-    "First": "4569603",
-    "Second": "4685307",
-    "Third": "4869645",
-    "Fourth": "4249417",
-    "Fifth": "4869961",
-    "X": "4430681"
-  },
-  {
-    "Team": "15",
-    "Position": "LT",
-    "First": "4567493",
-    "Second": "5144457",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "LG",
-    "First": "4870976",
-    "Second": "4373474",
-    "Third": "4426446",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "C",
-    "First": "4040537",
-    "Second": "4362064",
-    "Third": "4373474",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "RG",
-    "First": "4819257",
-    "Second": "4373474",
-    "Third": "4362135",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "RT",
-    "First": "4271632",
-    "Second": "5144457",
-    "Third": "4426446",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "QB",
-    "First": "4433971",
-    "Second": "4429435",
-    "Third": "4242512",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "TE",
-    "First": "4367209",
-    "Second": "4880236",
-    "Third": "4714379",
-    "Fourth": "4912052",
-    "Fifth": "4361438"
-  },
-  {
-    "Team": "15",
-    "Position": "RB",
-    "First": "4711533",
-    "Second": "4682745",
-    "Third": "4685246",
-    "Fourth": "4429160",
-    "Fifth": null
-  },
-  {
-    "Team": "15",
-    "Position": "FB",
-    "First": "4685116",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "LDE",
-    "First": "4372030",
-    "Second": "16910",
-    "Third": "4431598",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "NT",
-    "First": "4240042",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "RDE",
-    "First": "4239699",
-    "Second": "4611993",
-    "Third": "16910",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "WLB",
-    "First": "4688432",
-    "Second": "3122793",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "LILB",
-    "First": "4245273",
-    "Second": "4428072",
-    "Third": "5085407",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "RILB",
-    "First": "3129446",
-    "Second": "4890074",
-    "Third": "4912116",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "SLB",
-    "First": "3915525",
-    "Second": "4837244",
-    "Third": "4698181",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "LCB",
-    "First": "3916923",
-    "Second": "4368113",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "SS",
-    "First": "4428930",
-    "Second": "4432758",
-    "Third": "4428232",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "FS",
-    "First": "2574056",
-    "Second": "4244310",
-    "Third": "4047941",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "RCB",
-    "First": "4686772",
-    "Second": "4688779",
-    "Third": "4606666",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "NB",
-    "First": "4241720",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "PK",
-    "First": "4569923",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "P",
-    "First": "4035685",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "H",
-    "First": "4035685",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "PR",
-    "First": "4241720",
-    "Second": "4695193",
-    "Third": "4427095",
-    "Fourth": "4361432",
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "KR",
-    "First": "4613202",
-    "Second": "4431431",
-    "Third": "4698253",
-    "Fourth": "4688779",
-    "Fifth": "4432710"
-  },
-  {
-    "Team": "17",
-    "Position": "LS",
-    "First": "4695254",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "WR",
-    "First": "4047646",
-    "Second": "4695193",
-    "Third": "2991662",
-    "Fourth": "4613202",
-    "Fifth": "4427095",
-    "X": "4361432"
-  },
-  {
-    "Team": "17",
-    "Position": "LT",
-    "First": "4685298",
-    "Second": "4921438",
-    "Third": "4431526",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "LG",
-    "First": "15718",
-    "Second": "4428394",
-    "Third": "4259646",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "C",
-    "First": "4599198",
-    "Second": "4362890",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "RG",
-    "First": "3055886",
-    "Second": "4362890",
-    "Third": "4046545",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "RT",
-    "First": "16771",
-    "Second": "4921438",
-    "Third": "4565293",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "QB",
-    "First": "4240391",
-    "Second": "4431465",
-    "Third": "4431452",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "TE",
-    "First": "3046439",
-    "Second": "4831959",
-    "Third": "4372026",
-    "Fourth": "4365395",
-    "Fifth": null
-  },
-  {
-    "Team": "17",
-    "Position": "RB",
-    "First": "4569173",
-    "Second": "4431431",
-    "Third": "4698253",
-    "Fourth": "4432710",
-    "Fifth": "4676889"
-  },
-  {
-    "Team": "17",
-    "Position": "FB",
-    "First": "4039505",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "LDE",
-    "First": "4685248",
-    "Second": "4362094",
-    "Third": "4574142",
-    "Fourth": "4692555",
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "LDT",
-    "First": "4612836",
-    "Second": "4039485",
-    "Third": "4428617",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "RDT",
-    "First": "4426676",
-    "Second": "3117255",
-    "Third": "4002046",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "RDE",
-    "First": "4362840",
-    "Second": "4361767",
-    "Third": "4429005",
-    "Fourth": "4240405",
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "WLB",
-    "First": "14958",
-    "Second": "3116177",
-    "Third": "4045299",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "MLB",
-    "First": "4361331",
-    "Second": "4700756",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "SLB",
-    "First": "4683815",
-    "Second": "4700136",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "LCB",
-    "First": "4685596",
-    "Second": "4570470",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "SS",
-    "First": "4426686",
-    "Second": "4692024",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "FS",
-    "First": "3925345",
-    "Second": "4837388",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "RCB",
-    "First": "4035824",
-    "Second": "5208977",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "NB",
-    "First": "4692024",
-    "Second": "5118340",
-    "Third": "4426817",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "PK",
-    "First": "3124679",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "P",
-    "First": "4427982",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "H",
-    "First": "4427982",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "PR",
-    "First": "4569371",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "KR",
-    "First": "4035537",
-    "Second": "4569371",
-    "Third": "4429105",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "LS",
-    "First": "2983155",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "WR",
-    "First": "4569618",
-    "Second": "4569371",
-    "Third": "4429105",
-    "Fourth": "4597500",
-    "Fifth": "3134353",
-    "X": "4682509"
-  },
-  {
-    "Team": "20",
-    "Position": "LT",
-    "First": "4431809",
-    "Second": "4429636",
-    "Third": "4373656",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "LG",
-    "First": "4243375",
-    "Second": "4076803",
-    "Third": "4905597",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "C",
-    "First": "4242000",
-    "Second": "4076803",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "RG",
-    "First": "4428681",
-    "Second": "4076803",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "RT",
-    "First": "4789907",
-    "Second": "3129473",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "QB",
-    "First": "15864",
-    "Second": "4685413",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "20",
-    "Position": "TE",
-    "First": "4808766",
-    "Second": "5083315",
-    "Third": "4361372",
-    "Fourth": "4241410",
-    "Fifth": "3125107"
-  },
-  {
-    "Team": "20",
-    "Position": "RB",
-    "First": "4427366",
-    "Second": "4685247",
-    "Third": "4695404",
-    "Fourth": "4035537",
-    "Fifth": "4430893"
   },
   {
     "Team": "18",
@@ -4652,8 +4156,8 @@
     "Team": "18",
     "Position": "LG",
     "First": "3917660",
-    "Second": "4040945",
-    "Third": null,
+    "Second": "4433938",
+    "Third": "4040945",
     "Fourth": null,
     "Fifth": null
   },
@@ -4706,10 +4210,263 @@
     "Team": "18",
     "Position": "RB",
     "First": "4239996",
-    "Second": "5081999",
-    "Third": "3054850",
-    "Fourth": "4569682",
+    "Second": "3054850",
+    "Third": "4569682",
+    "Fourth": "5081999",
     "Fifth": "4242431"
+  },
+  {
+    "Team": "17",
+    "Position": "LDE",
+    "First": "4372030",
+    "Second": "16910",
+    "Third": "4431598",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "NT",
+    "First": "4240042",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "RDE",
+    "First": "4239699",
+    "Second": "4611993",
+    "Third": "16910",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "WLB",
+    "First": "4688432",
+    "Second": "3122793",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "LILB",
+    "First": "4245273",
+    "Second": "4428072",
+    "Third": "5085407",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "RILB",
+    "First": "3129446",
+    "Second": "4890074",
+    "Third": "4912116",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "SLB",
+    "First": "3915525",
+    "Second": "4837244",
+    "Third": "4698181",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "LCB",
+    "First": "3916923",
+    "Second": "4368113",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "SS",
+    "First": "4428930",
+    "Second": "4432758",
+    "Third": "4428232",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "FS",
+    "First": "2574056",
+    "Second": "4244310",
+    "Third": "4047941",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "RCB",
+    "First": "4686772",
+    "Second": "4688779",
+    "Third": "4606666",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "NB",
+    "First": "4241720",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "PK",
+    "First": "4569923",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "P",
+    "First": "4035685",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "H",
+    "First": "4035685",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "PR",
+    "First": "4241720",
+    "Second": "4695193",
+    "Third": "4427095",
+    "Fourth": "4361432",
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "KR",
+    "First": "4613202",
+    "Second": "4431431",
+    "Third": "4698253",
+    "Fourth": "4688779",
+    "Fifth": "4432710"
+  },
+  {
+    "Team": "17",
+    "Position": "LS",
+    "First": "4695254",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "WR",
+    "First": "2991662",
+    "Second": "4695193",
+    "Third": "4427095",
+    "Fourth": "4361432",
+    "Fifth": "4613202",
+    "X": "4047646"
+  },
+  {
+    "Team": "17",
+    "Position": "LT",
+    "First": "4685298",
+    "Second": "4921438",
+    "Third": "4431526",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "LG",
+    "First": "4259646",
+    "Second": "15718",
+    "Third": "4428394",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "C",
+    "First": "4599198",
+    "Second": "4362890",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "RG",
+    "First": "4362890",
+    "Second": "3055886",
+    "Third": "4046545",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "RT",
+    "First": "16771",
+    "Second": "4921438",
+    "Third": "4565293",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "QB",
+    "First": "4240391",
+    "Second": "4431465",
+    "Third": "4431452",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "TE",
+    "First": "3046439",
+    "Second": "4831959",
+    "Third": "4372026",
+    "Fourth": "4365395",
+    "Fifth": null
+  },
+  {
+    "Team": "17",
+    "Position": "RB",
+    "First": "4569173",
+    "Second": "4431431",
+    "Third": "4698253",
+    "Fourth": "4432710",
+    "Fifth": "4676889"
+  },
+  {
+    "Team": "17",
+    "Position": "FB",
+    "First": "4039505",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
   },
   {
     "Team": "19",
@@ -4859,10 +4616,11 @@
     "Team": "19",
     "Position": "KR",
     "First": "4427278",
-    "Second": "4691889",
-    "Third": "4428328",
-    "Fourth": "4360516",
-    "Fifth": "3123075"
+    "Second": "4921249",
+    "Third": "4691889",
+    "Fourth": "4428328",
+    "Fifth": "4360516",
+    "X": "3123075"
   },
   {
     "Team": "19",
@@ -4941,9 +4699,9 @@
     "Team": "19",
     "Position": "TE",
     "First": "4361050",
-    "Second": "4429148",
-    "Third": "2531358",
-    "Fourth": "4590292",
+    "Second": "2531358",
+    "Third": "4590292",
+    "Fourth": "4429148",
     "Fifth": null
   },
   {
@@ -4965,509 +4723,10 @@
     "Fifth": null
   },
   {
-    "Team": "22",
-    "Position": "LDE",
-    "First": "3693166",
-    "Second": "4361272",
-    "Third": "4428996",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "LDT",
-    "First": "4040805",
-    "Second": "3051775",
-    "Third": "4240619",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "RDT",
-    "First": "4685503",
-    "Second": "3116449",
-    "Third": "4427401",
-    "Fourth": "5084514",
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "RDE",
-    "First": "4362225",
-    "Second": "4569480",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "WLB",
-    "First": "4249739",
-    "Second": "4241987",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "MLB",
-    "First": "4040983",
-    "Second": "4429071",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "SLB",
-    "First": "4244606",
-    "Second": "4709695",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "LCB",
-    "First": "4431433",
-    "Second": "4568506",
-    "Third": "4685408",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "SS",
-    "First": "3127287",
-    "Second": "4428633",
-    "Third": "4240824",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "FS",
-    "First": "4430821",
-    "Second": "5099542",
-    "Third": "3918331",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "RCB",
-    "First": "4432668",
-    "Second": "4363408",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "NB",
-    "First": "4426923",
-    "Second": "4698113",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "PK",
-    "First": "4363538",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "P",
-    "First": "4045180",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "H",
-    "First": "4045180",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "PR",
-    "First": "4039050",
-    "Second": "4360761",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "KR",
-    "First": "4039050",
-    "Second": "4698113",
-    "Third": "4870808",
-    "Fourth": "4692835",
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "LS",
-    "First": "17304",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "WR",
-    "First": "4360739",
-    "Second": "4039050",
-    "Third": "4692835",
-    "Fourth": "4699354",
-    "Fifth": "4360761",
-    "X": "3045523"
-  },
-  {
-    "Team": "22",
-    "Position": "LT",
-    "First": "4429782",
-    "Second": "4709718",
-    "Third": "4241482",
-    "Fourth": "4428991",
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "LG",
-    "First": "2978247",
-    "Second": "4567410",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "C",
-    "First": "3886633",
-    "Second": "4367199",
-    "Third": "4431214",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "RG",
-    "First": "5084939",
-    "Second": "4367199",
-    "Third": "4431214",
-    "Fourth": "4870596",
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "RT",
-    "First": "4709718",
-    "Second": "3059839",
-    "Third": "4241482",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "QB",
-    "First": "4430841",
-    "Second": "11394",
-    "Third": "5151948",
-    "Fourth": "4038524",
-    "Fifth": null
-  },
-  {
-    "Team": "22",
-    "Position": "TE",
-    "First": "4361307",
-    "Second": "4426844",
-    "Third": "4239944",
-    "Fourth": "4374045",
-    "Fifth": "4696700"
-  },
-  {
-    "Team": "22",
-    "Position": "RB",
-    "First": "4373626",
-    "Second": "4427728",
-    "Third": "4569609",
-    "Fourth": "4870808",
-    "Fifth": "3045147",
-    "X": "4429275"
-  },
-  {
-    "Team": "23",
-    "Position": "LDE",
-    "First": "4682980",
-    "Second": "4430947",
-    "Third": "4431533",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "NT",
-    "First": "4426694",
-    "Second": "3047495",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "RDE",
-    "First": "13977",
-    "Second": "5084849",
-    "Third": "4569474",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "WLB",
-    "First": "3045282",
-    "Second": "4429164",
-    "Third": "4360308",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "LILB",
-    "First": "4361652",
-    "Second": "3116689",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "RILB",
-    "First": "4242207",
-    "Second": "4429490",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "SLB",
-    "First": "4037333",
-    "Second": "4431590",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "LCB",
-    "First": "4363034",
-    "Second": "4692628",
-    "Third": "3932886",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "SS",
-    "First": "3929846",
-    "Second": "4820584",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "FS",
-    "First": "4570044",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "RCB",
-    "First": "3873935",
-    "Second": "4685327",
-    "Third": "4429743",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "NB",
-    "First": "3045373",
-    "Second": "4567979",
-    "Third": "4608004",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "PK",
-    "First": "17372",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "P",
-    "First": "3051397",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "H",
-    "First": "3051397",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "PR",
-    "First": "5081338",
-    "Second": "4685261",
-    "Third": "4608004",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "KR",
-    "First": "5081338",
-    "Second": "4428119",
-    "Third": "4685261",
-    "Fourth": "4037457",
-    "Fifth": "5081508",
-    "X": "4608004"
-  },
-  {
-    "Team": "23",
-    "Position": "LS",
-    "First": "2978524",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "WR",
-    "First": "4047650",
-    "Second": "4035656",
-    "Third": "5192448",
-    "Fourth": "4685261",
-    "Fifth": "5081338",
-    "X": "4035687"
-  },
-  {
-    "Team": "23",
-    "Position": "LT",
-    "First": "4427170",
-    "Second": "4570898",
-    "Third": "3932668",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "LG",
-    "First": "4372056",
-    "Second": "4241087",
-    "Third": "4431258",
-    "Fourth": "4368304",
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "C",
-    "First": "4429775",
-    "Second": "4035253",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "RG",
-    "First": "4241087",
-    "Second": "4372056",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "RT",
-    "First": "5150136",
-    "Second": "4570898",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "QB",
-    "First": "3116407",
-    "Second": "4429955",
-    "Third": "4714771",
-    "Fourth": "8439",
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "TE",
-    "First": "4361411",
-    "Second": "4430802",
-    "Third": "2975674",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "23",
-    "Position": "RB",
-    "First": "4569987",
-    "Second": "4038815",
-    "Third": "4428119",
-    "Fourth": "4037457",
-    "Fifth": "5081508"
-  },
-  {
-    "Team": "23",
-    "Position": "FB",
-    "First": "4693370",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
     "Team": "21",
     "Position": "LDE",
     "First": "4685759",
-    "Second": null,
+    "Second": "4429731",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -5708,10 +4967,753 @@
     "Fifth": null
   },
   {
+    "Team": "23",
+    "Position": "LDE",
+    "First": "4682980",
+    "Second": "4430947",
+    "Third": "4431533",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "NT",
+    "First": "4426694",
+    "Second": "3047495",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "RDE",
+    "First": "13977",
+    "Second": "5084849",
+    "Third": "4569474",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "WLB",
+    "First": "3045282",
+    "Second": "4431590",
+    "Third": "4360308",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "LILB",
+    "First": "4361652",
+    "Second": "3116689",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "RILB",
+    "First": "4242207",
+    "Second": "4429490",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "SLB",
+    "First": "4037333",
+    "Second": "4429164",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "LCB",
+    "First": "4685327",
+    "Second": "4363034",
+    "Third": "4692628",
+    "Fourth": "3932886",
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "SS",
+    "First": "3929846",
+    "Second": "4820584",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "FS",
+    "First": "4570044",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "RCB",
+    "First": "3873935",
+    "Second": "4429743",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "NB",
+    "First": "3045373",
+    "Second": "4567979",
+    "Third": "4608004",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "PK",
+    "First": "17372",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "P",
+    "First": "3051397",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "H",
+    "First": "3051397",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "PR",
+    "First": "5081338",
+    "Second": "4694237",
+    "Third": "4685261",
+    "Fourth": "4608004",
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "KR",
+    "First": "5081338",
+    "Second": "4694237",
+    "Third": "4428119",
+    "Fourth": "4685261",
+    "Fifth": "4037457",
+    "X": "4608004"
+  },
+  {
+    "Team": "23",
+    "Position": "LS",
+    "First": "2978524",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "WR",
+    "First": "4047650",
+    "Second": "4431492",
+    "Third": "4035656",
+    "Fourth": "4035687",
+    "Fifth": "4694237",
+    "X": "5081338"
+  },
+  {
+    "Team": "23",
+    "Position": "LT",
+    "First": "4427170",
+    "Second": "4570898",
+    "Third": "3932668",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "LG",
+    "First": "4372056",
+    "Second": "4241087",
+    "Third": "4431258",
+    "Fourth": "4368304",
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "C",
+    "First": "4429775",
+    "Second": "4035253",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "RG",
+    "First": "4241087",
+    "Second": "4372056",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "RT",
+    "First": "5150136",
+    "Second": "4570898",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "QB",
+    "First": "3116407",
+    "Second": "4429955",
+    "Third": "4714771",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "TE",
+    "First": "4361411",
+    "Second": "4430802",
+    "Third": "2975674",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "23",
+    "Position": "RB",
+    "First": "4569987",
+    "Second": "4038815",
+    "Third": "4428119",
+    "Fourth": "4037457",
+    "Fifth": "5081508"
+  },
+  {
+    "Team": "23",
+    "Position": "FB",
+    "First": "4693370",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "LDE",
+    "First": "4685248",
+    "Second": "4362094",
+    "Third": "4574142",
+    "Fourth": "4692555",
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "LDT",
+    "First": "4428617",
+    "Second": "4039485",
+    "Third": "4612836",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "RDT",
+    "First": "4426676",
+    "Second": "3117255",
+    "Third": "4002046",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "RDE",
+    "First": "4362840",
+    "Second": "4361767",
+    "Third": "4429005",
+    "Fourth": "4240405",
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "WLB",
+    "First": "14958",
+    "Second": "3116177",
+    "Third": "4045299",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "MLB",
+    "First": "4361331",
+    "Second": "4700756",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "SLB",
+    "First": "4683815",
+    "Second": "4700136",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "LCB",
+    "First": "4685596",
+    "Second": "4570470",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "SS",
+    "First": "4426686",
+    "Second": "4692024",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "FS",
+    "First": "3925345",
+    "Second": "4837388",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "RCB",
+    "First": "4035824",
+    "Second": "5208977",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "NB",
+    "First": "5118340",
+    "Second": "4692024",
+    "Third": "4426817",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "PK",
+    "First": "3124679",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "P",
+    "First": "4427982",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "H",
+    "First": "4427982",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "PR",
+    "First": "4569371",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "KR",
+    "First": "4035537",
+    "Second": "4695404",
+    "Third": "4569371",
+    "Fourth": "4429105",
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "LS",
+    "First": "2983155",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "WR",
+    "First": "4569618",
+    "Second": "4569371",
+    "Third": "4429105",
+    "Fourth": "4597500",
+    "Fifth": "3134353",
+    "X": "4682509"
+  },
+  {
+    "Team": "20",
+    "Position": "LT",
+    "First": "4431809",
+    "Second": "4429636",
+    "Third": "4373656",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "LG",
+    "First": "4243375",
+    "Second": "4076803",
+    "Third": "4905597",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "C",
+    "First": "4242000",
+    "Second": "4076803",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "RG",
+    "First": "4428681",
+    "Second": "4076803",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "RT",
+    "First": "4789907",
+    "Second": "3129473",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "QB",
+    "First": "15864",
+    "Second": "4685413",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "20",
+    "Position": "TE",
+    "First": "4808766",
+    "Second": "5083315",
+    "Third": "4361372",
+    "Fourth": "3125107",
+    "Fifth": "4241410"
+  },
+  {
+    "Team": "20",
+    "Position": "RB",
+    "First": "4427366",
+    "Second": "4685247",
+    "Third": "4695404",
+    "Fourth": "4035537",
+    "Fifth": "4430893"
+  },
+  {
+    "Team": "22",
+    "Position": "LDE",
+    "First": "3693166",
+    "Second": "4361272",
+    "Third": "4428996",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "LDT",
+    "First": "4040805",
+    "Second": "3051775",
+    "Third": "4240619",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "RDT",
+    "First": "4685503",
+    "Second": "3116449",
+    "Third": "4427401",
+    "Fourth": "5084514",
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "RDE",
+    "First": "4362225",
+    "Second": "4569480",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "WLB",
+    "First": "4249739",
+    "Second": "4241987",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "MLB",
+    "First": "4040983",
+    "Second": "4429071",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "SLB",
+    "First": "4244606",
+    "Second": "4709695",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "LCB",
+    "First": "4431433",
+    "Second": "4568506",
+    "Third": "4685408",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "SS",
+    "First": "3127287",
+    "Second": "4428633",
+    "Third": "4240824",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "FS",
+    "First": "4430821",
+    "Second": "5099542",
+    "Third": "3918331",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "RCB",
+    "First": "4432668",
+    "Second": "4363408",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "NB",
+    "First": "4426923",
+    "Second": "4698113",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "PK",
+    "First": "4363538",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "P",
+    "First": "4045180",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "H",
+    "First": "4045180",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "PR",
+    "First": "4039050",
+    "Second": "4360761",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "KR",
+    "First": "4039050",
+    "Second": "4698113",
+    "Third": "4870808",
+    "Fourth": "4692835",
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "LS",
+    "First": "17304",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "WR",
+    "First": "4360739",
+    "Second": "4869132",
+    "Third": "4692835",
+    "Fourth": "4699354",
+    "Fifth": "4360761",
+    "X": "3045523"
+  },
+  {
+    "Team": "22",
+    "Position": "LT",
+    "First": "4429782",
+    "Second": "4709718",
+    "Third": "4241482",
+    "Fourth": "4428991",
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "LG",
+    "First": "2978247",
+    "Second": "4567410",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "C",
+    "First": "3886633",
+    "Second": "4367199",
+    "Third": "4431214",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "RG",
+    "First": "5084939",
+    "Second": "4367199",
+    "Third": "4431214",
+    "Fourth": "4870596",
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "RT",
+    "First": "4709718",
+    "Second": "3059839",
+    "Third": "4241482",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "22",
+    "Position": "QB",
+    "First": "4430841",
+    "Second": "4428512",
+    "Third": "11394",
+    "Fourth": "5151948",
+    "Fifth": "4038524"
+  },
+  {
+    "Team": "22",
+    "Position": "TE",
+    "First": "4361307",
+    "Second": "4426844",
+    "Third": "4239944",
+    "Fourth": "4374045",
+    "Fifth": "4696700"
+  },
+  {
+    "Team": "22",
+    "Position": "RB",
+    "First": "4373626",
+    "Second": "4427728",
+    "Third": "4569609",
+    "Fourth": "4870808",
+    "Fifth": "3045147",
+    "X": "4429275"
+  },
+  {
     "Team": "24",
     "Position": "LDE",
     "First": "4374269",
-    "Second": "4682818",
+    "Second": null,
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -5729,7 +5731,7 @@
     "Team": "24",
     "Position": "RDE",
     "First": "4567138",
-    "Second": null,
+    "Second": "4682818",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -5774,8 +5776,8 @@
     "Team": "24",
     "Position": "LCB",
     "First": "4427404",
-    "Second": "4838693",
-    "Third": null,
+    "Second": "5082331",
+    "Third": "4838693",
     "Fourth": null,
     "Fifth": null
   },
@@ -5783,7 +5785,7 @@
     "Team": "24",
     "Position": "SS",
     "First": "16195",
-    "Second": "4360745",
+    "Second": "4429018",
     "Third": "3691739",
     "Fourth": null,
     "Fifth": null
@@ -5793,7 +5795,7 @@
     "Position": "FS",
     "First": "4243328",
     "Second": "4950551",
-    "Third": "4429018",
+    "Third": "4360745",
     "Fourth": null,
     "Fifth": null
   },
@@ -5801,8 +5803,8 @@
     "Team": "24",
     "Position": "RCB",
     "First": "3843769",
-    "Second": "4690171",
-    "Third": "4574105",
+    "Second": "4574105",
+    "Third": "4690171",
     "Fourth": null,
     "Fifth": null
   },
@@ -5874,9 +5876,9 @@
     "Position": "WR",
     "First": "4612826",
     "Second": "4362477",
-    "Third": "4429025",
+    "Third": "4686612",
     "Fourth": "4430870",
-    "Fifth": "4686612",
+    "Fifth": "4429025",
     "X": "4685553"
   },
   {
@@ -5929,8 +5931,8 @@
     "Position": "QB",
     "First": "4038941",
     "Second": "4429020",
-    "Third": "4383351",
-    "Fourth": null,
+    "Third": "3886812",
+    "Fourth": "4383351",
     "Fifth": null
   },
   {
@@ -5948,7 +5950,7 @@
     "First": "4685382",
     "Second": "4596334",
     "Third": "4430968",
-    "Fourth": null,
+    "Fourth": "4722893",
     "Fifth": null
   },
   {
@@ -5956,6 +5958,259 @@
     "Position": "FB",
     "First": "4373684",
     "Second": "3917668",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "LDE",
+    "First": "4243493",
+    "Second": "4432244",
+    "Third": "4039029",
+    "Fourth": "4569497",
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "LDT",
+    "First": "4035840",
+    "Second": "4775220",
+    "Third": "4686308",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "RDT",
+    "First": "2971282",
+    "Second": "4693371",
+    "Third": "4430835",
+    "Fourth": "4685369",
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "RDE",
+    "First": "4040605",
+    "Second": "4685623",
+    "Third": "4394894",
+    "Fourth": "4696051",
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "WLB",
+    "First": "3916903",
+    "Second": "4241807",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "MLB",
+    "First": "3138826",
+    "Second": "4573188",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "SLB",
+    "First": "5086161",
+    "Second": "3116097",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "LCB",
+    "First": "4427325",
+    "Second": "4685523",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "SS",
+    "First": "4696211",
+    "Second": "4693337",
+    "Third": "3057524",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "FS",
+    "First": "4693644",
+    "Second": "3858271",
+    "Third": "4239088",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "RCB",
+    "First": "4242488",
+    "Second": "4240542",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "NB",
+    "First": "4565200",
+    "Second": "3858271",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "PK",
+    "First": "4034949",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "P",
+    "First": "3125280",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "H",
+    "First": "3125280",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "PR",
+    "First": "4575665",
+    "Second": "4431466",
+    "Third": "3895856",
+    "Fourth": "4428209",
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "KR",
+    "First": "3126486",
+    "Second": "4685397",
+    "Third": "4575665",
+    "Fourth": "4372561",
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "LS",
+    "First": "13729",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "WR",
+    "First": "16737",
+    "Second": "4431466",
+    "Third": "4710714",
+    "Fourth": "3126486",
+    "Fifth": "3043116",
+    "X": "4428209"
+  },
+  {
+    "Team": "25",
+    "Position": "LT",
+    "First": "13241",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "LG",
+    "First": "4431523",
+    "Second": "4565779",
+    "Third": "4247590",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "C",
+    "First": "2577185",
+    "Second": "4372774",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "RG",
+    "First": "5092959",
+    "Second": "3920814",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "RT",
+    "First": "4240554",
+    "Second": "4691556",
+    "Third": "3916075",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "QB",
+    "First": "4361741",
+    "Second": "4241464",
+    "Third": "4430431",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "TE",
+    "First": "3040151",
+    "Second": "4040612",
+    "Third": "4360290",
+    "Fourth": "4259147",
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "RB",
+    "First": "3117251",
+    "Second": "4696044",
+    "Third": "4685397",
+    "Fourth": "4372561",
+    "Fifth": null
+  },
+  {
+    "Team": "25",
+    "Position": "FB",
+    "First": "16002",
+    "Second": null,
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -6190,8 +6445,8 @@
     "Team": "26",
     "Position": "TE",
     "First": "4576297",
-    "Second": "2975863",
-    "Third": "4569547",
+    "Second": "4569547",
+    "Third": "2975863",
     "Fourth": "4678006",
     "Fifth": null
   },
@@ -6209,259 +6464,6 @@
     "Position": "FB",
     "First": "4243176",
     "Second": "4691688",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "LDE",
-    "First": "4243493",
-    "Second": "4432244",
-    "Third": "4039029",
-    "Fourth": "4569497",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "LDT",
-    "First": "4035840",
-    "Second": "4775220",
-    "Third": "4686308",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "RDT",
-    "First": "2971282",
-    "Second": "4693371",
-    "Third": "4430835",
-    "Fourth": "4685369",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "RDE",
-    "First": "4040605",
-    "Second": "4685623",
-    "Third": "4394894",
-    "Fourth": "4696051",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "WLB",
-    "First": "3916903",
-    "Second": "4241807",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "MLB",
-    "First": "3138826",
-    "Second": "4426698",
-    "Third": "4573188",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "SLB",
-    "First": "5086161",
-    "Second": "3116097",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "LCB",
-    "First": "4427325",
-    "Second": "4685523",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "SS",
-    "First": "4696211",
-    "Second": "4693337",
-    "Third": "3057524",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "FS",
-    "First": "4693644",
-    "Second": "3858271",
-    "Third": "4239088",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "RCB",
-    "First": "4242488",
-    "Second": "4240542",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "NB",
-    "First": "4565200",
-    "Second": "3858271",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "PK",
-    "First": "4034949",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "P",
-    "First": "3125280",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "H",
-    "First": "3125280",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "PR",
-    "First": "4575665",
-    "Second": "4431466",
-    "Third": "3895856",
-    "Fourth": "4428209",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "KR",
-    "First": "3126486",
-    "Second": "4685397",
-    "Third": "4575665",
-    "Fourth": "4372561",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "LS",
-    "First": "13729",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "WR",
-    "First": "16737",
-    "Second": "4431466",
-    "Third": "4710714",
-    "Fourth": "3126486",
-    "Fifth": "4575665",
-    "X": "4428209"
-  },
-  {
-    "Team": "25",
-    "Position": "LT",
-    "First": "13241",
-    "Second": "4240554",
-    "Third": "4691556",
-    "Fourth": "3920814",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "LG",
-    "First": "4431523",
-    "Second": "4565779",
-    "Third": "4247590",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "C",
-    "First": "2577185",
-    "Second": "4372774",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "RG",
-    "First": "5092959",
-    "Second": "4565779",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "RT",
-    "First": "4240554",
-    "Second": "4691556",
-    "Third": "3916075",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "QB",
-    "First": "4361741",
-    "Second": "4241464",
-    "Third": "4430431",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "TE",
-    "First": "3040151",
-    "Second": "4040612",
-    "Third": "4360290",
-    "Fourth": "4259147",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "RB",
-    "First": "3117251",
-    "Second": "4696044",
-    "Third": "4685397",
-    "Fourth": "4372561",
-    "Fifth": null
-  },
-  {
-    "Team": "25",
-    "Position": "FB",
-    "First": "16002",
-    "Second": null,
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -6534,7 +6536,7 @@
     "Position": "LCB",
     "First": "4250392",
     "Second": "4602648",
-    "Third": "4890885",
+    "Third": "4248533",
     "Fourth": null,
     "Fifth": null
   },
@@ -6543,7 +6545,7 @@
     "Position": "SS",
     "First": "4428522",
     "Second": "2575164",
-    "Third": null,
+    "Third": "4566165",
     "Fourth": null,
     "Fifth": null
   },
@@ -6560,8 +6562,8 @@
     "Team": "27",
     "Position": "RCB",
     "First": "4912847",
-    "Second": "4816107",
-    "Third": "4248533",
+    "Second": "4890885",
+    "Third": "4816107",
     "Fourth": null,
     "Fifth": null
   },
@@ -6696,8 +6698,8 @@
     "Team": "27",
     "Position": "TE",
     "First": "4243331",
-    "Second": "4372505",
-    "Third": "4890373",
+    "Second": "4890373",
+    "Third": "4372505",
     "Fourth": "4034779",
     "Fifth": null
   },
@@ -6708,6 +6710,250 @@
     "Second": "4371733",
     "Third": "4430871",
     "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "LDE",
+    "First": "4035495",
+    "Second": "4602967",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "NT",
+    "First": "4431551",
+    "Second": "4372518",
+    "Third": "4687513",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "RDE",
+    "First": "4058925",
+    "Second": "4431077",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "WLB",
+    "First": "4036063",
+    "Second": "3917016",
+    "Third": "4360773",
+    "Fourth": "4833355",
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "LILB",
+    "First": "4243256",
+    "Second": "4875592",
+    "Third": "4880613",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "RILB",
+    "First": "3117253",
+    "Second": "4035232",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "SLB",
+    "First": "4242975",
+    "Second": "4429166",
+    "Third": "4714157",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "LCB",
+    "First": "4240595",
+    "Second": "5225251",
+    "Third": "4244607",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "SS",
+    "First": "4362487",
+    "Second": "4429110",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "FS",
+    "First": "4566384",
+    "Second": "3116179",
+    "Third": "4035462",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "RCB",
+    "First": "3917853",
+    "Second": "5151083",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "NB",
+    "First": "4697636",
+    "Second": "4362847",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "PK",
+    "First": "4568263",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "P",
+    "First": "15928",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "H",
+    "First": "15928",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "PR",
+    "First": "4685350",
+    "Second": "4695883",
+    "Third": "4430034",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "KR",
+    "First": "4709392",
+    "Second": "4685350",
+    "Third": "4567096",
+    "Fourth": "4430034",
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "LS",
+    "First": "11759",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "WR",
+    "First": "4685472",
+    "Second": "4360763",
+    "Third": "4695883",
+    "Fourth": "4430034",
+    "Fifth": "4567096",
+    "X": "5091739"
+  },
+  {
+    "Team": "29",
+    "Position": "LT",
+    "First": "4361429",
+    "Second": "4034962",
+    "Third": "4427132",
+    "Fourth": "4256062",
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "LG",
+    "First": "4362647",
+    "Second": "4696902",
+    "Third": "4576075",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "C",
+    "First": "4035048",
+    "Second": "4874515",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "RG",
+    "First": "3917592",
+    "Second": "4696902",
+    "Third": "4576075",
+    "Fourth": "4256062",
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "RT",
+    "First": "4870694",
+    "Second": "4034962",
+    "Third": "2973051",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "QB",
+    "First": "4685720",
+    "Second": "4240703",
+    "Third": "4428993",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "29",
+    "Position": "TE",
+    "First": "4372780",
+    "Second": "2576925",
+    "Third": "4683243",
+    "Fourth": "4034948",
+    "Fifth": "4431588"
+  },
+  {
+    "Team": "29",
+    "Position": "RB",
+    "First": "4241416",
+    "Second": "4685350",
+    "Third": "4709392",
+    "Fourth": "4678008",
     "Fifth": null
   },
   {
@@ -6949,254 +7195,10 @@
     "Team": "28",
     "Position": "RB",
     "First": "4575131",
-    "Second": "4697815",
-    "Third": "3068267",
+    "Second": "3068267",
+    "Third": "4697815",
     "Fourth": "5151317",
     "Fifth": "3127586"
-  },
-  {
-    "Team": "29",
-    "Position": "LDE",
-    "First": "4035495",
-    "Second": "4602967",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "NT",
-    "First": "4431551",
-    "Second": "4372518",
-    "Third": "4687513",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "RDE",
-    "First": "4058925",
-    "Second": "4431077",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "WLB",
-    "First": "4036063",
-    "Second": "3917016",
-    "Third": "4833355",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "LILB",
-    "First": "4243256",
-    "Second": "4875592",
-    "Third": "4880613",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "RILB",
-    "First": "3117253",
-    "Second": "4035232",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "SLB",
-    "First": "4242975",
-    "Second": "4429166",
-    "Third": "4714157",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "LCB",
-    "First": "4240595",
-    "Second": "5225251",
-    "Third": "4244607",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "SS",
-    "First": "4362487",
-    "Second": "4429110",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "FS",
-    "First": "4566384",
-    "Second": "3116179",
-    "Third": "4035462",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "RCB",
-    "First": "3917853",
-    "Second": "5151083",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "NB",
-    "First": "4697636",
-    "Second": "4362847",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "PK",
-    "First": "4568263",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "P",
-    "First": "15928",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "H",
-    "First": "15928",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "PR",
-    "First": "4685350",
-    "Second": "4695883",
-    "Third": "4430034",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "KR",
-    "First": "4709392",
-    "Second": "4685350",
-    "Third": "4567096",
-    "Fourth": "4430034",
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "LS",
-    "First": "11759",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "WR",
-    "First": "4685472",
-    "Second": "4360763",
-    "Third": "4695883",
-    "Fourth": "4430034",
-    "Fifth": "4567096",
-    "X": "5091739"
-  },
-  {
-    "Team": "29",
-    "Position": "LT",
-    "First": "4361429",
-    "Second": "4034962",
-    "Third": "4427132",
-    "Fourth": "4256062",
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "LG",
-    "First": "4362647",
-    "Second": "4696902",
-    "Third": "4576075",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "C",
-    "First": "4035048",
-    "Second": "4874515",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "RG",
-    "First": "3917592",
-    "Second": "4696902",
-    "Third": "4576075",
-    "Fourth": "4256062",
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "RT",
-    "First": "4870694",
-    "Second": "4034962",
-    "Third": "2973051",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "QB",
-    "First": "4685720",
-    "Second": "4240703",
-    "Third": "4428993",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "29",
-    "Position": "TE",
-    "First": "4372780",
-    "Second": "2576925",
-    "Third": "4683243",
-    "Fourth": "4034948",
-    "Fifth": "4431588"
-  },
-  {
-    "Team": "29",
-    "Position": "RB",
-    "First": "4241416",
-    "Second": "4685350",
-    "Third": "4709392",
-    "Fourth": "4239934",
-    "Fifth": "4678008"
   },
   {
     "Team": "30",
@@ -7300,8 +7302,8 @@
   {
     "Team": "30",
     "Position": "NB",
-    "First": "4426448",
-    "Second": "3045207",
+    "First": "3045207",
+    "Second": "4426448",
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -7373,10 +7375,10 @@
   {
     "Team": "30",
     "Position": "LT",
-    "First": "4242554",
+    "First": "4035791",
     "Second": "4431463",
     "Third": "4692525",
-    "Fourth": null,
+    "Fourth": "4242554",
     "Fifth": null
   },
   {
@@ -7409,9 +7411,9 @@
   {
     "Team": "30",
     "Position": "RT",
-    "First": "4035791",
-    "Second": "4242554",
-    "Third": null,
+    "First": "4431463",
+    "Second": "4360964",
+    "Third": "3863820",
     "Fourth": null,
     "Fifth": null
   },
@@ -7440,250 +7442,6 @@
     "Second": "4362619",
     "Third": "4911851",
     "Fourth": "2576336",
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "LDE",
-    "First": "4035245",
-    "Second": "4565311",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "NT",
-    "First": "4362139",
-    "Second": "15846",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "RDE",
-    "First": "11284",
-    "Second": "3915837",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "WLB",
-    "First": "4683188",
-    "Second": "4839501",
-    "Third": "4690179",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "LILB",
-    "First": "3915189",
-    "Second": "4565350",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "RILB",
-    "First": "4430831",
-    "Second": "4698244",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "SLB",
-    "First": "3052743",
-    "Second": "4908867",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "LCB",
-    "First": "4601278",
-    "Second": "3052101",
-    "Third": "5083656",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "SS",
-    "First": "3858276",
-    "Second": "4878287",
-    "Third": "4433887",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "FS",
-    "First": "4685530",
-    "Second": "4035463",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "RCB",
-    "First": "3126356",
-    "Second": "4575483",
-    "Third": "4702918",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "NB",
-    "First": "4575517",
-    "Second": "4694334",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "PK",
-    "First": "4243371",
-    "Second": "4697745",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "P",
-    "First": "5084956",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "H",
-    "First": "5084956",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "PR",
-    "First": "4685530",
-    "Second": "4429615",
-    "Third": "5088338",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "KR",
-    "First": "4696882",
-    "Second": "4690013",
-    "Third": "4038441",
-    "Fourth": "4685526",
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "LS",
-    "First": "3915184",
-    "Second": null,
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "WR",
-    "First": "4429615",
-    "Second": "4696882",
-    "Third": "4360939",
-    "Fourth": "5088338",
-    "Fifth": "4870847"
-  },
-  {
-    "Team": "33",
-    "Position": "LT",
-    "First": "2980153",
-    "Second": "4769895",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "LG",
-    "First": "4035479",
-    "Second": "4036444",
-    "Third": null,
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "C",
-    "First": "4361178",
-    "Second": "4036444",
-    "Third": "4832793",
-    "Fourth": "3042738",
-    "Fifth": "4362845",
-    "X": "3915470"
-  },
-  {
-    "Team": "33",
-    "Position": "RG",
-    "First": "4832793",
-    "Second": "4036444",
-    "Third": "4685736",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "RT",
-    "First": "4430876",
-    "Second": "4769895",
-    "Third": "3701582",
-    "Fourth": null,
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "QB",
-    "First": "2578570",
-    "Second": "4429582",
-    "Third": "3916387",
-    "Fourth": "4035671",
-    "Fifth": "4036419"
-  },
-  {
-    "Team": "33",
-    "Position": "TE",
-    "First": "3116365",
-    "Second": "4432260",
-    "Third": "4876132",
-    "Fourth": "3052897",
-    "Fifth": null
-  },
-  {
-    "Team": "33",
-    "Position": "RB",
-    "First": "3043078",
-    "Second": "4038441",
-    "Third": "4690013",
-    "Fourth": "4685526",
     "Fifth": null
   },
   {
@@ -7726,8 +7484,8 @@
     "Team": "34",
     "Position": "WLB",
     "First": "4033812",
-    "Second": "3071353",
-    "Third": null,
+    "Second": "4241250",
+    "Third": "3071353",
     "Fourth": null,
     "Fifth": null
   },
@@ -7744,7 +7502,7 @@
     "Team": "34",
     "Position": "SLB",
     "First": "4837286",
-    "Second": "4241250",
+    "Second": null,
     "Third": null,
     "Fourth": null,
     "Fifth": null
@@ -7852,18 +7610,18 @@
     "Team": "34",
     "Position": "WR",
     "First": "4258173",
-    "Second": "4366031",
+    "Second": "4432708",
     "Third": "4877706",
     "Fourth": "4686422",
-    "Fifth": "4432708",
+    "Fifth": "4366031",
     "X": "4372716"
   },
   {
     "Team": "34",
     "Position": "LT",
     "First": "4429693",
-    "Second": "4428656",
-    "Third": null,
+    "Second": "3043109",
+    "Third": "4428656",
     "Fourth": null,
     "Fifth": null
   },
@@ -7872,8 +7630,8 @@
     "Position": "LG",
     "First": "4839498",
     "Second": "4880873",
-    "Third": "3128412",
-    "Fourth": "3045474",
+    "Third": "3045474",
+    "Fourth": "3128412",
     "Fifth": null
   },
   {
@@ -7897,8 +7655,8 @@
   {
     "Team": "34",
     "Position": "RT",
-    "First": "3043109",
-    "Second": "3121595",
+    "First": "3121595",
+    "Second": "3043109",
     "Third": "4432699",
     "Fourth": "4879242",
     "Fifth": null
@@ -7928,6 +7686,251 @@
     "Second": "4429059",
     "Third": "4362478",
     "Fourth": "4373273",
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "LDE",
+    "First": "4035245",
+    "Second": "3915837",
+    "Third": "4565311",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "NT",
+    "First": "4362139",
+    "Second": "15846",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "RDE",
+    "First": "11284",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "WLB",
+    "First": "4683188",
+    "Second": "4839501",
+    "Third": "4690179",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "LILB",
+    "First": "3915189",
+    "Second": "4565350",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "RILB",
+    "First": "4430831",
+    "Second": "4698244",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "SLB",
+    "First": "3052743",
+    "Second": "4908867",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "LCB",
+    "First": "4601278",
+    "Second": "3052101",
+    "Third": "5083656",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "SS",
+    "First": "3858276",
+    "Second": "4035463",
+    "Third": "4878287",
+    "Fourth": "4433887",
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "FS",
+    "First": "4685530",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "RCB",
+    "First": "4575483",
+    "Second": "3126356",
+    "Third": "4702918",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "NB",
+    "First": "4575517",
+    "Second": "4694334",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "PK",
+    "First": "4243371",
+    "Second": "4697745",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "P",
+    "First": "5084956",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "H",
+    "First": "5084956",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "PR",
+    "First": "4877203",
+    "Second": "5088338",
+    "Third": "4685530",
+    "Fourth": "4429615",
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "KR",
+    "First": "4696882",
+    "Second": "4690013",
+    "Third": "4038441",
+    "Fourth": "4685526",
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "LS",
+    "First": "3915184",
+    "Second": null,
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "WR",
+    "First": "4429615",
+    "Second": "4696882",
+    "Third": "4360939",
+    "Fourth": "5088338",
+    "Fifth": "4870847",
+    "X": "4877203"
+  },
+  {
+    "Team": "33",
+    "Position": "LT",
+    "First": "2980153",
+    "Second": "4769895",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "LG",
+    "First": "4035479",
+    "Second": "4685736",
+    "Third": "4036444",
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "C",
+    "First": "4361178",
+    "Second": "4036444",
+    "Third": "4832793",
+    "Fourth": "3042738",
+    "Fifth": "4362845",
+    "X": "3915470"
+  },
+  {
+    "Team": "33",
+    "Position": "RG",
+    "First": "4832793",
+    "Second": "3701582",
+    "Third": "4685736",
+    "Fourth": "4036444",
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "RT",
+    "First": "4430876",
+    "Second": "4769895",
+    "Third": null,
+    "Fourth": null,
+    "Fifth": null
+  },
+  {
+    "Team": "33",
+    "Position": "QB",
+    "First": "2578570",
+    "Second": "4429582",
+    "Third": "3916387",
+    "Fourth": "4035671",
+    "Fifth": "4036419"
+  },
+  {
+    "Team": "33",
+    "Position": "TE",
+    "First": "3116365",
+    "Second": "4432260",
+    "Third": "4876132",
+    "Fourth": "2576399",
+    "Fifth": "3052897"
+  },
+  {
+    "Team": "33",
+    "Position": "RB",
+    "First": "3043078",
+    "Second": "4038441",
+    "Third": "4690013",
+    "Fourth": "4685526",
     "Fifth": null
   }
 ]

@@ -6,6 +6,7 @@
     "9": 11,
     "10": 9,
     "11": 10,
+    "12": 8,
     "Team Name": "Minnesota Vikings"
   },
   {
@@ -15,6 +16,7 @@
     "9": 7,
     "10": 5,
     "11": 3,
+    "12": 4,
     "Team Name": "Kansas City Chiefs"
   },
   {
@@ -24,6 +26,7 @@
     "9": 1,
     "10": 1,
     "11": 1,
+    "12": 1,
     "Team Name": "San Francisco 49ers"
   },
   {
@@ -33,6 +36,7 @@
     "9": 2,
     "10": 2,
     "11": 2,
+    "12": 2,
     "Team Name": "Buffalo Bills"
   },
   {
@@ -42,6 +46,7 @@
     "9": 5,
     "10": 11,
     "11": 13,
+    "12": 11,
     "Team Name": "Pittsburgh Steelers"
   },
   {
@@ -51,6 +56,7 @@
     "9": 4,
     "10": 4,
     "11": 8,
+    "12": 6,
     "Team Name": "Cincinnati Bengals"
   },
   {
@@ -60,6 +66,7 @@
     "9": 6,
     "10": 7,
     "11": 5,
+    "12": 10,
     "Team Name": "Denver Broncos"
   },
   {
@@ -69,6 +76,7 @@
     "9": 8,
     "10": 6,
     "11": 4,
+    "12": 9,
     "Team Name": "Detroit Lions"
   },
   {
@@ -78,6 +86,7 @@
     "9": 9,
     "10": 8,
     "11": 6,
+    "12": 3,
     "Team Name": "Chicago Bears"
   },
   {
@@ -87,6 +96,7 @@
     "9": 3,
     "10": 3,
     "11": 7,
+    "12": 5,
     "Team Name": "Jacksonville Jaguars"
   },
   {
@@ -96,6 +106,7 @@
     "9": 16,
     "10": 14,
     "11": 15,
+    "12": 19,
     "Team Name": "Cleveland Browns"
   },
   {
@@ -105,6 +116,7 @@
     "9": 14,
     "10": 12,
     "11": 11,
+    "12": 17,
     "Team Name": "Seattle Seahawks"
   },
   {
@@ -114,6 +126,7 @@
     "9": 12,
     "10": 15,
     "11": 12,
+    "12": 12,
     "Team Name": "New York Giants"
   },
   {
@@ -123,6 +136,7 @@
     "9": 10,
     "10": 13,
     "11": 14,
+    "12": 18,
     "Team Name": "Green Bay Packers"
   },
   {
@@ -132,6 +146,7 @@
     "9": 15,
     "10": 18,
     "11": 20,
+    "12": 16,
     "Team Name": "New England Patriots"
   },
   {
@@ -141,6 +156,7 @@
     "9": 23,
     "10": 24,
     "11": 25,
+    "12": 26,
     "Team Name": "Baltimore Ravens"
   },
   {
@@ -150,6 +166,7 @@
     "9": 13,
     "10": 10,
     "11": 9,
+    "12": 7,
     "Team Name": "Los Angeles Rams"
   },
   {
@@ -159,6 +176,7 @@
     "9": 25,
     "10": 25,
     "11": 27,
+    "12": 27,
     "Team Name": "Atlanta Falcons"
   },
   {
@@ -168,6 +186,7 @@
     "9": 18,
     "10": 22,
     "11": 19,
+    "12": 21,
     "Team Name": "Dallas Cowboys"
   },
   {
@@ -177,6 +196,7 @@
     "9": 24,
     "10": 17,
     "11": 16,
+    "12": 13,
     "Team Name": "Carolina Panthers"
   },
   {
@@ -186,6 +206,7 @@
     "9": 20,
     "10": 21,
     "11": 21,
+    "12": 24,
     "Team Name": "Tampa Bay Buccaneers"
   },
   {
@@ -195,6 +216,7 @@
     "9": 19,
     "10": 20,
     "11": 22,
+    "12": 20,
     "Team Name": "Las Vegas Raiders"
   },
   {
@@ -204,6 +226,7 @@
     "9": 17,
     "10": 19,
     "11": 18,
+    "12": 15,
     "Team Name": "Houston Texans"
   },
   {
@@ -213,6 +236,7 @@
     "9": 27,
     "10": 28,
     "11": 23,
+    "12": 22,
     "Team Name": "New York Jets"
   },
   {
@@ -222,6 +246,7 @@
     "9": 21,
     "10": 16,
     "11": 17,
+    "12": 14,
     "Team Name": "Washington Commanders"
   },
   {
@@ -231,6 +256,7 @@
     "9": 22,
     "10": 23,
     "11": 26,
+    "12": 25,
     "Team Name": "New Orleans Saints"
   },
   {
@@ -240,6 +266,7 @@
     "9": 26,
     "10": 27,
     "11": 28,
+    "12": 29,
     "Team Name": "Arizona Cardinals"
   },
   {
@@ -249,6 +276,7 @@
     "9": 30,
     "10": 32,
     "11": 32,
+    "12": 31,
     "Team Name": "Miami Dolphins"
   },
   {
@@ -258,6 +286,7 @@
     "9": 31,
     "10": 26,
     "11": 29,
+    "12": 28,
     "Team Name": "Indianapolis Colts"
   },
   {
@@ -267,6 +296,7 @@
     "9": 29,
     "10": 29,
     "11": 24,
+    "12": 23,
     "Team Name": "Philadelphia Eagles"
   },
   {
@@ -276,6 +306,7 @@
     "9": 28,
     "10": 30,
     "11": 30,
+    "12": 30,
     "Team Name": "Tennessee Titans"
   },
   {
@@ -285,6 +316,7 @@
     "9": 32,
     "10": 31,
     "11": 31,
+    "12": 32,
     "Team Name": "Los Angeles Chargers"
   }
 ]
