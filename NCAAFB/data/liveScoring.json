@@ -16052,8 +16052,8 @@
     "Winner": null,
     "Home ML": "-550",
     "Away ML": "+410",
-    "Spread": "LIB -12.5",
-    "Over/Under": 51.5
+    "Spread": "LIB -13.5",
+    "Over/Under": 50.5
   },
   {
     "Week": "Week 14",
@@ -16068,10 +16068,10 @@
     "Home Score": "0",
     "Away Score": "0",
     "Winner": null,
-    "Home ML": "-142",
-    "Away ML": "+120",
-    "Spread": "GASO -2.5",
-    "Over/Under": 52.5
+    "Home ML": "-162",
+    "Away ML": "+136",
+    "Spread": "GASO -3",
+    "Over/Under": 51.5
   },
   {
     "Week": "Week 14",
@@ -16086,8 +16086,8 @@
     "Home Score": "0",
     "Away Score": "0",
     "Winner": null,
-    "Home ML": "-142",
-    "Away ML": "+120",
+    "Home ML": "-135",
+    "Away ML": "+114",
     "Spread": "UTAH -2.5",
     "Over/Under": 61.5
   },
@@ -16106,7 +16106,7 @@
     "Winner": null,
     "Home ML": "-800",
     "Away ML": "+550",
-    "Spread": "BOIS -16.5",
+    "Spread": "BOIS -17.5",
     "Over/Under": 57.5
   },
   {
@@ -16140,10 +16140,10 @@
     "Home Score": "0",
     "Away Score": "0",
     "Winner": null,
-    "Home ML": "-166",
-    "Away ML": "+140",
-    "Spread": "MIA -3.5",
-    "Over/Under": 58.5
+    "Home ML": "-162",
+    "Away ML": "+136",
+    "Spread": "MIA -3",
+    "Over/Under": 56.5
   },
   {
     "Week": "Week 14",
@@ -16161,7 +16161,7 @@
     "Home ML": "+235",
     "Away ML": "-290",
     "Spread": "TOL -7.5",
-    "Over/Under": 49.5
+    "Over/Under": 48.5
   },
   {
     "Week": "Week 14",
@@ -16176,26 +16176,26 @@
     "Home Score": "0",
     "Away Score": "0",
     "Winner": null,
-    "Home ML": "-375",
-    "Away ML": "+295",
-    "Spread": "UGA -9.5",
-    "Over/Under": 44.5
+    "Home ML": "-345",
+    "Away ML": "+275",
+    "Spread": "UGA -8.5",
+    "Over/Under": 43.5
   },
   {
     "Week": "Week 14",
     "Game ID": "401869534",
     "Game Date": "December 6, 2026",
     "Game Time": "1:00 AM",
-    "Home Team": "UCLA Bruins",
-    "Home ID": "26",
-    "Away Team": "Indiana Hoosiers",
-    "Away ID": "84",
+    "Home Team": "Indiana Hoosiers",
+    "Home ID": "84",
+    "Away Team": "UCLA Bruins",
+    "Away ID": "26",
     "Status": "Scheduled",
     "Home Score": "0",
     "Away Score": "0",
     "Winner": null,
-    "Home ML": "+455",
-    "Away ML": "-625",
+    "Home ML": "-650",
+    "Away ML": "+470",
     "Spread": "IU -14",
     "Over/Under": 38.5
   },
@@ -16212,9 +16212,9 @@
     "Home Score": "0",
     "Away Score": "0",
     "Winner": null,
-    "Home ML": "-290",
-    "Away ML": "+235",
-    "Spread": "UTSA -7.5",
+    "Home ML": "-265",
+    "Away ML": "+215",
+    "Spread": "UTSA -6.5",
     "Over/Under": 54.5
   },
   {

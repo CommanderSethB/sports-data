@@ -213,10 +213,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+209",
-      "Away ML": "-254",
-      "Spread": "DET -5.5",
-      "Over/Under": 52.5
+      "Home ML": "+200",
+      "Away ML": "-242",
+      "Spread": "DET -4.5",
+      "Over/Under": 54.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -231,10 +231,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-116",
+      "Away ML": "-102",
+      "Spread": "CLE -1.5",
+      "Over/Under": 40.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -523,8 +523,8 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+388",
-      "Away ML": "-507",
+      "Home ML": "+394",
+      "Away ML": "-516",
       "Spread": "BUF -9.5",
       "Over/Under": 42.5
     },
@@ -541,10 +541,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+128",
+      "Away ML": "-152",
+      "Spread": "BUF -3",
+      "Over/Under": 46.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -833,10 +833,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-193",
-      "Away ML": "+162",
-      "Spread": "CHI -3.5",
-      "Over/Under": 47.5
+      "Home ML": "-157",
+      "Away ML": "+132",
+      "Spread": "CHI -3",
+      "Over/Under": 45.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -851,10 +851,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+780",
+      "Away ML": "-1280",
+      "Spread": "CHI -15.5",
+      "Over/Under": 44.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -1143,16 +1143,16 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+285",
-      "Away ML": "-356",
+      "Home ML": "+268",
+      "Away ML": "-332",
       "Spread": "CIN -7",
-      "Over/Under": 43.5
+      "Over/Under": 42.5
     },
     "Week 14": {
       "Week": "Week 14",
       "Game ID": "401873119",
       "Game Date": "December 13, 2026",
-      "Game Time": "9:25 PM",
+      "Game Time": "6:00 PM",
       "Home Team": "Cincinnati Bengals",
       "Home ID": "4",
       "Away Team": "Kansas City Chiefs",
@@ -1161,10 +1161,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-124",
+      "Away ML": "+105",
+      "Spread": "CIN -1.5",
+      "Over/Under": 49.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -1453,10 +1453,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+285",
-      "Away ML": "-356",
+      "Home ML": "+268",
+      "Away ML": "-332",
       "Spread": "CIN -7",
-      "Over/Under": 43.5
+      "Over/Under": 42.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -1471,10 +1471,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-116",
+      "Away ML": "-102",
+      "Spread": "CLE -1.5",
+      "Over/Under": 40.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -1780,8 +1780,8 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-306",
-      "Away ML": "+248",
+      "Home ML": "-290",
+      "Away ML": "+237",
       "Spread": "SEA -6.5",
       "Over/Under": 51.5
     },
@@ -2073,10 +2073,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-1260",
-      "Away ML": "+780",
-      "Spread": "DEN -14.5",
-      "Over/Under": 35.5
+      "Home ML": "-1340",
+      "Away ML": "+800",
+      "Spread": "DEN -16.5",
+      "Over/Under": 36.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -2091,10 +2091,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+148",
+      "Away ML": "-176",
+      "Spread": "DEN -3.5",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -2383,10 +2383,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+209",
-      "Away ML": "-254",
-      "Spread": "DET -5.5",
-      "Over/Under": 52.5
+      "Home ML": "+200",
+      "Away ML": "-242",
+      "Spread": "DET -4.5",
+      "Over/Under": 54.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -2401,10 +2401,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-820",
+      "Away ML": "+571",
+      "Spread": "DET -12.5",
+      "Over/Under": 55.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -2693,10 +2693,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+265",
-      "Away ML": "-329",
-      "Spread": "GB -7",
-      "Over/Under": 44.5
+      "Home ML": "+228",
+      "Away ML": "-278",
+      "Spread": "GB -5.5",
+      "Over/Under": 43.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -2711,10 +2711,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+128",
+      "Away ML": "-152",
+      "Spread": "BUF -3",
+      "Over/Under": 46.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -3003,10 +3003,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+218",
-      "Away ML": "-265",
-      "Spread": "WSH -5.5",
-      "Over/Under": 47.5
+      "Home ML": "+174",
+      "Away ML": "-209",
+      "Spread": "WSH -3.5",
+      "Over/Under": 44.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -3021,10 +3021,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-820",
+      "Away ML": "+571",
+      "Spread": "DET -12.5",
+      "Over/Under": 55.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -3331,10 +3331,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-185",
+      "Away ML": "+155",
+      "Spread": "PHI -3.5",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -3623,16 +3623,16 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+110",
-      "Away ML": "-130",
-      "Spread": "KC -2.5",
-      "Over/Under": 43.5
+      "Home ML": "+102",
+      "Away ML": "-121",
+      "Spread": "KC -1.5",
+      "Over/Under": 42.5
     },
     "Week 14": {
       "Week": "Week 14",
       "Game ID": "401873119",
       "Game Date": "December 13, 2026",
-      "Game Time": "9:25 PM",
+      "Game Time": "6:00 PM",
       "Home Team": "Cincinnati Bengals",
       "Home ID": "4",
       "Away Team": "Kansas City Chiefs",
@@ -3641,10 +3641,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-124",
+      "Away ML": "+105",
+      "Spread": "CIN -1.5",
+      "Over/Under": 49.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -3951,10 +3951,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-167",
+      "Away ML": "+141",
+      "Spread": "LV -3",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -4243,10 +4243,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+110",
-      "Away ML": "-130",
-      "Spread": "KC -2.5",
-      "Over/Under": 43.5
+      "Home ML": "+102",
+      "Away ML": "-121",
+      "Spread": "KC -1.5",
+      "Over/Under": 42.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -4261,10 +4261,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-180",
+      "Away ML": "+151",
+      "Spread": "SF -3.5",
+      "Over/Under": 46.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -4553,10 +4553,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-1260",
-      "Away ML": "+780",
-      "Spread": "DEN -14.5",
-      "Over/Under": 35.5
+      "Home ML": "-1340",
+      "Away ML": "+800",
+      "Spread": "DEN -16.5",
+      "Over/Under": 36.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -4571,10 +4571,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+780",
+      "Away ML": "-1280",
+      "Spread": "CHI -15.5",
+      "Over/Under": 44.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -4863,10 +4863,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-305",
-      "Away ML": "+248",
-      "Spread": "MIN -6.5",
-      "Over/Under": 43.5
+      "Home ML": "-323",
+      "Away ML": "+261",
+      "Spread": "MIN -7",
+      "Over/Under": 44.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -4881,10 +4881,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+240",
+      "Away ML": "-294",
+      "Spread": "MIN -6.5",
+      "Over/Under": 39.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -5173,8 +5173,8 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+388",
-      "Away ML": "-507",
+      "Home ML": "+394",
+      "Away ML": "-516",
       "Spread": "BUF -9.5",
       "Over/Under": 42.5
     },
@@ -5191,10 +5191,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+240",
+      "Away ML": "-294",
+      "Spread": "MIN -6.5",
+      "Over/Under": 39.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -5483,10 +5483,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+265",
-      "Away ML": "-329",
-      "Spread": "GB -7",
-      "Over/Under": 44.5
+      "Home ML": "+228",
+      "Away ML": "-278",
+      "Spread": "GB -5.5",
+      "Over/Under": 43.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -5501,10 +5501,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-294",
+      "Away ML": "+240",
+      "Spread": "CAR -6.5",
+      "Over/Under": 44.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -5793,10 +5793,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+222",
-      "Away ML": "-270",
-      "Spread": "SF -6",
-      "Over/Under": 45.5
+      "Home ML": "+242",
+      "Away ML": "-297",
+      "Spread": "SF -6.5",
+      "Over/Under": 46.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -5811,10 +5811,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-326",
+      "Away ML": "+263",
+      "Spread": "SEA -7",
+      "Over/Under": 41.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -6121,10 +6121,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+148",
+      "Away ML": "-176",
+      "Spread": "DEN -3.5",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -6413,10 +6413,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+187",
-      "Away ML": "-224",
+      "Home ML": "+184",
+      "Away ML": "-221",
       "Spread": "PHI -4.5",
-      "Over/Under": 37.5
+      "Over/Under": 38.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -6431,10 +6431,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-185",
+      "Away ML": "+155",
+      "Spread": "PHI -3.5",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -6740,10 +6740,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+187",
-      "Away ML": "-224",
+      "Home ML": "+184",
+      "Away ML": "-221",
       "Spread": "PHI -4.5",
-      "Over/Under": 37.5
+      "Over/Under": 38.5
     },
     "Week 14": null,
     "Week 15": {
@@ -7033,10 +7033,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+126",
-      "Away ML": "-148",
+      "Home ML": "+115",
+      "Away ML": "-135",
       "Spread": "HOU -2.5",
-      "Over/Under": 40.5
+      "Over/Under": 38.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -7051,10 +7051,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-322",
+      "Away ML": "+261",
+      "Spread": "JAX -7",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -7343,9 +7343,9 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-366",
-      "Away ML": "+292",
-      "Spread": "TB -7",
+      "Home ML": "-309",
+      "Away ML": "+251",
+      "Spread": "TB -6.5",
       "Over/Under": 40.5
     },
     "Week 14": {
@@ -7361,10 +7361,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-167",
+      "Away ML": "+141",
+      "Spread": "LV -3",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -7653,10 +7653,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+222",
-      "Away ML": "-270",
-      "Spread": "SF -6",
-      "Over/Under": 45.5
+      "Home ML": "+242",
+      "Away ML": "-297",
+      "Spread": "SF -6.5",
+      "Over/Under": 46.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -7671,10 +7671,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-180",
+      "Away ML": "+151",
+      "Spread": "SF -3.5",
+      "Over/Under": 46.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -7963,8 +7963,8 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-306",
-      "Away ML": "+248",
+      "Home ML": "-290",
+      "Away ML": "+237",
       "Spread": "SEA -6.5",
       "Over/Under": 51.5
     },
@@ -7981,10 +7981,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-326",
+      "Away ML": "+263",
+      "Spread": "SEA -7",
+      "Over/Under": 41.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -8273,9 +8273,9 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-366",
-      "Away ML": "+292",
-      "Spread": "TB -7",
+      "Home ML": "-309",
+      "Away ML": "+251",
+      "Spread": "TB -6.5",
       "Over/Under": 40.5
     },
     "Week 14": {
@@ -8291,10 +8291,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-128",
+      "Away ML": "+109",
+      "Spread": "BAL -1.5",
+      "Over/Under": 43.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -8583,10 +8583,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+218",
-      "Away ML": "-265",
-      "Spread": "WSH -5.5",
-      "Over/Under": 47.5
+      "Home ML": "+174",
+      "Away ML": "-209",
+      "Spread": "WSH -3.5",
+      "Over/Under": 44.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -8601,10 +8601,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+116",
+      "Away ML": "-138",
+      "Spread": "HOU -2.5",
+      "Over/Under": 46.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -8893,10 +8893,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-305",
-      "Away ML": "+248",
-      "Spread": "MIN -6.5",
-      "Over/Under": 43.5
+      "Home ML": "-323",
+      "Away ML": "+261",
+      "Spread": "MIN -7",
+      "Over/Under": 44.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -8911,10 +8911,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-294",
+      "Away ML": "+240",
+      "Spread": "CAR -6.5",
+      "Over/Under": 44.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -9203,10 +9203,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "-193",
-      "Away ML": "+162",
-      "Spread": "CHI -3.5",
-      "Over/Under": 47.5
+      "Home ML": "-157",
+      "Away ML": "+132",
+      "Spread": "CHI -3",
+      "Over/Under": 45.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -9221,10 +9221,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-322",
+      "Away ML": "+261",
+      "Spread": "JAX -7",
+      "Over/Under": 42.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -9531,10 +9531,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "-128",
+      "Away ML": "+109",
+      "Spread": "BAL -1.5",
+      "Over/Under": 43.5
     },
     "Week 15": {
       "Week": "Week 15",
@@ -9823,10 +9823,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": "+126",
-      "Away ML": "-148",
+      "Home ML": "+115",
+      "Away ML": "-135",
       "Spread": "HOU -2.5",
-      "Over/Under": 40.5
+      "Over/Under": 38.5
     },
     "Week 14": {
       "Week": "Week 14",
@@ -9841,10 +9841,10 @@
       "Home Score": "0",
       "Away Score": "0",
       "Winner": null,
-      "Home ML": null,
-      "Away ML": null,
-      "Spread": null,
-      "Over/Under": null
+      "Home ML": "+116",
+      "Away ML": "-138",
+      "Spread": "HOU -2.5",
+      "Over/Under": 46.5
     },
     "Week 15": {
       "Week": "Week 15",

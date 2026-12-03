@@ -1,253 +1,253 @@
 [
   {
     "Team": "Kansas City Chiefs",
-    "Win%": "0.5090",
+    "Win%": "0.5062",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-130",
-    "Spread": "KC -2.5",
+    "ML": "-121",
+    "Spread": "KC -1.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Los Angeles Rams",
-    "Win%": "0.4910",
+    "Win%": "0.4938",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+110",
-    "Spread": "LAR +2.5",
-    "Over/Under": 43.5
+    "ML": "+102",
+    "Spread": "LAR +1.5",
+    "Over/Under": 42.5
   },
   {
     "Team": "Detroit Lions",
-    "Win%": "0.5704",
+    "Win%": "0.5683",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-254",
-    "Spread": "DET -5.5",
+    "ML": "-242",
+    "Spread": "DET -4.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Atlanta Falcons",
-    "Win%": "0.4296",
+    "Win%": "0.4317",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+209",
-    "Spread": "ATL +5.5",
-    "Over/Under": 52.5
+    "ML": "+200",
+    "Spread": "ATL +4.5",
+    "Over/Under": 54.5
   },
   {
     "Team": "Jacksonville Jaguars",
-    "Win%": "0.5235",
+    "Win%": "0.5240",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+162",
-    "Spread": "JAX +3.5",
+    "ML": "+132",
+    "Spread": "JAX +3",
     "Over/Under": "O/U"
   },
   {
     "Team": "Chicago Bears",
-    "Win%": "0.4765",
+    "Win%": "0.4760",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-193",
-    "Spread": "CHI -3.5",
-    "Over/Under": 47.5
+    "ML": "-157",
+    "Spread": "CHI -3",
+    "Over/Under": 45.5
   },
   {
     "Team": "Cincinnati Bengals",
-    "Win%": "0.5353",
+    "Win%": "0.5384",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-356",
+    "ML": "-332",
     "Spread": "CIN -7",
     "Over/Under": "O/U"
   },
   {
     "Team": "Cleveland Browns",
-    "Win%": "0.4647",
+    "Win%": "0.4616",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+285",
+    "ML": "+268",
     "Spread": "CLE +7",
-    "Over/Under": 43.5
+    "Over/Under": 42.5
   },
   {
     "Team": "Washington Commanders",
-    "Win%": "0.5731",
+    "Win%": "0.5729",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-265",
-    "Spread": "WSH -5.5",
+    "ML": "-209",
+    "Spread": "WSH -3.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Tennessee Titans",
-    "Win%": "0.4269",
+    "Win%": "0.4271",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+218",
-    "Spread": "TEN +5.5",
-    "Over/Under": 47.5
+    "ML": "+174",
+    "Spread": "TEN +3.5",
+    "Over/Under": 44.5
   },
   {
     "Team": "Green Bay Packers",
-    "Win%": "0.5323",
+    "Win%": "0.5313",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-329",
-    "Spread": "GB -7",
+    "ML": "-278",
+    "Spread": "GB -5.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "New Orleans Saints",
-    "Win%": "0.4677",
+    "Win%": "0.4687",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+265",
-    "Spread": "NO +7",
-    "Over/Under": 44.5
+    "ML": "+228",
+    "Spread": "NO +5.5",
+    "Over/Under": 43.5
   },
   {
     "Team": "San Francisco 49ers",
-    "Win%": "0.5495",
+    "Win%": "0.5505",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-270",
-    "Spread": "SF -6",
+    "ML": "-297",
+    "Spread": "SF -6.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "New York Giants",
-    "Win%": "0.4505",
+    "Win%": "0.4495",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+222",
-    "Spread": "NYG +6",
-    "Over/Under": 45.5
+    "ML": "+242",
+    "Spread": "NYG +6.5",
+    "Over/Under": 46.5
   },
   {
     "Team": "Los Angeles Chargers",
-    "Win%": "0.4472",
+    "Win%": "0.4468",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+292",
-    "Spread": "LAC +7",
+    "ML": "+251",
+    "Spread": "LAC +6.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Tampa Bay Buccaneers",
-    "Win%": "0.5528",
+    "Win%": "0.5532",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-366",
-    "Spread": "TB -7",
+    "ML": "-309",
+    "Spread": "TB -6.5",
     "Over/Under": 40.5
   },
   {
     "Team": "Miami Dolphins",
-    "Win%": "0.4534",
+    "Win%": "0.4499",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+780",
-    "Spread": "MIA +14.5",
+    "ML": "+800",
+    "Spread": "MIA +16.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Denver Broncos",
-    "Win%": "0.5466",
+    "Win%": "0.5501",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-1260",
-    "Spread": "DEN -14.5",
-    "Over/Under": 35.5
+    "ML": "-1340",
+    "Spread": "DEN -16.5",
+    "Over/Under": 36.5
   },
   {
     "Team": "Philadelphia Eagles",
-    "Win%": "0.5286",
+    "Win%": "0.5261",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-224",
+    "ML": "-221",
     "Spread": "PHI -4.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Arizona Cardinals",
-    "Win%": "0.4714",
+    "Win%": "0.4739",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+187",
+    "ML": "+184",
     "Spread": "ARI +4.5",
-    "Over/Under": 37.5
+    "Over/Under": 38.5
   },
   {
     "Team": "Carolina Panthers",
-    "Win%": "0.4905",
+    "Win%": "0.4906",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+248",
-    "Spread": "CAR +6.5",
+    "ML": "+261",
+    "Spread": "CAR +7",
     "Over/Under": "O/U"
   },
   {
     "Team": "Minnesota Vikings",
-    "Win%": "0.5095",
+    "Win%": "0.5094",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-305",
-    "Spread": "MIN -6.5",
-    "Over/Under": 43.5
+    "ML": "-323",
+    "Spread": "MIN -7",
+    "Over/Under": 44.5
   },
   {
     "Team": "Buffalo Bills",
-    "Win%": "0.5336",
+    "Win%": "0.5347",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-507",
+    "ML": "-516",
     "Spread": "BUF -9.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "New England Patriots",
-    "Win%": "0.4664",
+    "Win%": "0.4653",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+388",
+    "ML": "+394",
     "Spread": "NE +9.5",
     "Over/Under": 42.5
   },
   {
     "Team": "Houston Texans",
-    "Win%": "0.4889",
+    "Win%": "0.4876",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-148",
+    "ML": "-135",
     "Spread": "HOU -2.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Pittsburgh Steelers",
-    "Win%": "0.5111",
+    "Win%": "0.5124",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+126",
+    "ML": "+115",
     "Spread": "PIT +2.5",
-    "Over/Under": 40.5
+    "Over/Under": 38.5
   },
   {
     "Team": "Dallas Cowboys",
-    "Win%": "0.5036",
+    "Win%": "0.5039",
     "FinalScore": null,
     "Winner": null,
-    "ML": "+248",
+    "ML": "+237",
     "Spread": "DAL +6.5",
     "Over/Under": "O/U"
   },
   {
     "Team": "Seattle Seahawks",
-    "Win%": "0.4964",
+    "Win%": "0.4961",
     "FinalScore": null,
     "Winner": null,
-    "ML": "-306",
+    "ML": "-290",
     "Spread": "SEA -6.5",
     "Over/Under": 51.5
   }

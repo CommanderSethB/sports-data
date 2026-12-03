@@ -8,10 +8,10 @@
     "SBP": "1.0000",
     "TO Fact": "0.7233",
     "TD Fact": "0.9107",
-    "SOS": "0.9032",
+    "SOS": "0.9049",
     "Mom": "0.6818",
-    "Health": "0.9213",
-    "Rating": "0.8731"
+    "Health": "0.8842",
+    "Rating": "0.8696"
   },
   {
     "Rk": 2,
@@ -19,13 +19,13 @@
     "Team Name": "Buffalo Bills",
     "Record": "0.9091",
     "Pyth%": "0.7219",
-    "SBP": "0.9585",
+    "SBP": "0.9592",
     "TO Fact": "0.3936",
     "TD Fact": "0.7607",
-    "SOS": "0.9152",
+    "SOS": "0.9158",
     "Mom": "0.8182",
-    "Health": "0.9893",
-    "Rating": "0.8567"
+    "Health": "0.9615",
+    "Rating": "0.8541"
   },
   {
     "Rk": 3,
@@ -33,13 +33,13 @@
     "Team Name": "Chicago Bears",
     "Record": "0.8182",
     "Pyth%": "0.6496",
-    "SBP": "0.9422",
+    "SBP": "0.9439",
     "TO Fact": "0.3359",
     "TD Fact": "0.8206",
-    "SOS": "0.8986",
+    "SOS": "0.8991",
     "Mom": "0.7727",
-    "Health": "0.9509",
-    "Rating": "0.8128"
+    "Health": "0.9395",
+    "Rating": "0.8120"
   },
   {
     "Rk": 4,
@@ -47,13 +47,13 @@
     "Team Name": "Kansas City Chiefs",
     "Record": "0.7273",
     "Pyth%": "0.7519",
-    "SBP": "0.9999",
+    "SBP": "0.9997",
     "TO Fact": "0.8379",
     "TD Fact": "0.8399",
-    "SOS": "0.8773",
+    "SOS": "0.8786",
     "Mom": "0.4545",
-    "Health": "0.9412",
-    "Rating": "0.7966"
+    "Health": "0.9005",
+    "Rating": "0.7926"
   },
   {
     "Rk": 5,
@@ -61,13 +61,13 @@
     "Team Name": "Jacksonville Jaguars",
     "Record": "0.7273",
     "Pyth%": "0.7863",
-    "SBP": "0.9869",
+    "SBP": "0.9897",
     "TO Fact": "0.7963",
     "TD Fact": "0.7685",
-    "SOS": "0.8843",
+    "SOS": "0.8844",
     "Mom": "0.5455",
-    "Health": "0.8472",
-    "Rating": "0.7892"
+    "Health": "0.8524",
+    "Rating": "0.7902"
   },
   {
     "Rk": 6,
@@ -75,13 +75,13 @@
     "Team Name": "Cincinnati Bengals",
     "Record": "0.7273",
     "Pyth%": "0.6949",
-    "SBP": "0.9605",
+    "SBP": "0.9648",
     "TO Fact": "0.5000",
     "TD Fact": "0.8391",
-    "SOS": "0.9048",
+    "SOS": "0.9057",
     "Mom": "0.5455",
-    "Health": "0.9251",
-    "Rating": "0.7782"
+    "Health": "0.9548",
+    "Rating": "0.7819"
   },
   {
     "Rk": 7,
@@ -89,13 +89,13 @@
     "Team Name": "Los Angeles Rams",
     "Record": "0.6364",
     "Pyth%": "0.6783",
-    "SBP": "0.9840",
+    "SBP": "0.9890",
     "TO Fact": "0.4618",
     "TD Fact": "0.8358",
     "SOS": "0.9004",
     "Mom": "0.7273",
-    "Health": "0.9271",
-    "Rating": "0.7685"
+    "Health": "0.9695",
+    "Rating": "0.7735"
   },
   {
     "Rk": 8,
@@ -103,13 +103,13 @@
     "Team Name": "Minnesota Vikings",
     "Record": "0.7273",
     "Pyth%": "0.6170",
-    "SBP": "0.9501",
+    "SBP": "0.9503",
     "TO Fact": "0.7482",
     "TD Fact": "0.6636",
-    "SOS": "0.8968",
+    "SOS": "0.8971",
     "Mom": "0.5455",
-    "Health": "0.9662",
-    "Rating": "0.7670"
+    "Health": "0.9309",
+    "Rating": "0.7636"
   },
   {
     "Rk": 9,
@@ -117,13 +117,13 @@
     "Team Name": "Detroit Lions",
     "Record": "0.7273",
     "Pyth%": "0.6279",
-    "SBP": "0.9433",
+    "SBP": "0.9436",
     "TO Fact": "0.6292",
     "TD Fact": "0.8235",
-    "SOS": "0.9010",
+    "SOS": "0.9011",
     "Mom": "0.4545",
-    "Health": "0.9388",
-    "Rating": "0.7657"
+    "Health": "0.9065",
+    "Rating": "0.7625"
   },
   {
     "Rk": 10,
@@ -131,13 +131,13 @@
     "Team Name": "Denver Broncos",
     "Record": "0.7273",
     "Pyth%": "0.5099",
-    "SBP": "0.9239",
+    "SBP": "0.9258",
     "TO Fact": "0.5977",
     "TD Fact": "0.7759",
-    "SOS": "0.9407",
+    "SOS": "0.9423",
     "Mom": "0.4545",
-    "Health": "0.9490",
-    "Rating": "0.7497"
+    "Health": "0.9421",
+    "Rating": "0.7494"
   },
   {
     "Rk": 11,
@@ -145,13 +145,13 @@
     "Team Name": "Pittsburgh Steelers",
     "Record": "0.6364",
     "Pyth%": "0.5919",
-    "SBP": "0.9842",
+    "SBP": "0.9872",
     "TO Fact": "0.8187",
     "TD Fact": "0.7012",
-    "SOS": "0.8890",
+    "SOS": "0.8899",
     "Mom": "0.5455",
-    "Health": "0.9524",
-    "Rating": "0.7475"
+    "Health": "0.9625",
+    "Rating": "0.7490"
   },
   {
     "Rk": 12,
@@ -159,13 +159,13 @@
     "Team Name": "New York Giants",
     "Record": "0.6818",
     "Pyth%": "0.5376",
-    "SBP": "0.9089",
+    "SBP": "0.9069",
     "TO Fact": "0.3794",
     "TD Fact": "0.7462",
-    "SOS": "0.9055",
+    "SOS": "0.9064",
     "Mom": "0.5909",
-    "Health": "0.9216",
-    "Rating": "0.7300"
+    "Health": "0.8560",
+    "Rating": "0.7233"
   },
   {
     "Rk": 13,
@@ -173,13 +173,13 @@
     "Team Name": "Carolina Panthers",
     "Record": "0.5455",
     "Pyth%": "0.5061",
-    "SBP": "0.9326",
+    "SBP": "0.9330",
     "TO Fact": "0.5785",
     "TD Fact": "0.8151",
-    "SOS": "0.8890",
+    "SOS": "0.8896",
     "Mom": "0.6364",
-    "Health": "0.9511",
-    "Rating": "0.7122"
+    "Health": "0.9201",
+    "Rating": "0.7093"
   },
   {
     "Rk": 14,
@@ -187,13 +187,13 @@
     "Team Name": "Washington Commanders",
     "Record": "0.5000",
     "Pyth%": "0.4648",
-    "SBP": "0.9727",
+    "SBP": "0.9716",
     "TO Fact": "0.8977",
     "TD Fact": "0.7061",
-    "SOS": "0.9038",
+    "SOS": "0.9046",
     "Mom": "0.6364",
-    "Health": "0.9222",
-    "Rating": "0.7041"
+    "Health": "0.8697",
+    "Rating": "0.6988"
   },
   {
     "Rk": 15,
@@ -201,41 +201,41 @@
     "Team Name": "Houston Texans",
     "Record": "0.4545",
     "Pyth%": "0.5887",
-    "SBP": "0.9608",
+    "SBP": "0.9614",
     "TO Fact": "0.8011",
     "TD Fact": "0.7579",
-    "SOS": "0.8843",
+    "SOS": "0.8855",
     "Mom": "0.5909",
-    "Health": "0.9079",
-    "Rating": "0.6935"
+    "Health": "0.8802",
+    "Rating": "0.6909"
   },
   {
     "Rk": 16,
-    "Mv": "+4",
-    "Team Name": "New England Patriots",
-    "Record": "0.5455",
-    "Pyth%": "0.5093",
-    "SBP": "0.8974",
-    "TO Fact": "0.2098",
-    "TD Fact": "0.8711",
-    "SOS": "0.9206",
-    "Mom": "0.5455",
-    "Health": "0.9418",
-    "Rating": "0.6876"
-  },
-  {
-    "Rk": 17,
-    "Mv": -6,
+    "Mv": -5,
     "Team Name": "Seattle Seahawks",
     "Record": "0.5455",
     "Pyth%": "0.6206",
-    "SBP": "0.9037",
+    "SBP": "0.9068",
     "TO Fact": "0.3162",
     "TD Fact": "0.7875",
-    "SOS": "0.9186",
+    "SOS": "0.9192",
     "Mom": "0.4545",
-    "Health": "0.9373",
-    "Rating": "0.6869"
+    "Health": "0.9502",
+    "Rating": "0.6887"
+  },
+  {
+    "Rk": 17,
+    "Mv": "+3",
+    "Team Name": "New England Patriots",
+    "Record": "0.5455",
+    "Pyth%": "0.5093",
+    "SBP": "0.8959",
+    "TO Fact": "0.2098",
+    "TD Fact": "0.8711",
+    "SOS": "0.9215",
+    "Mom": "0.5455",
+    "Health": "0.8822",
+    "Rating": "0.6815"
   },
   {
     "Rk": 18,
@@ -243,13 +243,13 @@
     "Team Name": "Green Bay Packers",
     "Record": "0.5455",
     "Pyth%": "0.4805",
-    "SBP": "0.9020",
+    "SBP": "0.9008",
     "TO Fact": "0.5320",
     "TD Fact": "0.7866",
-    "SOS": "0.9231",
+    "SOS": "0.9246",
     "Mom": "0.4091",
-    "Health": "0.9685",
-    "Rating": "0.6823"
+    "Health": "0.9115",
+    "Rating": "0.6766"
   },
   {
     "Rk": 19,
@@ -257,41 +257,41 @@
     "Team Name": "Cleveland Browns",
     "Record": "0.5455",
     "Pyth%": "0.4060",
-    "SBP": "0.8947",
+    "SBP": "0.8930",
     "TO Fact": "0.5000",
     "TD Fact": "0.6567",
-    "SOS": "0.9197",
+    "SOS": "0.9213",
     "Mom": "0.4545",
-    "Health": "0.9565",
-    "Rating": "0.6622"
+    "Health": "0.8940",
+    "Rating": "0.6559"
   },
   {
     "Rk": 20,
-    "Mv": "+2",
-    "Team Name": "Las Vegas Raiders",
-    "Record": "0.4167",
-    "Pyth%": "0.4088",
-    "SBP": "0.9284",
-    "TO Fact": "0.6447",
-    "TD Fact": "0.7423",
-    "SOS": "0.9151",
-    "Mom": "0.5417",
-    "Health": "0.8698",
-    "Rating": "0.6443"
-  },
-  {
-    "Rk": 21,
-    "Mv": -2,
+    "Mv": -1,
     "Team Name": "Dallas Cowboys",
     "Record": "0.4167",
     "Pyth%": "0.5391",
-    "SBP": "0.9102",
+    "SBP": "0.9138",
     "TO Fact": "0.3936",
     "TD Fact": "0.8320",
-    "SOS": "0.8904",
+    "SOS": "0.8900",
     "Mom": "0.4583",
-    "Health": "0.8982",
-    "Rating": "0.6430"
+    "Health": "0.9193",
+    "Rating": "0.6456"
+  },
+  {
+    "Rk": 21,
+    "Mv": "+1",
+    "Team Name": "Las Vegas Raiders",
+    "Record": "0.4167",
+    "Pyth%": "0.4088",
+    "SBP": "0.9307",
+    "TO Fact": "0.6447",
+    "TD Fact": "0.7423",
+    "SOS": "0.9155",
+    "Mom": "0.5417",
+    "Health": "0.8698",
+    "Rating": "0.6447"
   },
   {
     "Rk": 22,
@@ -299,13 +299,13 @@
     "Team Name": "New York Jets",
     "Record": "0.3333",
     "Pyth%": "0.3991",
-    "SBP": "0.9224",
+    "SBP": "0.9247",
     "TO Fact": "0.6894",
     "TD Fact": "0.6311",
-    "SOS": "0.8996",
+    "SOS": "0.8987",
     "Mom": "0.5833",
-    "Health": "0.9802",
-    "Rating": "0.6222"
+    "Health": "0.9803",
+    "Rating": "0.6224"
   },
   {
     "Rk": 23,
@@ -313,13 +313,13 @@
     "Team Name": "Philadelphia Eagles",
     "Record": "0.3636",
     "Pyth%": "0.3352",
-    "SBP": "0.8694",
+    "SBP": "0.8660",
     "TO Fact": "0.0834",
     "TD Fact": "0.8107",
-    "SOS": "0.9400",
+    "SOS": "0.9414",
     "Mom": "0.5909",
-    "Health": "0.9170",
-    "Rating": "0.6030"
+    "Health": "0.8335",
+    "Rating": "0.5943"
   },
   {
     "Rk": 24,
@@ -327,13 +327,13 @@
     "Team Name": "Tampa Bay Buccaneers",
     "Record": "0.2727",
     "Pyth%": "0.4903",
-    "SBP": "0.9136",
+    "SBP": "0.9143",
     "TO Fact": "0.6558",
     "TD Fact": "0.7284",
-    "SOS": "0.9237",
+    "SOS": "0.9251",
     "Mom": "0.3636",
-    "Health": "0.9353",
-    "Rating": "0.5958"
+    "Health": "0.9103",
+    "Rating": "0.5935"
   },
   {
     "Rk": 25,
@@ -341,13 +341,13 @@
     "Team Name": "New Orleans Saints",
     "Record": "0.2727",
     "Pyth%": "0.3788",
-    "SBP": "0.8421",
+    "SBP": "0.8427",
     "TO Fact": "0.1310",
     "TD Fact": "0.7991",
-    "SOS": "0.9163",
+    "SOS": "0.9177",
     "Mom": "0.3636",
-    "Health": "0.9472",
-    "Rating": "0.5552"
+    "Health": "0.9209",
+    "Rating": "0.5528"
   },
   {
     "Rk": 26,
@@ -355,13 +355,13 @@
     "Team Name": "Baltimore Ravens",
     "Record": "0.3333",
     "Pyth%": "0.3901",
-    "SBP": "0.8263",
+    "SBP": "0.8285",
     "TO Fact": "0.1813",
     "TD Fact": "0.7736",
-    "SOS": "0.8934",
+    "SOS": "0.8948",
     "Mom": "0.2083",
     "Health": "0.9010",
-    "Rating": "0.5496"
+    "Rating": "0.5501"
   },
   {
     "Rk": 27,
@@ -369,13 +369,13 @@
     "Team Name": "Atlanta Falcons",
     "Record": "0.2727",
     "Pyth%": "0.3371",
-    "SBP": "0.8082",
+    "SBP": "0.8123",
     "TO Fact": "0.0757",
     "TD Fact": "0.7907",
-    "SOS": "0.9321",
+    "SOS": "0.9332",
     "Mom": "0.3182",
-    "Health": "0.9115",
-    "Rating": "0.5358"
+    "Health": "0.9413",
+    "Rating": "0.5395"
   },
   {
     "Rk": 28,
@@ -383,13 +383,13 @@
     "Team Name": "Indianapolis Colts",
     "Record": "0.2500",
     "Pyth%": "0.3204",
-    "SBP": "0.8145",
+    "SBP": "0.8167",
     "TO Fact": "0.0767",
     "TD Fact": "0.6763",
-    "SOS": "0.9279",
+    "SOS": "0.9282",
     "Mom": "0.4167",
     "Health": "0.8661",
-    "Rating": "0.5217"
+    "Rating": "0.5221"
   },
   {
     "Rk": 29,
@@ -397,13 +397,13 @@
     "Team Name": "Arizona Cardinals",
     "Record": "0.2500",
     "Pyth%": "0.2256",
-    "SBP": "0.8120",
+    "SBP": "0.8134",
     "TO Fact": "0.2037",
     "TD Fact": "0.6683",
-    "SOS": "0.9376",
+    "SOS": "0.9391",
     "Mom": "0.3333",
-    "Health": "0.8997",
-    "Rating": "0.5134"
+    "Health": "0.8867",
+    "Rating": "0.5125"
   },
   {
     "Rk": 30,
@@ -411,13 +411,13 @@
     "Team Name": "Tennessee Titans",
     "Record": "0.0909",
     "Pyth%": "0.2745",
-    "SBP": "0.8355",
+    "SBP": "0.8347",
     "TO Fact": "0.2598",
     "TD Fact": "0.7235",
-    "SOS": "0.9129",
+    "SOS": "0.9141",
     "Mom": "0.2727",
-    "Health": "0.9490",
-    "Rating": "0.4788"
+    "Health": "0.9006",
+    "Rating": "0.4740"
   },
   {
     "Rk": 31,
@@ -425,13 +425,13 @@
     "Team Name": "Miami Dolphins",
     "Record": "0.0909",
     "Pyth%": "0.2429",
-    "SBP": "0.8381",
+    "SBP": "0.8334",
     "TO Fact": "0.3106",
     "TD Fact": "0.6805",
-    "SOS": "0.9361",
+    "SOS": "0.9373",
     "Mom": "0.2727",
-    "Health": "0.9076",
-    "Rating": "0.4725"
+    "Health": "0.8065",
+    "Rating": "0.4618"
   },
   {
     "Rk": 32,
@@ -439,12 +439,12 @@
     "Team Name": "Los Angeles Chargers",
     "Record": "0.0909",
     "Pyth%": "0.2236",
-    "SBP": "0.8165",
+    "SBP": "0.8163",
     "TO Fact": "0.1621",
     "TD Fact": "0.6629",
-    "SOS": "0.9198",
+    "SOS": "0.9214",
     "Mom": "0.4091",
-    "Health": "0.8520",
-    "Rating": "0.4646"
+    "Health": "0.8167",
+    "Rating": "0.4612"
   }
 ]

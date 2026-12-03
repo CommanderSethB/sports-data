@@ -354,7 +354,7 @@
     "PA": 351,
     "Diff": "24",
     "Streak": "L1",
-    "DivRank": 2
+    "DivRank": 3
   },
   {
     "Team ID": "19",
@@ -417,7 +417,7 @@
     "PA": 260,
     "Diff": "-15",
     "Streak": "W3",
-    "DivRank": 3
+    "DivRank": 2
   },
   {
     "Team ID": "3",
@@ -459,7 +459,7 @@
     "PA": 259,
     "Diff": "64",
     "Streak": "L1",
-    "DivRank": 2
+    "DivRank": 3
   },
   {
     "Team ID": "9",
@@ -501,7 +501,7 @@
     "PA": 175,
     "Diff": "39",
     "Streak": "W1",
-    "DivRank": 3
+    "DivRank": 2
   },
   {
     "Team ID": "1",
@@ -606,7 +606,7 @@
     "PA": 200,
     "Diff": "74",
     "Streak": "W5",
-    "DivRank": 3
+    "DivRank": 2
   },
   {
     "Team ID": "22",
@@ -669,6 +669,6 @@
     "PA": 195,
     "Diff": "45",
     "Streak": "L1",
-    "DivRank": 2
+    "DivRank": 3
   }
 ]
