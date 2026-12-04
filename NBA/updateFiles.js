@@ -142,7 +142,7 @@ async function updateGameList() {
                 let gameID = game.competitions[0].id;
                 let gameDate = game.date;
                 let venueID = game.competitions[0].venue?.id ? game.competitions[0].venue.id : "TBD";
-                let venueName = game.competitions[0].venue?.name ? game.competitions[0].venue.name : "TBD";
+                let venueName = game.competitions[0].venue?.fullName ? game.competitions[0].venue.fullName : "TBD";
                 let attendance = game.competitions[0].attendance;
                 let winnerTeam = game.competitions[0].status.type.name == "STATUS_FINAL" ? game.competitions[0].competitors.find(c => c.winner).team.displayName : "-";
                 let winnerID = game.competitions[0].status.type.name == "STATUS_FINAL" ? game.competitions[0].competitors.find(c => c.winner).team.id : "-";
