@@ -1,0 +1,182 @@
+[
+  {
+    "ID": "1",
+    "Abbreviation": "ATL",
+    "Name": "Atlanta Hawks",
+    "Color": "#c8102e"
+  },
+  {
+    "ID": "2",
+    "Abbreviation": "BOS",
+    "Name": "Boston Celtics",
+    "Color": "#008348"
+  },
+  {
+    "ID": "3",
+    "Abbreviation": "NO",
+    "Name": "New Orleans Pelicans",
+    "Color": "#0a2240"
+  },
+  {
+    "ID": "4",
+    "Abbreviation": "CHI",
+    "Name": "Chicago Bulls",
+    "Color": "#ce1141"
+  },
+  {
+    "ID": "5",
+    "Abbreviation": "CLE",
+    "Name": "Cleveland Cavaliers",
+    "Color": "#860038"
+  },
+  {
+    "ID": "6",
+    "Abbreviation": "DAL",
+    "Name": "Dallas Mavericks",
+    "Color": "#0064b1"
+  },
+  {
+    "ID": "7",
+    "Abbreviation": "DEN",
+    "Name": "Denver Nuggets",
+    "Color": "#0e2240"
+  },
+  {
+    "ID": "8",
+    "Abbreviation": "DET",
+    "Name": "Detroit Pistons",
+    "Color": "#1d428a"
+  },
+  {
+    "ID": "9",
+    "Abbreviation": "GS",
+    "Name": "Golden State Warriors",
+    "Color": "#fdb927"
+  },
+  {
+    "ID": "10",
+    "Abbreviation": "HOU",
+    "Name": "Houston Rockets",
+    "Color": "#ce0e2d"
+  },
+  {
+    "ID": "11",
+    "Abbreviation": "IND",
+    "Name": "Indiana Pacers",
+    "Color": "#0c2340"
+  },
+  {
+    "ID": "12",
+    "Abbreviation": "LAC",
+    "Name": "LA Clippers",
+    "Color": "#12173f"
+  },
+  {
+    "ID": "13",
+    "Abbreviation": "LAL",
+    "Name": "Los Angeles Lakers",
+    "Color": "#552583"
+  },
+  {
+    "ID": "14",
+    "Abbreviation": "MIA",
+    "Name": "Miami Heat",
+    "Color": "#98002e"
+  },
+  {
+    "ID": "15",
+    "Abbreviation": "MIL",
+    "Name": "Milwaukee Bucks",
+    "Color": "#00471b"
+  },
+  {
+    "ID": "16",
+    "Abbreviation": "MIN",
+    "Name": "Minnesota Timberwolves",
+    "Color": "#266092"
+  },
+  {
+    "ID": "17",
+    "Abbreviation": "BKN",
+    "Name": "Brooklyn Nets",
+    "Color": "#000000"
+  },
+  {
+    "ID": "18",
+    "Abbreviation": "NY",
+    "Name": "New York Knicks",
+    "Color": "#1d428a"
+  },
+  {
+    "ID": "19",
+    "Abbreviation": "ORL",
+    "Name": "Orlando Magic",
+    "Color": "#0150b5"
+  },
+  {
+    "ID": "20",
+    "Abbreviation": "PHI",
+    "Name": "Philadelphia 76ers",
+    "Color": "#1d428a"
+  },
+  {
+    "ID": "21",
+    "Abbreviation": "PHX",
+    "Name": "Phoenix Suns",
+    "Color": "#29127a"
+  },
+  {
+    "ID": "22",
+    "Abbreviation": "POR",
+    "Name": "Portland Trail Blazers",
+    "Color": "#e03a3e"
+  },
+  {
+    "ID": "23",
+    "Abbreviation": "SAC",
+    "Name": "Sacramento Kings",
+    "Color": "#5a2d81"
+  },
+  {
+    "ID": "24",
+    "Abbreviation": "SA",
+    "Name": "San Antonio Spurs",
+    "Color": "#000000"
+  },
+  {
+    "ID": "25",
+    "Abbreviation": "OKC",
+    "Name": "Oklahoma City Thunder",
+    "Color": "#007ac1"
+  },
+  {
+    "ID": "26",
+    "Abbreviation": "UTAH",
+    "Name": "Utah Jazz",
+    "Color": "#4e008e"
+  },
+  {
+    "ID": "27",
+    "Abbreviation": "WSH",
+    "Name": "Washington Wizards",
+    "Color": "#e31837"
+  },
+  {
+    "ID": "28",
+    "Abbreviation": "TOR",
+    "Name": "Toronto Raptors",
+    "Color": "#d91244"
+  },
+  {
+    "ID": "29",
+    "Abbreviation": "MEM",
+    "Name": "Memphis Grizzlies",
+    "Color": "#5d76a9"
+  },
+  {
+    "ID": "30",
+    "Abbreviation": "CHA",
+    "Name": "Charlotte Hornets",
+    "Color": "#008ca8"
+  }
+]
