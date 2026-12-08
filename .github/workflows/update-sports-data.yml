@@ -1,9 +1,6 @@
 name: Update Sports Data
 
 on:
-  schedule:
-    # Runs daily at 06:00 UTC — adjust the cron expression to your preferred schedule
-    - cron: "0 6 * * 3"
   workflow_dispatch: # Allows manual runs from the Actions tab
 
 permissions:
