@@ -6,6 +6,7 @@
     "11": 6,
     "12": 9,
     "13": 5,
+    "15": 8,
     "Team Name": "Miami Hurricanes"
   },
   {
@@ -15,6 +16,7 @@
     "11": 1,
     "12": 4,
     "13": 11,
+    "15": 44,
     "Team Name": "UCLA Bruins"
   },
   {
@@ -24,6 +26,7 @@
     "11": 3,
     "12": 2,
     "13": 4,
+    "15": 4,
     "Team Name": "Utah Utes"
   },
   {
@@ -33,6 +36,7 @@
     "11": 20,
     "12": 23,
     "13": 16,
+    "15": 7,
     "Team Name": "UTSA Roadrunners"
   },
   {
@@ -42,6 +46,7 @@
     "11": 8,
     "12": 19,
     "13": 9,
+    "15": 6,
     "Team Name": "Indiana Hoosiers"
   },
   {
@@ -51,6 +56,7 @@
     "11": 21,
     "12": 24,
     "13": 20,
+    "15": 17,
     "Team Name": "BYU Cougars"
   },
   {
@@ -60,6 +66,7 @@
     "11": 53,
     "12": 74,
     "13": 50,
+    "15": 48,
     "Team Name": "South Florida Bulls"
   },
   {
@@ -69,6 +76,7 @@
     "11": 43,
     "12": 50,
     "13": 21,
+    "15": 14,
     "Team Name": "Northwestern Wildcats"
   },
   {
@@ -78,6 +86,7 @@
     "11": 28,
     "12": 21,
     "13": 18,
+    "15": 13,
     "Team Name": "Houston Cougars"
   },
   {
@@ -87,6 +96,7 @@
     "11": 31,
     "12": 43,
     "13": 56,
+    "15": 55,
     "Team Name": "Duke Blue Devils"
   },
   {
@@ -96,6 +106,7 @@
     "11": 27,
     "12": 39,
     "13": 29,
+    "15": 24,
     "Team Name": "Ohio State Buckeyes"
   },
   {
@@ -105,6 +116,7 @@
     "11": 18,
     "12": 31,
     "13": 66,
+    "15": 65,
     "Team Name": "Memphis Tigers"
   },
   {
@@ -114,6 +126,7 @@
     "11": 36,
     "12": 56,
     "13": 45,
+    "15": 64,
     "Team Name": "North Texas Mean Green"
   },
   {
@@ -123,6 +136,7 @@
     "11": 37,
     "12": 30,
     "13": 22,
+    "15": 21,
     "Team Name": "Arizona Wildcats"
   },
   {
@@ -132,6 +146,7 @@
     "11": 23,
     "12": 20,
     "13": 14,
+    "15": 10,
     "Team Name": "Iowa Hawkeyes"
   },
   {
@@ -141,6 +156,7 @@
     "11": 65,
     "12": 73,
     "13": 87,
+    "15": 85,
     "Team Name": "Virginia Tech Hokies"
   },
   {
@@ -150,6 +166,7 @@
     "11": 51,
     "12": 66,
     "13": 60,
+    "15": 58,
     "Team Name": "SMU Mustangs"
   },
   {
@@ -159,6 +176,7 @@
     "11": 46,
     "12": 37,
     "13": 27,
+    "15": 23,
     "Team Name": "USC Trojans"
   },
   {
@@ -168,6 +186,7 @@
     "11": 30,
     "12": 54,
     "13": 62,
+    "15": 60,
     "Team Name": "Pittsburgh Panthers"
   },
   {
@@ -177,6 +196,7 @@
     "11": 24,
     "12": 22,
     "13": 40,
+    "15": 36,
     "Team Name": "Nebraska Cornhuskers"
   },
   {
@@ -186,6 +206,7 @@
     "11": 38,
     "12": 34,
     "13": 55,
+    "15": 53,
     "Team Name": "Baylor Bears"
   },
   {
@@ -195,6 +216,7 @@
     "11": 25,
     "12": 10,
     "13": 36,
+    "15": 34,
     "Team Name": "Louisville Cardinals"
   },
   {
@@ -204,6 +226,7 @@
     "11": 73,
     "12": 85,
     "13": 53,
+    "15": 41,
     "Team Name": "Army Black Knights"
   },
   {
@@ -213,6 +236,7 @@
     "11": 13,
     "12": 17,
     "13": 38,
+    "15": 38,
     "Team Name": "Oregon Ducks"
   },
   {
@@ -222,6 +246,7 @@
     "11": 41,
     "12": 45,
     "13": 33,
+    "15": 32,
     "Team Name": "Washington Huskies"
   },
   {
@@ -231,6 +256,7 @@
     "11": 67,
     "12": 83,
     "13": 77,
+    "15": 74,
     "Team Name": "West Virginia Mountaineers"
   },
   {
@@ -240,6 +266,7 @@
     "11": 42,
     "12": 65,
     "13": 48,
+    "15": 49,
     "Team Name": "Oklahoma State Cowboys"
   },
   {
@@ -249,6 +276,7 @@
     "11": 85,
     "12": 64,
     "13": 76,
+    "15": 79,
     "Team Name": "Minnesota Golden Gophers"
   },
   {
@@ -258,6 +286,7 @@
     "11": 88,
     "12": 61,
     "13": 85,
+    "15": 84,
     "Team Name": "Michigan Wolverines"
   },
   {
@@ -267,6 +296,7 @@
     "11": 35,
     "12": 29,
     "13": 34,
+    "15": 31,
     "Team Name": "Tulsa Golden Hurricane"
   },
   {
@@ -276,6 +306,7 @@
     "11": 54,
     "12": 72,
     "13": 78,
+    "15": 78,
     "Team Name": "Illinois Fighting Illini"
   },
   {
@@ -285,6 +316,7 @@
     "11": 19,
     "12": 46,
     "13": 42,
+    "15": 42,
     "Team Name": "Penn State Nittany Lions"
   },
   {
@@ -294,6 +326,7 @@
     "11": 78,
     "12": 48,
     "13": 54,
+    "15": 52,
     "Team Name": "Florida Atlantic Owls"
   },
   {
@@ -303,6 +336,7 @@
     "11": 92,
     "12": 80,
     "13": 89,
+    "15": 86,
     "Team Name": "NC State Wolfpack"
   },
   {
@@ -312,6 +346,7 @@
     "11": 84,
     "12": 76,
     "13": 65,
+    "15": 66,
     "Team Name": "Clemson Tigers"
   },
   {
@@ -321,6 +356,7 @@
     "11": 64,
     "12": 71,
     "13": 61,
+    "15": 59,
     "Team Name": "Iowa State Cyclones"
   },
   {
@@ -330,6 +366,7 @@
     "11": 59,
     "12": 88,
     "13": 69,
+    "15": 67,
     "Team Name": "North Carolina Tar Heels"
   },
   {
@@ -339,6 +376,7 @@
     "11": 52,
     "12": 91,
     "13": 114,
+    "15": 114,
     "Team Name": "Syracuse Orange"
   },
   {
@@ -348,6 +386,7 @@
     "11": 109,
     "12": 94,
     "13": 99,
+    "15": 98,
     "Team Name": "Boston College Eagles"
   },
   {
@@ -357,6 +396,7 @@
     "11": 91,
     "12": 86,
     "13": 90,
+    "15": 88,
     "Team Name": "East Carolina Pirates"
   },
   {
@@ -366,6 +406,7 @@
     "11": 99,
     "12": 99,
     "13": 115,
+    "15": 117,
     "Team Name": "UAB Blazers"
   },
   {
@@ -375,6 +416,7 @@
     "11": 129,
     "12": 130,
     "13": 116,
+    "15": 115,
     "Team Name": "Temple Owls"
   },
   {
@@ -384,6 +426,7 @@
     "11": 134,
     "12": 126,
     "13": 126,
+    "15": 126,
     "Team Name": "Rice Owls"
   },
   {
@@ -393,6 +436,7 @@
     "11": 115,
     "12": 90,
     "13": 75,
+    "15": 94,
     "Team Name": "Navy Midshipmen"
   },
   {
@@ -402,6 +446,7 @@
     "11": 135,
     "12": 136,
     "13": 135,
+    "15": 135,
     "Team Name": "Charlotte 49ers"
   },
   {
@@ -411,6 +456,7 @@
     "11": 49,
     "12": 44,
     "13": 41,
+    "15": 37,
     "Team Name": "Virginia Cavaliers"
   },
   {
@@ -420,6 +466,7 @@
     "11": 97,
     "12": 93,
     "13": 91,
+    "15": 90,
     "Team Name": "Tulane Green Wave"
   },
   {
@@ -429,6 +476,7 @@
     "11": 76,
     "12": 98,
     "13": 102,
+    "15": 102,
     "Team Name": "Florida State Seminoles"
   },
   {
@@ -438,6 +486,7 @@
     "11": 82,
     "12": 62,
     "13": 67,
+    "15": 63,
     "Team Name": "Stanford Cardinal"
   },
   {
@@ -447,6 +496,7 @@
     "11": 120,
     "12": 127,
     "13": 108,
+    "15": 108,
     "Team Name": "California Golden Bears"
   },
   {
@@ -456,6 +506,7 @@
     "11": 105,
     "12": 110,
     "13": 123,
+    "15": 122,
     "Team Name": "Georgia Tech Yellow Jackets"
   },
   {
@@ -465,6 +516,7 @@
     "11": 4,
     "12": 3,
     "13": 2,
+    "15": 2,
     "Team Name": "Wake Forest Demon Deacons"
   },
   {
@@ -478,6 +530,7 @@
     "11": 70,
     "12": 42,
     "13": 57,
+    "15": 57,
     "Team Name": "Cincinnati Bearcats"
   },
   {
@@ -487,6 +540,7 @@
     "11": 79,
     "12": 95,
     "13": 92,
+    "15": 91,
     "Team Name": "Kansas Jayhawks"
   },
   {
@@ -496,6 +550,7 @@
     "11": 101,
     "12": 104,
     "13": 112,
+    "15": 112,
     "Team Name": "Kansas State Wildcats"
   },
   {
@@ -505,6 +560,7 @@
     "11": 2,
     "12": 1,
     "13": 1,
+    "15": 1,
     "Team Name": "Notre Dame Fighting Irish"
   },
   {
@@ -514,6 +570,7 @@
     "11": 12,
     "12": 12,
     "13": 13,
+    "15": 5,
     "Team Name": "New Mexico Lobos"
   },
   {
@@ -523,6 +580,7 @@
     "11": 10,
     "12": 11,
     "13": 7,
+    "15": 25,
     "Team Name": "Liberty Flames"
   },
   {
@@ -532,6 +590,7 @@
     "11": 15,
     "12": 16,
     "13": 10,
+    "15": 16,
     "Team Name": "North Dakota State Bison"
   },
   {
@@ -541,6 +600,7 @@
     "11": 14,
     "12": 14,
     "13": 8,
+    "15": 18,
     "Team Name": "Texas Tech Red Raiders"
   },
   {
@@ -550,6 +610,7 @@
     "11": 31,
     "12": 27,
     "13": 25,
+    "15": 19,
     "Team Name": "Toledo Rockets"
   },
   {
@@ -559,6 +620,7 @@
     "11": 33,
     "12": 25,
     "13": 44,
+    "15": 43,
     "Team Name": "Air Force Falcons"
   },
   {
@@ -568,6 +630,7 @@
     "11": 63,
     "12": 51,
     "13": 42,
+    "15": 46,
     "Team Name": "Jacksonville State Gamecocks"
   },
   {
@@ -577,6 +640,7 @@
     "11": 48,
     "12": 41,
     "13": 58,
+    "15": 56,
     "Team Name": "Western Michigan Broncos"
   },
   {
@@ -586,6 +650,7 @@
     "11": 68,
     "12": 40,
     "13": 39,
+    "15": 39,
     "Team Name": "Wisconsin Badgers"
   },
   {
@@ -595,6 +660,7 @@
     "11": 89,
     "12": 84,
     "13": 70,
+    "15": 68,
     "Team Name": "UNLV Rebels"
   },
   {
@@ -604,6 +670,7 @@
     "11": 66,
     "12": 49,
     "13": 47,
+    "15": 47,
     "Team Name": "Miami (OH) RedHawks"
   },
   {
@@ -613,6 +680,7 @@
     "11": 93,
     "12": 102,
     "13": 88,
+    "15": 87,
     "Team Name": "Massachusetts Minutemen"
   },
   {
@@ -622,6 +690,7 @@
     "11": 47,
     "12": 81,
     "13": 81,
+    "15": 77,
     "Team Name": "Wyoming Cowboys"
   },
   {
@@ -631,6 +700,7 @@
     "11": 57,
     "12": 82,
     "13": 86,
+    "15": 82,
     "Team Name": "TCU Horned Frogs"
   },
   {
@@ -640,6 +710,7 @@
     "11": 72,
     "12": 58,
     "13": 52,
+    "15": 51,
     "Team Name": "UConn Huskies"
   },
   {
@@ -649,6 +720,7 @@
     "11": 60,
     "12": 55,
     "13": 51,
+    "15": 71,
     "Team Name": "Buffalo Bulls"
   },
   {
@@ -658,6 +730,7 @@
     "11": 71,
     "12": 53,
     "13": 71,
+    "15": 69,
     "Team Name": "UCF Knights"
   },
   {
@@ -667,6 +740,7 @@
     "11": 62,
     "12": 67,
     "13": 80,
+    "15": 76,
     "Team Name": "Delaware Blue Hens"
   },
   {
@@ -676,6 +750,7 @@
     "11": 98,
     "12": 89,
     "13": 73,
+    "15": 72,
     "Team Name": "Middle Tennessee Blue Raiders"
   },
   {
@@ -685,6 +760,7 @@
     "11": 58,
     "12": 76,
     "13": 83,
+    "15": 81,
     "Team Name": "Arizona State Sun Devils"
   },
   {
@@ -694,6 +770,7 @@
     "11": 113,
     "12": 123,
     "13": 105,
+    "15": 105,
     "Team Name": "Eastern Michigan Eagles"
   },
   {
@@ -703,6 +780,7 @@
     "11": 104,
     "12": 116,
     "13": 117,
+    "15": 116,
     "Team Name": "San José State Spartans"
   },
   {
@@ -712,6 +790,7 @@
     "11": 69,
     "12": 79,
     "13": 59,
+    "15": 54,
     "Team Name": "Central Michigan Chippewas"
   },
   {
@@ -721,6 +800,7 @@
     "11": 110,
     "12": 114,
     "13": 122,
+    "15": 123,
     "Team Name": "Purdue Boilermakers"
   },
   {
@@ -730,6 +810,7 @@
     "11": 128,
     "12": 129,
     "13": 130,
+    "15": 130,
     "Team Name": "New Mexico State Aggies"
   },
   {
@@ -739,6 +820,7 @@
     "11": 116,
     "12": 105,
     "13": 118,
+    "15": 119,
     "Team Name": "Nevada Wolf Pack"
   },
   {
@@ -748,6 +830,7 @@
     "11": 108,
     "12": 112,
     "13": 120,
+    "15": 120,
     "Team Name": "Missouri State Bears"
   },
   {
@@ -757,6 +840,7 @@
     "11": 103,
     "12": 108,
     "13": 97,
+    "15": 97,
     "Team Name": "Colorado Buffaloes"
   },
   {
@@ -766,6 +850,7 @@
     "11": 123,
     "12": 122,
     "13": 103,
+    "15": 103,
     "Team Name": "Florida International Panthers"
   },
   {
@@ -775,6 +860,7 @@
     "11": 126,
     "12": 124,
     "13": 127,
+    "15": 127,
     "Team Name": "Ball State Cardinals"
   },
   {
@@ -784,6 +870,7 @@
     "11": 111,
     "12": 117,
     "13": 124,
+    "15": 124,
     "Team Name": "Western Kentucky Hilltoppers"
   },
   {
@@ -793,6 +880,7 @@
     "11": 80,
     "12": 97,
     "13": 93,
+    "15": 92,
     "Team Name": "Maryland Terrapins"
   },
   {
@@ -802,6 +890,7 @@
     "11": 95,
     "12": 92,
     "13": 82,
+    "15": 80,
     "Team Name": "Kennesaw State Owls"
   },
   {
@@ -811,6 +900,7 @@
     "11": 125,
     "12": 107,
     "13": 111,
+    "15": 110,
     "Team Name": "Rutgers Scarlet Knights"
   },
   {
@@ -820,6 +910,7 @@
     "11": 122,
     "12": 121,
     "13": 119,
+    "15": 118,
     "Team Name": "Hawai'i Rainbow Warriors"
   },
   {
@@ -829,6 +920,7 @@
     "11": 130,
     "12": 132,
     "13": 131,
+    "15": 131,
     "Team Name": "Kent State Golden Flashes"
   },
   {
@@ -838,6 +930,7 @@
     "11": 117,
     "12": 118,
     "13": 110,
+    "15": 111,
     "Team Name": "Michigan State Spartans"
   },
   {
@@ -847,6 +940,7 @@
     "11": 127,
     "12": 128,
     "13": 128,
+    "15": 128,
     "Team Name": "Bowling Green Falcons"
   },
   {
@@ -856,6 +950,7 @@
     "11": 132,
     "12": 133,
     "13": 134,
+    "15": 134,
     "Team Name": "Sam Houston Bearkats"
   },
   {
@@ -865,6 +960,7 @@
     "11": 133,
     "12": 135,
     "13": 137,
+    "15": 137,
     "Team Name": "Sacramento State Hornets"
   },
   {
@@ -874,6 +970,7 @@
     "11": 77,
     "12": 60,
     "13": 64,
+    "15": 61,
     "Team Name": "Ohio Bobcats"
   },
   {
@@ -883,6 +980,7 @@
     "11": 137,
     "12": 131,
     "13": 129,
+    "15": 129,
     "Team Name": "Akron Zips"
   },
   {
@@ -892,6 +990,7 @@
     "11": 136,
     "12": 137,
     "13": 138,
+    "15": 138,
     "Team Name": "UTEP Miners"
   },
   {
@@ -921,6 +1020,7 @@
     "11": 138,
     "12": 138,
     "13": 133,
+    "15": 133,
     "Team Name": "Northern Illinois Huskies"
   },
   {
@@ -1226,6 +1326,7 @@
     "11": 22,
     "12": 33,
     "13": 46,
+    "15": 45,
     "Team Name": "Kentucky Wildcats"
   },
   {
@@ -1235,6 +1336,7 @@
     "11": 5,
     "12": 5,
     "13": 3,
+    "15": 3,
     "Team Name": "Georgia Bulldogs"
   },
   {
@@ -1244,6 +1346,7 @@
     "11": 16,
     "12": 38,
     "13": 32,
+    "15": 28,
     "Team Name": "Boise State Broncos"
   },
   {
@@ -1253,6 +1356,7 @@
     "11": 50,
     "12": 47,
     "13": 28,
+    "15": 26,
     "Team Name": "James Madison Dukes"
   },
   {
@@ -1262,6 +1366,7 @@
     "11": 7,
     "12": 7,
     "13": 23,
+    "15": 40,
     "Team Name": "Louisiana Tech Bulldogs"
   },
   {
@@ -1271,6 +1376,7 @@
     "11": 8,
     "12": 8,
     "13": 15,
+    "15": 9,
     "Team Name": "Alabama Crimson Tide"
   },
   {
@@ -1280,6 +1386,7 @@
     "11": 40,
     "12": 13,
     "13": 26,
+    "15": 22,
     "Team Name": "Missouri Tigers"
   },
   {
@@ -1289,6 +1396,7 @@
     "11": 39,
     "12": 52,
     "13": 31,
+    "15": 30,
     "Team Name": "LSU Tigers"
   },
   {
@@ -1298,6 +1406,7 @@
     "11": 11,
     "12": 6,
     "13": 16,
+    "15": 11,
     "Team Name": "Tennessee Volunteers"
   },
   {
@@ -1307,6 +1416,7 @@
     "11": 17,
     "12": 15,
     "13": 6,
+    "15": 27,
     "Team Name": "Texas Longhorns"
   },
   {
@@ -1316,6 +1426,7 @@
     "11": 56,
     "12": 32,
     "13": 30,
+    "15": 29,
     "Team Name": "Ole Miss Rebels"
   },
   {
@@ -1325,6 +1436,7 @@
     "11": 87,
     "12": 68,
     "13": 74,
+    "15": 70,
     "Team Name": "Fresno State Bulldogs"
   },
   {
@@ -1334,6 +1446,7 @@
     "11": 81,
     "12": 63,
     "13": 49,
+    "15": 50,
     "Team Name": "Oregon State Beavers"
   },
   {
@@ -1343,6 +1456,7 @@
     "11": 34,
     "12": 28,
     "13": 23,
+    "15": 20,
     "Team Name": "Louisiana Ragin' Cajuns"
   },
   {
@@ -1352,6 +1466,7 @@
     "11": 44,
     "12": 36,
     "13": 35,
+    "15": 33,
     "Team Name": "Florida Gators"
   },
   {
@@ -1361,6 +1476,7 @@
     "11": 83,
     "12": 75,
     "13": 79,
+    "15": 75,
     "Team Name": "App State Mountaineers"
   },
   {
@@ -1370,6 +1486,7 @@
     "11": 100,
     "12": 102,
     "13": 99,
+    "15": 100,
     "Team Name": "Arkansas State Red Wolves"
   },
   {
@@ -1383,6 +1500,7 @@
     "11": 74,
     "12": 69,
     "13": 106,
+    "15": 107,
     "Team Name": "Georgia State Panthers"
   },
   {
@@ -1392,6 +1510,7 @@
     "11": 45,
     "12": 35,
     "13": 12,
+    "15": 15,
     "Team Name": "Georgia Southern Eagles"
   },
   {
@@ -1401,6 +1520,7 @@
     "11": 89,
     "12": 96,
     "13": 98,
+    "15": 99,
     "Team Name": "Texas A&M Aggies"
   },
   {
@@ -1410,6 +1530,7 @@
     "11": 119,
     "12": 120,
     "13": 125,
+    "15": 125,
     "Team Name": "Troy Trojans"
   },
   {
@@ -1419,6 +1540,7 @@
     "11": 86,
     "12": 78,
     "13": 63,
+    "15": 62,
     "Team Name": "South Alabama Jaguars"
   },
   {
@@ -1428,6 +1550,7 @@
     "11": 75,
     "12": 58,
     "13": 72,
+    "15": 73,
     "Team Name": "Texas State Bobcats"
   },
   {
@@ -1437,6 +1560,7 @@
     "11": 118,
     "12": 106,
     "13": 96,
+    "15": 95,
     "Team Name": "Marshall Thundering Herd"
   },
   {
@@ -1446,6 +1570,7 @@
     "11": 29,
     "12": 18,
     "13": 19,
+    "15": 12,
     "Team Name": "Auburn Tigers"
   },
   {
@@ -1455,6 +1580,7 @@
     "11": 26,
     "12": 26,
     "13": 37,
+    "15": 35,
     "Team Name": "Oklahoma Sooners"
   },
   {
@@ -1464,6 +1590,7 @@
     "11": 114,
     "12": 87,
     "13": 94,
+    "15": 96,
     "Team Name": "Mississippi State Bulldogs"
   },
   {
@@ -1473,6 +1600,7 @@
     "11": 107,
     "12": 109,
     "13": 107,
+    "15": 106,
     "Team Name": "Colorado State Rams"
   },
   {
@@ -1482,6 +1610,7 @@
     "11": 96,
     "12": 57,
     "13": 68,
+    "15": 89,
     "Team Name": "San Diego State Aztecs"
   },
   {
@@ -1491,6 +1620,7 @@
     "11": 102,
     "12": 111,
     "13": 121,
+    "15": 121,
     "Team Name": "Coastal Carolina Chanticleers"
   },
   {
@@ -1500,6 +1630,7 @@
     "11": 124,
     "12": 125,
     "13": 101,
+    "15": 101,
     "Team Name": "Southern Miss Golden Eagles"
   },
   {
@@ -1509,6 +1640,7 @@
     "11": 106,
     "12": 113,
     "13": 95,
+    "15": 93,
     "Team Name": "Utah State Aggies"
   },
   {
@@ -1518,6 +1650,7 @@
     "11": 61,
     "12": 100,
     "13": 104,
+    "15": 104,
     "Team Name": "Arkansas Razorbacks"
   },
   {
@@ -1527,6 +1660,7 @@
     "11": 94,
     "12": 101,
     "13": 113,
+    "15": 113,
     "Team Name": "Vanderbilt Commodores"
   },
   {
@@ -1536,6 +1670,7 @@
     "11": 112,
     "12": 115,
     "13": 132,
+    "15": 132,
     "Team Name": "Old Dominion Monarchs"
   },
   {
@@ -1545,6 +1680,7 @@
     "11": 121,
     "12": 119,
     "13": 109,
+    "15": 109,
     "Team Name": "Washington State Cougars"
   },
   {
@@ -1554,6 +1690,7 @@
     "11": 131,
     "12": 134,
     "13": 136,
+    "15": 136,
     "Team Name": "UL Monroe Warhawks"
   },
   {
@@ -1639,6 +1776,7 @@
     "11": 55,
     "12": 70,
     "13": 84,
+    "15": 83,
     "Team Name": "South Carolina Gamecocks"
   }
 ]
