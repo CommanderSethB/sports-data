@@ -1,8 +1,71 @@
 [
   {
     "teamID": "22",
+    "playerID": "4374045",
+    "playerName": "Teagan Quitoriano",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "22",
+    "playerID": "5099542",
+    "playerName": "Wydett Williams Jr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "22",
+    "playerID": "4426844",
+    "playerName": "Elijah Higgins",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "22",
+    "playerID": "4360739",
+    "playerName": "Simi Fehoko",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "22",
     "playerID": "4427728",
     "playerName": "Bam Knight",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "22",
+    "playerID": "4363538",
+    "playerName": "Chad Ryland",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "22",
+    "playerID": "3116449",
+    "playerName": "L.J. Collier",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "22",
+    "playerID": "4709718",
+    "playerName": "Jayden Williams",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "22",
+    "playerID": "3886633",
+    "playerName": "Hjalte Froholdt",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "22",
+    "playerID": "4428512",
+    "playerName": "Kedon Slovis",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -17,90 +80,34 @@
     "teamID": "22",
     "playerID": "4430841",
     "playerName": "Carson Beck",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "22",
-    "playerID": "4428512",
-    "playerName": "Kedon Slovis",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "22",
-    "playerID": "4429071",
-    "playerName": "Cody Simon",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "22",
-    "playerID": "4361272",
-    "playerName": "Eku Leota",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "22",
-    "playerID": "4698113",
-    "playerName": "Max Melton",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "22",
-    "playerID": "4367199",
-    "playerName": "Jon Gaines II",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "22",
-    "playerID": "5099542",
-    "playerName": "Wydett Williams Jr.",
+    "playerID": "4427401",
+    "playerName": "Jared Harrison-Hunte",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "22",
-    "playerID": "4040983",
-    "playerName": "Mack Wilson Sr.",
+    "playerID": "4431214",
+    "playerName": "Hayden Conner",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "22",
-    "playerID": "4569609",
-    "playerName": "Evan Hull",
+    "playerID": "5151948",
+    "playerName": "Joey Aguilar",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "22",
-    "playerID": "4426844",
-    "playerName": "Elijah Higgins",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "22",
-    "playerID": "4363538",
-    "playerName": "Chad Ryland",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "22",
-    "playerID": "4360739",
-    "playerName": "Simi Fehoko",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "22",
-    "playerID": "4699354",
-    "playerName": "Harrison Wallace III",
+    "playerID": "4613029",
+    "playerName": "Riley Wilson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -108,6 +115,13 @@
     "teamID": "22",
     "playerID": "4869132",
     "playerName": "Reggie Virgil",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "22",
+    "playerID": "4699354",
+    "playerName": "Harrison Wallace III",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -127,17 +141,17 @@
   },
   {
     "teamID": "22",
-    "playerID": "4244606",
-    "playerName": "Zaven Collins",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "2978247",
+    "playerName": "Isaac Seumalo",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "22",
-    "playerID": "5151948",
-    "playerName": "Joey Aguilar",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "4709695",
+    "playerName": "Karson Sharar",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "22",
@@ -148,115 +162,31 @@
   },
   {
     "teamID": "22",
-    "playerID": "4240619",
-    "playerName": "Zachary Carter",
+    "playerID": "4367199",
+    "playerName": "Jon Gaines II",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "22",
-    "playerID": "3127287",
-    "playerName": "Budda Baker",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "22",
-    "playerID": "4570738",
-    "playerName": "Ke'Shawn Williams",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "22",
-    "playerID": "3059722",
-    "playerName": "Zay Jones",
+    "playerID": "4361272",
+    "playerName": "Eku Leota",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "1",
-    "playerID": "4240596",
-    "playerName": "C.J. Henderson",
+    "playerID": "4426502",
+    "playerName": "Drake London",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "1",
-    "playerID": "4429014",
-    "playerName": "Gervon Dexter Sr.",
+    "playerID": "4430807",
+    "playerName": "Bijan Robinson",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
-  },
-  {
-    "teamID": "1",
-    "playerID": "4427090",
-    "playerName": "Brandon Dorlus",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "1",
-    "playerID": "4685590",
-    "playerName": "Cameron Williams",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "1",
-    "playerID": "4241474",
-    "playerName": "Brian Robinson Jr.",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "1",
-    "playerID": "4360248",
-    "playerName": "Kyle Pitts Sr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "1",
-    "playerID": "3917914",
-    "playerName": "Olamide Zaccheaus",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "1",
-    "playerID": "4376288",
-    "playerName": "LaCale London",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "1",
-    "playerID": "4431210",
-    "playerName": "Beaux Collins",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "1",
-    "playerID": "4431194",
-    "playerName": "Billy Bowman Jr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "1",
-    "playerID": "4870612",
-    "playerName": "Zachariah Branch",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "1",
-    "playerID": "4361409",
-    "playerName": "Jahan Dotson",
-    "injuryStatus": "Active",
-    "playerScore": 1
   },
   {
     "teamID": "1",
@@ -274,8 +204,22 @@
   },
   {
     "teamID": "1",
-    "playerID": "4427479",
-    "playerName": "Jamal Hill",
+    "playerID": "14012",
+    "playerName": "Andy Dalton",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4431194",
+    "playerName": "Billy Bowman Jr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "1",
+    "playerID": "4369886",
+    "playerName": "Chris Blair",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -288,29 +232,8 @@
   },
   {
     "teamID": "1",
-    "playerID": "14012",
-    "playerName": "Andy Dalton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "1",
-    "playerID": "4426502",
-    "playerName": "Drake London",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "1",
-    "playerID": "4430807",
-    "playerName": "Bijan Robinson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "1",
-    "playerID": "3045527",
-    "playerName": "Samson Ebukam",
+    "playerID": "4685477",
+    "playerName": "Jam Miller",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -323,15 +246,57 @@
   },
   {
     "teamID": "1",
-    "playerID": "4360386",
-    "playerName": "Sydney Brown",
+    "playerID": "3917914",
+    "playerName": "Olamide Zaccheaus",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "1",
-    "playerID": "4595343",
-    "playerName": "Kendal Daniels",
+    "playerID": "4685590",
+    "playerName": "Cameron Williams",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4360248",
+    "playerName": "Kyle Pitts Sr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4870612",
+    "playerName": "Zachariah Branch",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4361409",
+    "playerName": "Jahan Dotson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4241474",
+    "playerName": "Brian Robinson Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "3050916",
+    "playerName": "Mike Ford Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4376288",
+    "playerName": "LaCale London",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -344,8 +309,57 @@
   },
   {
     "teamID": "1",
-    "playerID": "4568510",
-    "playerName": "Matthew Bergeron",
+    "playerID": "3128303",
+    "playerName": "Josh Woods",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4240596",
+    "playerName": "C.J. Henderson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4595343",
+    "playerName": "Kendal Daniels",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4361510",
+    "playerName": "Cameron Thomas",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4426412",
+    "playerName": "Zach Harrison",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "1",
+    "playerID": "4360386",
+    "playerName": "Sydney Brown",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "33",
+    "playerID": "4876132",
+    "playerName": "Josh Cuevas",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "33",
+    "playerID": "2578570",
+    "playerName": "Jacoby Brissett",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -358,52 +372,10 @@
   },
   {
     "teamID": "33",
-    "playerID": "3052743",
-    "playerName": "Trey Hendrickson",
+    "playerID": "4694334",
+    "playerName": "Keyon Martin",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
-  },
-  {
-    "teamID": "33",
-    "playerID": "4832793",
-    "playerName": "Olaivavega Ioane",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "33",
-    "playerID": "4696882",
-    "playerName": "Devontez Walker",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "33",
-    "playerID": "4429615",
-    "playerName": "Zay Flowers",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "33",
-    "playerID": "4360939",
-    "playerName": "Rashod Bateman",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "33",
-    "playerID": "4697745",
-    "playerName": "Tyler Loop",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "33",
-    "playerID": "3916387",
-    "playerName": "Lamar Jackson",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
   },
   {
     "teamID": "33",
@@ -414,8 +386,43 @@
   },
   {
     "teamID": "33",
-    "playerID": "4243371",
-    "playerName": "Riley Patterson",
+    "playerID": "4697745",
+    "playerName": "Tyler Loop",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "33",
+    "playerID": "4430876",
+    "playerName": "Roger Rosengarten",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "33",
+    "playerID": "4360939",
+    "playerName": "Rashod Bateman",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "33",
+    "playerID": "3052743",
+    "playerName": "Trey Hendrickson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "33",
+    "playerID": "4696882",
+    "playerName": "Devontez Walker",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "33",
+    "playerID": "4429582",
+    "playerName": "Joe Fagnano",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -423,6 +430,13 @@
     "teamID": "33",
     "playerID": "4565311",
     "playerName": "Aeneas Peebles",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "33",
+    "playerID": "4685736",
+    "playerName": "Emery Jones Jr.",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -442,8 +456,15 @@
   },
   {
     "teamID": "33",
-    "playerID": "4702918",
-    "playerName": "Chandler Rivers",
+    "playerID": "2969961",
+    "playerName": "Rayshawn Jenkins",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "33",
+    "playerID": "5088338",
+    "playerName": "Elijah Sarratt",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -456,20 +477,6 @@
   },
   {
     "teamID": "33",
-    "playerID": "4038441",
-    "playerName": "Justice Hill",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "33",
-    "playerID": "2578570",
-    "playerName": "Jacoby Brissett",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "33",
     "playerID": "4870847",
     "playerName": "Ja'Kobi Lane",
     "injuryStatus": "Active",
@@ -477,8 +484,8 @@
   },
   {
     "teamID": "33",
-    "playerID": "4876132",
-    "playerName": "Josh Cuevas",
+    "playerID": "4429615",
+    "playerName": "Zay Flowers",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -491,43 +498,57 @@
   },
   {
     "teamID": "33",
-    "playerID": "4694334",
-    "playerName": "Keyon Martin",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "33",
-    "playerID": "3701582",
-    "playerName": "Chuma Edoga",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "33",
-    "playerID": "3858276",
-    "playerName": "Jaylinn Hawkins",
+    "playerID": "4038441",
+    "playerName": "Justice Hill",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "33",
-    "playerID": "4035245",
-    "playerName": "Nnamdi Madubuike",
+    "playerID": "3126356",
+    "playerName": "Marlon Humphrey",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "33",
-    "playerID": "5083656",
-    "playerName": "Bilhal Kone",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
+    "playerID": "4683188",
+    "playerName": "Mike Green",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "33",
+    "playerID": "4426372",
+    "playerName": "Adisa Isaac",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "2",
     "playerID": "4362506",
     "playerName": "Greg Rousseau",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "2",
+    "playerID": "4685347",
+    "playerName": "Zane Durant",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "2",
+    "playerID": "4688552",
+    "playerName": "Keleki Latu",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "2",
+    "playerID": "3127294",
+    "playerName": "Greg Gaines",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -540,36 +561,29 @@
   },
   {
     "teamID": "2",
-    "playerID": "4688552",
-    "playerName": "Keleki Latu",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "2",
-    "playerID": "4427348",
-    "playerName": "Te'Cory Couch",
+    "playerID": "4684527",
+    "playerName": "T.J. Sanders",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "2",
-    "playerID": "4242433",
-    "playerName": "Joshua Palmer",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
+    "playerID": "4683153",
+    "playerName": "Skyler Bell",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "2",
-    "playerID": "4401823",
-    "playerName": "Dee Alford",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
+    "playerID": "4869533",
+    "playerName": "Jude Bowry",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "2",
-    "playerID": "4241476",
-    "playerName": "Tyrell Shavers",
+    "playerID": "5076951",
+    "playerName": "Jalon Kilgore",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -598,34 +612,6 @@
     "teamID": "2",
     "playerID": "4635008",
     "playerName": "Keon Coleman",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "2",
-    "playerID": "4683153",
-    "playerName": "Skyler Bell",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "2",
-    "playerID": "4869533",
-    "playerName": "Jude Bowry",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "2",
-    "playerID": "5076951",
-    "playerName": "Jalon Kilgore",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "2",
-    "playerID": "4432715",
-    "playerName": "Landon Jackson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -666,6 +652,41 @@
   },
   {
     "teamID": "2",
+    "playerID": "4432715",
+    "playerName": "Landon Jackson",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "2",
+    "playerID": "4427348",
+    "playerName": "Te'Cory Couch",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "2",
+    "playerID": "4242433",
+    "playerName": "Joshua Palmer",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "2",
+    "playerID": "4401823",
+    "playerName": "Dee Alford",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "2",
+    "playerID": "4241476",
+    "playerName": "Tyrell Shavers",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "2",
     "playerID": "4033748",
     "playerName": "Connor McGovern",
     "injuryStatus": "Active",
@@ -679,65 +700,9 @@
     "playerScore": 1
   },
   {
-    "teamID": "2",
-    "playerID": "4259166",
-    "playerName": "Terrel Bernard",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "2",
-    "playerID": "4684527",
-    "playerName": "T.J. Sanders",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "2",
-    "playerID": "4037235",
-    "playerName": "Greg Dortch",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "29",
-    "playerID": "2576925",
-    "playerName": "Darren Waller",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "29",
-    "playerID": "4362647",
-    "playerName": "Damien Lewis",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "29",
-    "playerID": "4035495",
-    "playerName": "Derrick Brown",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "29",
-    "playerID": "4034948",
-    "playerName": "Feleipe Franks",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
     "teamID": "29",
     "playerID": "4360763",
     "playerName": "Brycen Tremayne",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "29",
-    "playerID": "4567096",
-    "playerName": "John Metchie III",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -750,10 +715,17 @@
   },
   {
     "teamID": "29",
+    "playerID": "2576925",
+    "playerName": "Darren Waller",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "29",
     "playerID": "4243256",
     "playerName": "Devin Lloyd",
-    "injuryStatus": "Out",
-    "playerScore": 0
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
   },
   {
     "teamID": "29",
@@ -771,17 +743,24 @@
   },
   {
     "teamID": "29",
-    "playerID": "4362847",
-    "playerName": "Jaycee Horn",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "29",
     "playerID": "4568263",
     "playerName": "Ryan Fitzgerald",
     "injuryStatus": "Active",
     "playerScore": 1
+  },
+  {
+    "teamID": "29",
+    "playerID": "4427132",
+    "playerName": "Ikem Ekwonu",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "29",
+    "playerID": "4362847",
+    "playerName": "Jaycee Horn",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
     "teamID": "29",
@@ -792,15 +771,15 @@
   },
   {
     "teamID": "29",
-    "playerID": "4428993",
-    "playerName": "Haynes King",
+    "playerID": "4874515",
+    "playerName": "Sam Hecht",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "29",
-    "playerID": "4874515",
-    "playerName": "Sam Hecht",
+    "playerID": "4240703",
+    "playerName": "Kenny Pickett",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -820,15 +799,15 @@
   },
   {
     "teamID": "29",
-    "playerID": "4372780",
-    "playerName": "Tommy Tremble",
+    "playerID": "4567096",
+    "playerName": "John Metchie III",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "29",
-    "playerID": "4685472",
-    "playerName": "Tetairoa McMillan",
+    "playerID": "4372780",
+    "playerName": "Tommy Tremble",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -848,38 +827,59 @@
   },
   {
     "teamID": "29",
+    "playerID": "4685472",
+    "playerName": "Tetairoa McMillan",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "29",
+    "playerID": "4362647",
+    "playerName": "Damien Lewis",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "29",
+    "playerID": "4428993",
+    "playerName": "Haynes King",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "29",
+    "playerID": "4034948",
+    "playerName": "Feleipe Franks",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "29",
+    "playerID": "4035495",
+    "playerName": "Derrick Brown",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "29",
+    "playerID": "4430034",
+    "playerName": "Xavier Legette",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "29",
     "playerID": "4431588",
     "playerName": "Ja'Tavion Sanders",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "29",
-    "playerID": "4427132",
-    "playerName": "Ikem Ekwonu",
-    "injuryStatus": "Out",
-    "playerScore": 0
-  },
-  {
-    "teamID": "29",
-    "playerID": "3917592",
-    "playerName": "Robert Hunt",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "29",
-    "playerID": "5151083",
-    "playerName": "Will Lee III",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
     "teamID": "3",
-    "playerID": "4239094",
-    "playerName": "Coby Bryant",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
+    "playerID": "4723086",
+    "playerName": "Colston Loveland",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "3",
@@ -890,22 +890,8 @@
   },
   {
     "teamID": "3",
-    "playerID": "4243315",
-    "playerName": "Salvon Ahmed",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "3",
-    "playerID": "4258595",
-    "playerName": "Cole Kmet",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "3",
-    "playerID": "4240900",
-    "playerName": "Buddy Johnson",
+    "playerID": "5160110",
+    "playerName": "Jahdae Walker",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -913,6 +899,34 @@
     "teamID": "3",
     "playerID": "5150662",
     "playerName": "Hayden Large",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "3",
+    "playerID": "3916577",
+    "playerName": "Cam Lewis",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "3",
+    "playerID": "3930040",
+    "playerName": "Jonah Jackson",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "3",
+    "playerID": "4240900",
+    "playerName": "Buddy Johnson",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "3",
+    "playerID": "4257364",
+    "playerName": "Zavier Scott",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
@@ -925,13 +939,6 @@
   },
   {
     "teamID": "3",
-    "playerID": "4259545",
-    "playerName": "D'Andre Swift",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "3",
     "playerID": "4683553",
     "playerName": "Austin Booker",
     "injuryStatus": "Questionable",
@@ -939,71 +946,43 @@
   },
   {
     "teamID": "3",
-    "playerID": "4432595",
-    "playerName": "Ozzy Trapilo",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "3",
-    "playerID": "3948283",
-    "playerName": "Stephen Carlson",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "3",
-    "playerID": "4036261",
-    "playerName": "Devin Bush",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "3",
-    "playerID": "4723086",
-    "playerName": "Colston Loveland",
-    "injuryStatus": "Out",
-    "playerScore": 0
-  },
-  {
-    "teamID": "3",
-    "playerID": "4379769",
-    "playerName": "Qadir Ismail",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "3",
-    "playerID": "3916577",
-    "playerName": "Cam Lewis",
+    "playerID": "4361093",
+    "playerName": "Kyler Gordon",
     "injuryStatus": "Doubtful",
     "playerScore": 0.25
   },
   {
     "teamID": "3",
-    "playerID": "4360319",
-    "playerName": "Jordan McFadden",
+    "playerID": "4243315",
+    "playerName": "Salvon Ahmed",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "3",
-    "playerID": "4911952",
-    "playerName": "Keyshaun Elliott",
+    "playerID": "4875381",
+    "playerName": "Jordan van den Berg",
     "injuryStatus": "Active",
     "playerScore": 1
+  },
+  {
+    "teamID": "3",
+    "playerID": "15168",
+    "playerName": "Case Keenum",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "3",
+    "playerID": "4242402",
+    "playerName": "Elijah Hicks",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
   },
   {
     "teamID": "3",
     "playerID": "4685504",
     "playerName": "Sam Roush",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "3",
-    "playerID": "17427",
-    "playerName": "Cairo Santos",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1016,8 +995,15 @@
   },
   {
     "teamID": "3",
-    "playerID": "4431611",
-    "playerName": "Caleb Williams",
+    "playerID": "17427",
+    "playerName": "Cairo Santos",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "3",
+    "playerID": "4608686",
+    "playerName": "Kyle Monangai",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1037,36 +1023,99 @@
   },
   {
     "teamID": "3",
-    "playerID": "4608686",
-    "playerName": "Kyle Monangai",
+    "playerID": "4259545",
+    "playerName": "D'Andre Swift",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "3",
-    "playerID": "15168",
-    "playerName": "Case Keenum",
+    "playerID": "4431611",
+    "playerName": "Caleb Williams",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "4",
-    "playerID": "3051746",
-    "playerName": "Oren Burks",
+    "teamID": "3",
+    "playerID": "4954445",
+    "playerName": "Dillon Thieneman",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "3",
+    "playerID": "4432595",
+    "playerName": "Ozzy Trapilo",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
     "teamID": "4",
-    "playerID": "3116748",
-    "playerName": "B.J. Hill",
+    "playerID": "4362238",
+    "playerName": "Chase Brown",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "4",
-    "playerID": "3127310",
-    "playerName": "Drew Sample",
+    "playerID": "4430065",
+    "playerName": "Cedric Johnson",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "4",
+    "playerID": "5092508",
+    "playerName": "Colbie Young",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "4",
+    "playerID": "4567098",
+    "playerName": "Jordan Battle",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "4",
+    "playerID": "3915511",
+    "playerName": "Joe Burrow",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "4",
+    "playerID": "3116389",
+    "playerName": "Samaje Perine",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "4",
+    "playerID": "4429946",
+    "playerName": "PJ Jules",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "4",
+    "playerID": "4570546",
+    "playerName": "Swayze Bozeman",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "4",
+    "playerID": "4360234",
+    "playerName": "Evan McPherson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "4",
+    "playerID": "4429299",
+    "playerName": "Tahj Brooks",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1079,13 +1128,6 @@
   },
   {
     "teamID": "4",
-    "playerID": "5085189",
-    "playerName": "Jack Endries",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "4",
     "playerID": "4368003",
     "playerName": "Andrei Iosivas",
     "injuryStatus": "Active",
@@ -1093,29 +1135,15 @@
   },
   {
     "teamID": "4",
-    "playerID": "5092508",
-    "playerName": "Colbie Young",
+    "playerID": "4690070",
+    "playerName": "Mitchell Tinsley",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "4",
-    "playerID": "4689117",
-    "playerName": "Brian Parker II",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "4",
-    "playerID": "4870866",
-    "playerName": "Connor Lew",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "4",
-    "playerID": "5081542",
-    "playerName": "Landon Robinson",
+    "playerID": "4879478",
+    "playerName": "Jacob Bayer",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1128,15 +1156,15 @@
   },
   {
     "teamID": "4",
-    "playerID": "4360234",
-    "playerName": "Evan McPherson",
+    "playerID": "4689117",
+    "playerName": "Brian Parker II",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "4",
-    "playerID": "3116389",
-    "playerName": "Samaje Perine",
+    "playerID": "5081542",
+    "playerName": "Landon Robinson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1156,20 +1184,6 @@
   },
   {
     "teamID": "4",
-    "playerID": "4362238",
-    "playerName": "Chase Brown",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "4",
-    "playerID": "3915511",
-    "playerName": "Joe Burrow",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "4",
     "playerID": "4362628",
     "playerName": "Ja'Marr Chase",
     "injuryStatus": "Active",
@@ -1177,106 +1191,43 @@
   },
   {
     "teamID": "4",
-    "playerID": "4690070",
-    "playerName": "Mitchell Tinsley",
+    "playerID": "3051746",
+    "playerName": "Oren Burks",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "4",
+    "playerID": "3116748",
+    "playerName": "B.J. Hill",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "4",
-    "playerID": "4427729",
-    "playerName": "Demetrius Knight Jr.",
+    "playerID": "3127310",
+    "playerName": "Drew Sample",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "4",
-    "playerID": "4431519",
-    "playerName": "Barrett Carter",
+    "playerID": "5085189",
+    "playerName": "Jack Endries",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "4",
-    "playerID": "4429299",
-    "playerName": "Tahj Brooks",
+    "playerID": "4870866",
+    "playerName": "Connor Lew",
     "injuryStatus": "Active",
     "playerScore": 1
-  },
-  {
-    "teamID": "4",
-    "playerID": "3125082",
-    "playerName": "Dalton Risner",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "4",
-    "playerID": "4240754",
-    "playerName": "Boye Mafe",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "4",
-    "playerID": "4247726",
-    "playerName": "Bryan Cook",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "5",
-    "playerID": "4832800",
-    "playerName": "Denzel Boston",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "5",
-    "playerID": "5083076",
-    "playerName": "Harold Fannin Jr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
   },
   {
     "teamID": "5",
     "playerID": "4685702",
     "playerName": "Quinshon Judkins",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "5",
-    "playerID": "4427963",
-    "playerName": "Isaiah McGuire",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "5",
-    "playerID": "3131498",
-    "playerName": "Tytus Howard",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "5",
-    "playerID": "3115485",
-    "playerName": "Elgton Jenkins",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "5",
-    "playerID": "3040471",
-    "playerName": "Maliek Collins",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "5",
-    "playerID": "4578085",
-    "playerName": "Jared Verse",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -1296,10 +1247,45 @@
   },
   {
     "teamID": "5",
+    "playerID": "4600415",
+    "playerName": "Mike Hall Jr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "5",
     "playerID": "4258620",
     "playerName": "Andre Szmyt",
     "injuryStatus": "Active",
     "playerScore": 1
+  },
+  {
+    "teamID": "5",
+    "playerID": "4241463",
+    "playerName": "Jerry Jeudy",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "5",
+    "playerID": "3131498",
+    "playerName": "Tytus Howard",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "5",
+    "playerID": "4379397",
+    "playerName": "Tyson Campbell",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "5",
+    "playerID": "3110565",
+    "playerName": "Quincy Williams",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "5",
@@ -1324,22 +1310,15 @@
   },
   {
     "teamID": "5",
-    "playerID": "4712579",
-    "playerName": "Dillon Bell",
+    "playerID": "4808839",
+    "playerName": "Isaiah Bond",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "5",
-    "playerID": "4241463",
-    "playerName": "Jerry Jeudy",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "5",
-    "playerID": "4432762",
-    "playerName": "Shedeur Sanders",
+    "playerID": "4832800",
+    "playerName": "Denzel Boston",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1352,8 +1331,8 @@
   },
   {
     "teamID": "5",
-    "playerID": "5081397",
-    "playerName": "Dylan Sampson",
+    "playerID": "4432762",
+    "playerName": "Shedeur Sanders",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1366,8 +1345,15 @@
   },
   {
     "teamID": "5",
-    "playerID": "4600415",
-    "playerName": "Mike Hall Jr.",
+    "playerID": "5081397",
+    "playerName": "Dylan Sampson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "5",
+    "playerID": "5083076",
+    "playerName": "Harold Fannin Jr.",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1380,22 +1366,155 @@
   },
   {
     "teamID": "5",
-    "playerID": "4808839",
-    "playerName": "Isaiah Bond",
+    "playerID": "3115485",
+    "playerName": "Elgton Jenkins",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "5",
-    "playerID": "3115336",
-    "playerName": "Derek Barnett",
+    "playerID": "3040471",
+    "playerName": "Maliek Collins",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "5",
-    "playerID": "3110565",
-    "playerName": "Quincy Williams",
+    "playerID": "4578085",
+    "playerName": "Jared Verse",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "5",
+    "playerID": "4427963",
+    "playerName": "Isaiah McGuire",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "5",
+    "playerID": "4712579",
+    "playerName": "Dillon Bell",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4242355",
+    "playerName": "Jake Ferguson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "6",
+    "playerID": "4372096",
+    "playerName": "Luke Schoonmaker",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "3676833",
+    "playerName": "KaVontae Turpin",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4360967",
+    "playerName": "Brevyn Spann-Ford",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "3953687",
+    "playerName": "Brandon Aubrey",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "5095865",
+    "playerName": "Shavon Revel Jr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "6",
+    "playerID": "5083754",
+    "playerName": "Ryan Flournoy",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4808759",
+    "playerName": "Camden Brown",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4429249",
+    "playerName": "Justin Barron",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4362066",
+    "playerName": "Elijah Klein",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4595352",
+    "playerName": "Alijah Clark",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "2577417",
+    "playerName": "Dak Prescott",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4426354",
+    "playerName": "George Pickens",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4241389",
+    "playerName": "CeeDee Lamb",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4361579",
+    "playerName": "Javonte Williams",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "6",
+    "playerID": "4384549",
+    "playerName": "Cobie Durant",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "6",
+    "playerID": "4426485",
+    "playerName": "Jonathan Mingo",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1408,64 +1527,8 @@
   },
   {
     "teamID": "6",
-    "playerID": "3676833",
-    "playerName": "KaVontae Turpin",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "6",
-    "playerID": "4241389",
-    "playerName": "CeeDee Lamb",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4242355",
-    "playerName": "Jake Ferguson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "6",
-    "playerID": "4361579",
-    "playerName": "Javonte Williams",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4426485",
-    "playerName": "Jonathan Mingo",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "6",
     "playerID": "4383396",
     "playerName": "Hunter Luepke",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4372096",
-    "playerName": "Luke Schoonmaker",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4599739",
-    "playerName": "Kendre Miller",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4360967",
-    "playerName": "Brevyn Spann-Ford",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1492,41 +1555,6 @@
   },
   {
     "teamID": "6",
-    "playerID": "4362066",
-    "playerName": "Elijah Klein",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "5083754",
-    "playerName": "Ryan Flournoy",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4426354",
-    "playerName": "George Pickens",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "2577417",
-    "playerName": "Dak Prescott",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "3953687",
-    "playerName": "Brandon Aubrey",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
     "playerID": "4685120",
     "playerName": "T.J. Bass",
     "injuryStatus": "IR",
@@ -1547,48 +1575,6 @@
     "playerScore": 1
   },
   {
-    "teamID": "6",
-    "playerID": "4710067",
-    "playerName": "Malachi Lawrence",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "3929850",
-    "playerName": "P.J. Locke",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4040982",
-    "playerName": "Quinnen Williams",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "6",
-    "playerID": "4808759",
-    "playerName": "Camden Brown",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
-    "playerID": "4040608",
-    "playerName": "Jonathon Cooper",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "7",
-    "playerID": "4037559",
-    "playerName": "Devon Key",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
     "teamID": "7",
     "playerID": "4686472",
     "playerName": "Marvin Mims Jr.",
@@ -1597,15 +1583,29 @@
   },
   {
     "teamID": "7",
-    "playerID": "4431280",
-    "playerName": "Troy Franklin",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "3052885",
+    "playerName": "Mike McGlinchey",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "7",
-    "playerID": "4039007",
-    "playerName": "Taylor Rapp",
+    "playerID": "4428503",
+    "playerName": "JL Skinner",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "7",
+    "playerID": "4066109",
+    "playerName": "Eyioma Uwazurike",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "7",
+    "playerID": "4040608",
+    "playerName": "Jonathon Cooper",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -1618,29 +1618,8 @@
   },
   {
     "teamID": "7",
-    "playerID": "3911853",
-    "playerName": "Adam Trautman",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
     "playerID": "2985659",
     "playerName": "Wil Lutz",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
-    "playerID": "4868598",
-    "playerName": "Kage Casey",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
-    "playerID": "4683535",
-    "playerName": "Tyler Onyedim",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1653,6 +1632,34 @@
   },
   {
     "teamID": "7",
+    "playerID": "4241820",
+    "playerName": "Sam Ehlinger",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "7",
+    "playerID": "4868598",
+    "playerName": "Kage Casey",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "7",
+    "playerID": "4039007",
+    "playerName": "Taylor Rapp",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "7",
+    "playerID": "3911853",
+    "playerName": "Adam Trautman",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "7",
     "playerID": "3128429",
     "playerName": "Courtland Sutton",
     "injuryStatus": "Active",
@@ -1660,8 +1667,8 @@
   },
   {
     "teamID": "7",
-    "playerID": "4600981",
-    "playerName": "Pat Bryant",
+    "playerID": "4431280",
+    "playerName": "Troy Franklin",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1681,6 +1688,13 @@
   },
   {
     "teamID": "7",
+    "playerID": "4600981",
+    "playerName": "Pat Bryant",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "7",
     "playerID": "4702555",
     "playerName": "Jonah Coleman",
     "injuryStatus": "Active",
@@ -1690,6 +1704,27 @@
     "teamID": "7",
     "playerID": "4426338",
     "playerName": "Bo Nix",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "7",
+    "playerID": "2612151",
+    "playerName": "Alex Singleton",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "7",
+    "playerID": "4037559",
+    "playerName": "Devon Key",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "7",
+    "playerID": "4683535",
+    "playerName": "Tyler Onyedim",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1709,87 +1744,31 @@
   },
   {
     "teamID": "7",
-    "playerID": "4066109",
-    "playerName": "Eyioma Uwazurike",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
-    "playerID": "4241820",
-    "playerName": "Sam Ehlinger",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
-    "playerID": "2612151",
-    "playerName": "Alex Singleton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
     "playerID": "4432208",
     "playerName": "Caleb Lohner",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
-    "teamID": "7",
-    "playerID": "4362748",
-    "playerName": "Tyler Badie",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "7",
-    "playerID": "3892775",
-    "playerName": "Jarrett Stidham",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
     "teamID": "8",
-    "playerID": "2580216",
-    "playerName": "DeAndre Carter",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "8",
-    "playerID": "3045463",
-    "playerName": "Chuck Clark",
-    "injuryStatus": "Suspended",
-    "playerScore": -0.5
+    "playerID": "4361529",
+    "playerName": "Isiah Pacheco",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "8",
     "playerID": "4912274",
     "playerName": "Sione Vaki",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "8",
-    "playerID": "4429795",
-    "playerName": "Jahmyr Gibbs",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "8",
-    "playerID": "4383429",
-    "playerName": "Jacob Saylors",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "8",
-    "playerID": "4035270",
-    "playerName": "Devin Cochran",
-    "injuryStatus": "Out",
-    "playerScore": 0
+    "playerID": "4374302",
+    "playerName": "Amon-Ra St. Brown",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "8",
@@ -1807,15 +1786,15 @@
   },
   {
     "teamID": "8",
-    "playerID": "4429187",
-    "playerName": "Seth McLaughlin",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "5123663",
+    "playerName": "Isaac TeSlaa",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "8",
-    "playerID": "5123663",
-    "playerName": "Isaac TeSlaa",
+    "playerID": "4383429",
+    "playerName": "Jacob Saylors",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1828,6 +1807,13 @@
   },
   {
     "teamID": "8",
+    "playerID": "3045463",
+    "playerName": "Chuck Clark",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "8",
     "playerID": "5081450",
     "playerName": "Blake Miller",
     "injuryStatus": "Out",
@@ -1835,22 +1821,15 @@
   },
   {
     "teamID": "8",
-    "playerID": "5093004",
-    "playerName": "Keith Abney II",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "4035270",
+    "playerName": "Devin Cochran",
+    "injuryStatus": "Out",
+    "playerScore": 0
   },
   {
     "teamID": "8",
     "playerID": "4430027",
     "playerName": "Sam LaPorta",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "8",
-    "playerID": "4361529",
-    "playerName": "Isiah Pacheco",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1870,8 +1849,43 @@
   },
   {
     "teamID": "8",
-    "playerID": "4374302",
-    "playerName": "Amon-Ra St. Brown",
+    "playerID": "4429795",
+    "playerName": "Jahmyr Gibbs",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "8",
+    "playerID": "4372459",
+    "playerName": "Christian Izien",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "8",
+    "playerID": "4429187",
+    "playerName": "Seth McLaughlin",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "8",
+    "playerID": "5209589",
+    "playerName": "Giovanni Manu",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "8",
+    "playerID": "4569323",
+    "playerName": "Thomas Harper",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "8",
+    "playerID": "5093004",
+    "playerName": "Keith Abney II",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1911,16 +1925,23 @@
     "playerScore": 1
   },
   {
-    "teamID": "8",
-    "playerID": "4245144",
-    "playerName": "Tay Martin",
+    "teamID": "9",
+    "playerID": "4248528",
+    "playerName": "Christian Watson",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "9",
+    "playerID": "4819231",
+    "playerName": "Kaleb Johnson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "8",
-    "playerID": "4429035",
-    "playerName": "Tate Ratledge",
+    "teamID": "9",
+    "playerID": "4242390",
+    "playerName": "Aaron Banks",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1933,8 +1954,8 @@
   },
   {
     "teamID": "9",
-    "playerID": "4361423",
-    "playerName": "Micah Parsons",
+    "playerID": "4427356",
+    "playerName": "Kamal Hadden",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -1947,15 +1968,8 @@
   },
   {
     "teamID": "9",
-    "playerID": "4572680",
-    "playerName": "Tucker Kraft",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "9",
-    "playerID": "4819231",
-    "playerName": "Kaleb Johnson",
+    "playerID": "4869461",
+    "playerName": "Trey Smack",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -1963,8 +1977,36 @@
     "teamID": "9",
     "playerID": "5076652",
     "playerName": "Brandon Cisse",
-    "injuryStatus": "Out",
-    "playerScore": 0
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "9",
+    "playerID": "3054212",
+    "playerName": "Jonnu Smith",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "9",
+    "playerID": "4360887",
+    "playerName": "Donovan Jennings",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "9",
+    "playerID": "4683308",
+    "playerName": "Tanner Arkin",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "9",
+    "playerID": "4569661",
+    "playerName": "Jager Burton",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "9",
@@ -1982,22 +2024,29 @@
   },
   {
     "teamID": "9",
+    "playerID": "4701936",
+    "playerName": "Matthew Golden",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "9",
+    "playerID": "4036378",
+    "playerName": "Jordan Love",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "9",
+    "playerID": "4429023",
+    "playerName": "MarShawn Lloyd",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "9",
     "playerID": "4430191",
     "playerName": "Skyy Moore",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "9",
-    "playerID": "4242390",
-    "playerName": "Aaron Banks",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "9",
-    "playerID": "4869461",
-    "playerName": "Trey Smack",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2005,8 +2054,36 @@
     "teamID": "9",
     "playerID": "4373423",
     "playerName": "Karl Brooks",
-    "injuryStatus": "Doubtful",
-    "playerScore": 0.25
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "9",
+    "playerID": "4683059",
+    "playerName": "Collin Oliver",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "9",
+    "playerID": "4429136",
+    "playerName": "Warren Brinson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "9",
+    "playerID": "4361423",
+    "playerName": "Micah Parsons",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "9",
+    "playerID": "4572680",
+    "playerName": "Tucker Kraft",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
     "teamID": "9",
@@ -2023,79 +2100,9 @@
     "playerScore": 1
   },
   {
-    "teamID": "9",
-    "playerID": "3054212",
-    "playerName": "Jonnu Smith",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4569661",
-    "playerName": "Jager Burton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4258206",
-    "playerName": "Benjamin St-Juste",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4360887",
-    "playerName": "Donovan Jennings",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4887255",
-    "playerName": "Anthony Campbell",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4248528",
-    "playerName": "Christian Watson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4036378",
-    "playerName": "Jordan Love",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4701936",
-    "playerName": "Matthew Golden",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4428037",
-    "playerName": "Jacob Monk",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4426411",
-    "playerName": "Sean Rhyan",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "9",
-    "playerID": "4259762",
-    "playerName": "Jonathan Ford",
+    "teamID": "34",
+    "playerID": "4362478",
+    "playerName": "Emari Demercado",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2108,13 +2115,6 @@
   },
   {
     "teamID": "34",
-    "playerID": "4429022",
-    "playerName": "Kayshon Boutte",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "34",
     "playerID": "4366031",
     "playerName": "Tank Dell",
     "injuryStatus": "Questionable",
@@ -2124,71 +2124,36 @@
     "teamID": "34",
     "playerID": "4686422",
     "playerName": "Xavier Hutchinson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "34",
-    "playerID": "4046716",
-    "playerName": "Naquan Jones",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "4426434",
+    "playerName": "Derek Stingley Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "34",
+    "playerID": "16734",
+    "playerName": "Jadeveon Clowney",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "34",
+    "playerID": "4685724",
+    "playerName": "Will Anderson Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "34",
     "playerID": "4243956",
     "playerName": "Reed Blankenship",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "34",
-    "playerID": "4360189",
-    "playerName": "Logan Hall",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "34",
-    "playerID": "4362478",
-    "playerName": "Emari Demercado",
     "injuryStatus": "Active",
     "playerScore": 1
-  },
-  {
-    "teamID": "34",
-    "playerID": "4432699",
-    "playerName": "Blake Fisher",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "34",
-    "playerID": "4372030",
-    "playerName": "Christian Barmore",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "34",
-    "playerID": "3043109",
-    "playerName": "Trent Brown",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "34",
-    "playerID": "4429693",
-    "playerName": "Aireontae Ersery",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "34",
-    "playerID": "4033812",
-    "playerName": "Jake Hansen",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
   },
   {
     "teamID": "34",
@@ -2199,22 +2164,64 @@
   },
   {
     "teamID": "34",
-    "playerID": "3045474",
-    "playerName": "Wyatt Teller",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "4374066",
+    "playerName": "Dylan Horton",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
     "teamID": "34",
-    "playerID": "4362504",
-    "playerName": "Brevin Jordan",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "4242227",
+    "playerName": "Ed Ingram",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "34",
+    "playerID": "4360189",
+    "playerName": "Logan Hall",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "34",
     "playerID": "2971573",
     "playerName": "Ka'imi Fairbairn",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "34",
+    "playerID": "4033812",
+    "playerName": "Jake Hansen",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "34",
+    "playerID": "4244300",
+    "playerName": "Dominique Robinson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "34",
+    "playerID": "4361366",
+    "playerName": "Tommy Togiai",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "34",
+    "playerID": "4429022",
+    "playerName": "Kayshon Boutte",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "34",
+    "playerID": "3045474",
+    "playerName": "Wyatt Teller",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2255,85 +2262,15 @@
   },
   {
     "teamID": "34",
-    "playerID": "4242227",
-    "playerName": "Ed Ingram",
+    "playerID": "4426350",
+    "playerName": "Henry To'oTo'o",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "34",
-    "playerID": "4372716",
-    "playerName": "Nikko Remigio",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "34",
-    "playerID": "2976560",
-    "playerName": "Danielle Hunter",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "11",
-    "playerID": "4040774",
-    "playerName": "Harrison Bryant",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "11",
-    "playerID": "4427250",
-    "playerName": "Sauce Gardner",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "3843843",
-    "playerName": "Arden Key",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "4722908",
-    "playerName": "Drew Ogletree",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "4362523",
-    "playerName": "Will Mallory",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "4061956",
-    "playerName": "Ashton Dulin",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "4686468",
-    "playerName": "Seth McGowan",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "4360078",
-    "playerName": "Alec Pierce",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "4683151",
-    "playerName": "Deion Burks",
+    "playerID": "3043109",
+    "playerName": "Trent Brown",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2346,6 +2283,20 @@
   },
   {
     "teamID": "11",
+    "playerID": "4061956",
+    "playerName": "Ashton Dulin",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "11",
+    "playerID": "4683151",
+    "playerName": "Deion Burks",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "11",
     "playerID": "4571557",
     "playerName": "Spencer Shrader",
     "injuryStatus": "Active",
@@ -2353,8 +2304,78 @@
   },
   {
     "teamID": "11",
-    "playerID": "5153072",
-    "playerName": "Kapena Gushiken",
+    "playerID": "3917142",
+    "playerName": "Akeem Davis-Gaither",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "4722908",
+    "playerName": "Drew Ogletree",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "3843843",
+    "playerName": "Arden Key",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "4240896",
+    "playerName": "Micheal Clemons",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "4870598",
+    "playerName": "CJ Allen",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "4058825",
+    "playerName": "Grover Stewart",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "4360078",
+    "playerName": "Alec Pierce",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "3051889",
+    "playerName": "Laquon Treadwell",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "11",
+    "playerID": "4429684",
+    "playerName": "Anthony Gould",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "11",
+    "playerID": "4685970",
+    "playerName": "Kenneth Harris",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "11",
+    "playerID": "4692033",
+    "playerName": "Tim Smith",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2374,22 +2395,15 @@
   },
   {
     "teamID": "11",
-    "playerID": "4429684",
-    "playerName": "Anthony Gould",
+    "playerID": "4039034",
+    "playerName": "Shane Buechele",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "11",
-    "playerID": "4050373",
-    "playerName": "Quez Watkins",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "11",
-    "playerID": "3051889",
-    "playerName": "Laquon Treadwell",
+    "playerID": "4686468",
+    "playerName": "Seth McGowan",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2416,66 +2430,24 @@
   },
   {
     "teamID": "11",
-    "playerID": "4039034",
-    "playerName": "Shane Buechele",
+    "playerID": "4682909",
+    "playerName": "Justin Walley",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "11",
+    "playerID": "4695991",
+    "playerName": "Johnathan Edwards",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "11",
-    "playerID": "4240896",
-    "playerName": "Micheal Clemons",
+    "playerID": "4362523",
+    "playerName": "Will Mallory",
     "injuryStatus": "IR",
     "playerScore": -0.5
-  },
-  {
-    "teamID": "11",
-    "playerID": "4892240",
-    "playerName": "Jalen Travis",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "11",
-    "playerID": "3863182",
-    "playerName": "Jerry Tillery",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "11",
-    "playerID": "4037361",
-    "playerName": "Charvarius Ward",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
-    "playerID": "4362619",
-    "playerName": "Chris Rodriguez Jr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
-    "playerID": "4882093",
-    "playerName": "Bhayshul Tuten",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "30",
-    "playerID": "4429168",
-    "playerName": "Antonio Johnson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "30",
-    "playerID": "4334300",
-    "playerName": "Dennis Gardeck",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
   },
   {
     "teamID": "30",
@@ -2486,38 +2458,31 @@
   },
   {
     "teamID": "30",
-    "playerID": "4432620",
-    "playerName": "Parker Washington",
+    "playerID": "2576336",
+    "playerName": "Ameer Abdullah",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4035791",
+    "playerName": "Cole Van Lanen",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "30",
+    "playerID": "4576129",
+    "playerName": "Jalen McLeod",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "30",
-    "playerID": "4917427",
-    "playerName": "Tanner Koziol",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
-    "playerID": "4911851",
-    "playerName": "LeQuint Allen Jr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
-    "playerID": "4686248",
-    "playerName": "Nate Boerkircher",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
-    "playerID": "2576336",
-    "playerName": "Ameer Abdullah",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "4360502",
+    "playerName": "Kaevon Merriweather",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "30",
@@ -2535,29 +2500,15 @@
   },
   {
     "teamID": "30",
-    "playerID": "4576129",
-    "playerName": "Jalen McLeod",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "30",
-    "playerID": "4432773",
-    "playerName": "Brian Thomas Jr.",
+    "playerID": "4241985",
+    "playerName": "J.K. Dobbins",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "30",
-    "playerID": "4889929",
-    "playerName": "Quinn Ewers",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
-    "playerID": "4430539",
-    "playerName": "Brenton Strange",
+    "playerID": "4879194",
+    "playerName": "Josh Cameron",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2577,13 +2528,6 @@
   },
   {
     "teamID": "30",
-    "playerID": "4360502",
-    "playerName": "Kaevon Merriweather",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
     "playerID": "4912185",
     "playerName": "Jalen Huskey",
     "injuryStatus": "Active",
@@ -2598,15 +2542,8 @@
   },
   {
     "teamID": "30",
-    "playerID": "4879194",
-    "playerName": "Josh Cameron",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "30",
-    "playerID": "4241985",
-    "playerName": "J.K. Dobbins",
+    "playerID": "4430539",
+    "playerName": "Brenton Strange",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2619,92 +2556,85 @@
   },
   {
     "teamID": "30",
-    "playerID": "4683347",
-    "playerName": "Caleb Ransaw",
+    "playerID": "4362619",
+    "playerName": "Chris Rodriguez Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4432773",
+    "playerName": "Brian Thomas Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4432620",
+    "playerName": "Parker Washington",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4889929",
+    "playerName": "Quinn Ewers",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4882093",
+    "playerName": "Bhayshul Tuten",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4360964",
+    "playerName": "Daniel Faalele",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "30",
+    "playerID": "4911851",
+    "playerName": "LeQuint Allen Jr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "30",
+    "playerID": "4334300",
+    "playerName": "Dennis Gardeck",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4429168",
+    "playerName": "Antonio Johnson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "30",
+    "playerID": "4917427",
+    "playerName": "Tanner Koziol",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "12",
-    "playerID": "3055899",
-    "playerName": "Harrison Butker",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "4241385",
+    "playerName": "Creed Humphrey",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "12",
     "playerID": "15683",
     "playerName": "Justin Tucker",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "5278708",
-    "playerName": "Melvin Smith Jr.",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "12",
-    "playerID": "4431196",
-    "playerName": "Jake Briningstool",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "4591008",
-    "playerName": "Omarr Norman-Lott",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "12",
-    "playerID": "4240472",
-    "playerName": "Noah Gray",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "4361340",
-    "playerName": "Tyreke Smith",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "4602984",
-    "playerName": "Diego Pounds",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "4431561",
-    "playerName": "Bryson Eason",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "3139477",
-    "playerName": "Patrick Mahomes",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "12",
-    "playerID": "4832955",
-    "playerName": "Emmett Johnson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "4683062",
-    "playerName": "Xavier Worthy",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2717,8 +2647,43 @@
   },
   {
     "teamID": "12",
-    "playerID": "4688813",
-    "playerName": "Josh Downs",
+    "playerID": "4240472",
+    "playerName": "Noah Gray",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
+    "playerID": "4683062",
+    "playerName": "Xavier Worthy",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
+    "playerID": "4832955",
+    "playerName": "Emmett Johnson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
+    "playerID": "4043041",
+    "playerName": "Jaylon Moore",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "12",
+    "playerID": "4431561",
+    "playerName": "Bryson Eason",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "12",
+    "playerID": "4602984",
+    "playerName": "Diego Pounds",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2726,6 +2691,20 @@
     "teamID": "12",
     "playerID": "4428331",
     "playerName": "Rashee Rice",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
+    "playerID": "3139477",
+    "playerName": "Patrick Mahomes",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
+    "playerID": "4688813",
+    "playerName": "Josh Downs",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2745,8 +2724,22 @@
   },
   {
     "teamID": "12",
-    "playerID": "4566190",
-    "playerName": "Kahlil Benson",
+    "playerID": "4612387",
+    "playerName": "Felix Anudike-Uzomah",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "12",
+    "playerID": "4591008",
+    "playerName": "Omarr Norman-Lott",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "12",
+    "playerID": "4602389",
+    "playerName": "Jeffrey Bassa",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2759,50 +2752,64 @@
   },
   {
     "teamID": "12",
+    "playerID": "3055899",
+    "playerName": "Harrison Butker",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
     "playerID": "4040432",
     "playerName": "L'Jarius Sneed",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
+    "playerID": "4685489",
+    "playerName": "Jaydn Ott",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "12",
+    "playerID": "5278708",
+    "playerName": "Melvin Smith Jr.",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
     "teamID": "12",
-    "playerID": "4373280",
-    "playerName": "Joshua Ezeudu",
+    "playerID": "4431196",
+    "playerName": "Jake Briningstool",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "12",
-    "playerID": "4043041",
-    "playerName": "Jaylon Moore",
+    "playerID": "4361340",
+    "playerName": "Tyreke Smith",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "12",
-    "playerID": "5081927",
-    "playerName": "R Mason Thomas",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "4242459",
-    "playerName": "Trey Smith",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "12",
-    "playerID": "4871063",
-    "playerName": "Peter Woods",
+    "playerID": "4566190",
+    "playerName": "Kahlil Benson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "13",
-    "playerID": "4382466",
-    "playerName": "Jalen Nailor",
+    "playerID": "4685978",
+    "playerName": "Darrell Luter Jr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "13",
+    "playerID": "4430896",
+    "playerName": "JJ Pegues",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -2815,38 +2822,17 @@
   },
   {
     "teamID": "13",
-    "playerID": "4430896",
-    "playerName": "JJ Pegues",
+    "playerID": "4249087",
+    "playerName": "Matt Gay",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "13",
-    "playerID": "4432665",
-    "playerName": "Brock Bowers",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "13",
-    "playerID": "4685978",
-    "playerName": "Darrell Luter Jr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "13",
-    "playerID": "4374187",
-    "playerName": "Deven Thompkins",
+    "playerID": "4382466",
+    "playerName": "Jalen Nailor",
     "injuryStatus": "Active",
     "playerScore": 1
-  },
-  {
-    "teamID": "13",
-    "playerID": "4362999",
-    "playerName": "Spencer Burford",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
   },
   {
     "teamID": "13",
@@ -2857,29 +2843,15 @@
   },
   {
     "teamID": "13",
-    "playerID": "4432775",
-    "playerName": "Dont'e Thornton Jr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "3916655",
+    "playerName": "Maxx Crosby",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "13",
     "playerID": "5155825",
     "playerName": "Carter Runyon",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "13",
-    "playerID": "4360749",
-    "playerName": "Thomas Booker IV",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "13",
-    "playerID": "5150247",
-    "playerName": "Malik Benson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2892,8 +2864,8 @@
   },
   {
     "teamID": "13",
-    "playerID": "4249087",
-    "playerName": "Matt Gay",
+    "playerID": "4432775",
+    "playerName": "Dont'e Thornton Jr.",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2920,6 +2892,13 @@
   },
   {
     "teamID": "13",
+    "playerID": "4432665",
+    "playerName": "Brock Bowers",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "13",
     "playerID": "4890973",
     "playerName": "Ashton Jeanty",
     "injuryStatus": "Active",
@@ -2927,8 +2906,50 @@
   },
   {
     "teamID": "13",
-    "playerID": "3916655",
-    "playerName": "Maxx Crosby",
+    "playerID": "4612077",
+    "playerName": "Bryce Cabeldue",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "13",
+    "playerID": "4431623",
+    "playerName": "Trey Zuhn III",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "13",
+    "playerID": "5150247",
+    "playerName": "Malik Benson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "13",
+    "playerID": "4043169",
+    "playerName": "Jeremy Chinn",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "13",
+    "playerID": "4362999",
+    "playerName": "Spencer Burford",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "13",
+    "playerID": "4241961",
+    "playerName": "Connor Heyward",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "13",
+    "playerID": "4360749",
+    "playerName": "Thomas Booker IV",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -2954,44 +2975,9 @@
     "playerScore": 1
   },
   {
-    "teamID": "13",
-    "playerID": "4045305",
-    "playerName": "Ian Thomas",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "13",
-    "playerID": "4426340",
-    "playerName": "Nakobe Dean",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "13",
-    "playerID": "4241961",
-    "playerName": "Connor Heyward",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
     "teamID": "24",
-    "playerID": "4241597",
-    "playerName": "Daiyan Henley",
-    "injuryStatus": "Out",
-    "playerScore": 0
-  },
-  {
-    "teamID": "24",
-    "playerID": "3123076",
-    "playerName": "David Njoku",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "24",
-    "playerID": "4430968",
-    "playerName": "Kimani Vidal",
+    "playerID": "5084965",
+    "playerName": "Isaiah World",
     "injuryStatus": "Out",
     "playerScore": 0
   },
@@ -3004,8 +2990,71 @@
   },
   {
     "teamID": "24",
-    "playerID": "4373684",
-    "playerName": "Scott Matlock",
+    "playerID": "4430968",
+    "playerName": "Kimani Vidal",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "24",
+    "playerID": "4241597",
+    "playerName": "Daiyan Henley",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "24",
+    "playerID": "4427695",
+    "playerName": "Kyu Blu Kelly",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "24",
+    "playerID": "5082660",
+    "playerName": "Alex Harkey",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "24",
+    "playerID": "4574105",
+    "playerName": "Isas Waxter",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "24",
+    "playerID": "3886812",
+    "playerName": "Jake Browning",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "24",
+    "playerID": "16710",
+    "playerName": "Khalil Mack",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "24",
+    "playerID": "4240528",
+    "playerName": "Del'Shawn Phillips",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "24",
+    "playerID": "4243328",
+    "playerName": "Elijah Molden",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "24",
+    "playerID": "4431467",
+    "playerName": "Marlowe Wax",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3018,71 +3067,8 @@
   },
   {
     "teamID": "24",
-    "playerID": "4242283",
-    "playerName": "Rashawn Slater",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "24",
-    "playerID": "3691739",
-    "playerName": "Derwin James Jr.",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "24",
-    "playerID": "4362477",
-    "playerName": "Derius Davis",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "24",
-    "playerID": "4241263",
-    "playerName": "Charlie Kolar",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "24",
     "playerID": "4362081",
     "playerName": "Cameron Dicker",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "24",
-    "playerID": "2579621",
-    "playerName": "Denzel Perryman",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "24",
-    "playerID": "4574105",
-    "playerName": "Isas Waxter",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "24",
-    "playerID": "4691889",
-    "playerName": "Greg Desrosiers Jr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "24",
-    "playerID": "4876658",
-    "playerName": "Travis Burke",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "24",
-    "playerID": "5082660",
-    "playerName": "Alex Harkey",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3102,22 +3088,22 @@
   },
   {
     "teamID": "24",
-    "playerID": "4038941",
-    "playerName": "Justin Herbert",
+    "playerID": "4362477",
+    "playerName": "Derius Davis",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "24",
-    "playerID": "4685382",
-    "playerName": "Omarion Hampton",
+    "playerID": "3123076",
+    "playerName": "David Njoku",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "24",
-    "playerID": "4612826",
-    "playerName": "Ladd McConkey",
+    "playerID": "4241263",
+    "playerName": "Charlie Kolar",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3130,71 +3116,36 @@
   },
   {
     "teamID": "24",
-    "playerID": "4722893",
-    "playerName": "Jaleel McLaughlin",
+    "playerID": "4612826",
+    "playerName": "Ladd McConkey",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "24",
-    "playerID": "3886812",
-    "playerName": "Jake Browning",
+    "playerID": "4685382",
+    "playerName": "Omarion Hampton",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "24",
-    "playerID": "4682789",
-    "playerName": "Logan Taylor",
+    "playerID": "4038941",
+    "playerName": "Justin Herbert",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "14",
-    "playerID": "4428550",
-    "playerName": "Omar Speights",
-    "injuryStatus": "Doubtful",
-    "playerScore": 0.25
-  },
-  {
-    "teamID": "14",
-    "playerID": "4426405",
-    "playerName": "Trent McDuffie",
+    "teamID": "24",
+    "playerID": "3843769",
+    "playerName": "Donte Jackson",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
-    "teamID": "14",
-    "playerID": "4426512",
-    "playerName": "Warren McClendon Jr.",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "14",
-    "playerID": "4710855",
-    "playerName": "Konata Mumpfield",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "14",
-    "playerID": "4430737",
-    "playerName": "Kyren Williams",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "14",
-    "playerID": "16800",
-    "playerName": "Davante Adams",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "14",
-    "playerID": "3122132",
-    "playerName": "Myles Garrett",
+    "teamID": "24",
+    "playerID": "4429018",
+    "playerName": "RJ Mickens",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -3214,6 +3165,27 @@
   },
   {
     "teamID": "14",
+    "playerID": "4875196",
+    "playerName": "Byron Young",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "14",
+    "playerID": "3122132",
+    "playerName": "Myles Garrett",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "14",
+    "playerID": "16800",
+    "playerName": "Davante Adams",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "14",
     "playerID": "4572371",
     "playerName": "Josh Wallace",
     "injuryStatus": "Questionable",
@@ -3221,17 +3193,24 @@
   },
   {
     "teamID": "14",
-    "playerID": "4242557",
-    "playerName": "Colby Parkinson",
+    "playerID": "4428550",
+    "playerName": "Omar Speights",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "14",
+    "playerID": "4833029",
+    "playerName": "Max Klare",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "14",
-    "playerID": "4426515",
-    "playerName": "Puka Nacua",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
+    "playerID": "2573401",
+    "playerName": "Tyler Higbee",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "14",
@@ -3270,8 +3249,22 @@
   },
   {
     "teamID": "14",
-    "playerID": "4575003",
-    "playerName": "Keagen Trost",
+    "playerID": "5082391",
+    "playerName": "Maximus Pulley",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "14",
+    "playerID": "4242557",
+    "playerName": "Colby Parkinson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "14",
+    "playerID": "4430737",
+    "playerName": "Kyren Williams",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3284,15 +3277,15 @@
   },
   {
     "teamID": "14",
-    "playerID": "2573401",
-    "playerName": "Tyler Higbee",
+    "playerID": "4429096",
+    "playerName": "Blake Corum",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "14",
-    "playerID": "4429096",
-    "playerName": "Blake Corum",
+    "playerID": "4710855",
+    "playerName": "Konata Mumpfield",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3305,87 +3298,38 @@
   },
   {
     "teamID": "14",
-    "playerID": "4429767",
-    "playerName": "Emmanuel Forbes Jr.",
+    "playerID": "4426405",
+    "playerName": "Trent McDuffie",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "14",
-    "playerID": "3052180",
-    "playerName": "Coleman Shelton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "14",
-    "playerID": "4242154",
-    "playerName": "Kam Curl",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "15",
-    "playerID": "4431664",
-    "playerName": "Dante Trader Jr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "15",
-    "playerID": "4046528",
-    "playerName": "Josh Uche",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "15",
-    "playerID": "4242512",
-    "playerName": "Malik Willis",
+    "playerID": "4426512",
+    "playerName": "Warren McClendon Jr.",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
-    "teamID": "15",
-    "playerID": "4367209",
-    "playerName": "Greg Dulcich",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "teamID": "14",
+    "playerID": "4426515",
+    "playerName": "Puka Nacua",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
-    "teamID": "15",
-    "playerID": "4271632",
-    "playerName": "Austin Jackson",
+    "teamID": "14",
+    "playerID": "4575003",
+    "playerName": "Keagen Trost",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "15",
-    "playerID": "4431586",
-    "playerName": "Chop Robinson",
+    "playerID": "4682745",
+    "playerName": "Jaylen Wright",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
-  },
-  {
-    "teamID": "15",
-    "playerID": "3932335",
-    "playerName": "Zayne Anderson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "15",
-    "playerID": "4869645",
-    "playerName": "Caleb Douglas",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "15",
-    "playerID": "4433971",
-    "playerName": "Kyle McCord",
-    "injuryStatus": "Active",
-    "playerScore": 1
   },
   {
     "teamID": "15",
@@ -3393,6 +3337,20 @@
     "playerName": "Ollie Gordon II",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
+  },
+  {
+    "teamID": "15",
+    "playerID": "4242512",
+    "playerName": "Malik Willis",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "4819257",
+    "playerName": "Jonah Savaiinaea",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
   },
   {
     "teamID": "15",
@@ -3410,31 +3368,59 @@
   },
   {
     "teamID": "15",
-    "playerID": "4869961",
-    "playerName": "Chris Bell",
+    "playerID": "4248425",
+    "playerName": "Carlos Washington Jr.",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "15",
-    "playerID": "5144457",
-    "playerName": "Chukwuebuka Godrick",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
+    "playerID": "3051909",
+    "playerName": "Daniel Carlson",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "15",
-    "playerID": "4869579",
-    "playerName": "Chris Johnson",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "15",
-    "playerID": "4880236",
-    "playerName": "Will Kacmarek",
+    "playerID": "4431664",
+    "playerName": "Dante Trader Jr.",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
+  },
+  {
+    "teamID": "15",
+    "playerID": "4869645",
+    "playerName": "Caleb Douglas",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "4367209",
+    "playerName": "Greg Dulcich",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "3932335",
+    "playerName": "Zayne Anderson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "4241802",
+    "playerName": "Jalen Reagor",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "15",
+    "playerID": "4429435",
+    "playerName": "Brady Cook",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "15",
@@ -3452,22 +3438,8 @@
   },
   {
     "teamID": "15",
-    "playerID": "3051909",
-    "playerName": "Daniel Carlson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "15",
-    "playerID": "4685246",
-    "playerName": "Kaytron Allen",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "15",
-    "playerID": "4682745",
-    "playerName": "Jaylen Wright",
+    "playerID": "4869961",
+    "playerName": "Chris Bell",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3480,29 +3452,190 @@
   },
   {
     "teamID": "15",
-    "playerID": "4567225",
-    "playerName": "Jaylin Simpson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "15",
-    "playerID": "4259804",
-    "playerName": "Willie Gay Jr.",
+    "playerID": "4685246",
+    "playerName": "Kaytron Allen",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "15",
-    "playerID": "4360488",
-    "playerName": "JuJu Brents",
+    "playerID": "4880273",
+    "playerName": "Kyle Louis",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "4879212",
+    "playerName": "Trey Moore",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "15",
+    "playerID": "4433971",
+    "playerName": "Kyle McCord",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "4880236",
+    "playerName": "Will Kacmarek",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "4046528",
+    "playerName": "Josh Uche",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "15",
+    "playerID": "4431586",
+    "playerName": "Chop Robinson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "16",
-    "playerID": "4361112",
-    "playerName": "Devin Culp",
+    "playerID": "4433959",
+    "playerName": "Ben Yurosek",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4241983",
+    "playerName": "Cody White",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4565185",
+    "playerName": "Tai Felton",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "2573079",
+    "playerName": "Carson Wentz",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "16",
+    "playerID": "4431520",
+    "playerName": "Chaz Chambliss",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "16",
+    "playerID": "3042519",
+    "playerName": "Aaron Jones Sr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "16",
+    "playerID": "4036133",
+    "playerName": "T.J. Hockenson",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "16",
+    "playerID": "4430656",
+    "playerName": "Myles Price",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4567104",
+    "playerName": "Will Reichard",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "16772",
+    "playerName": "Kyle Van Noy",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "16",
+    "playerID": "4259252",
+    "playerName": "James Pierre",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "16",
+    "playerID": "4710865",
+    "playerName": "Jakobe Thomas",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4573398",
+    "playerName": "Max Brosmer",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4360637",
+    "playerName": "Jeshaun Jones",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4258198",
+    "playerName": "Josh Ross",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4361508",
+    "playerName": "Keshawn Banks",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4360569",
+    "playerName": "Jordan Mason",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4429205",
+    "playerName": "Jordan Addison",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "14880",
+    "playerName": "Kirk Cousins",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "16",
+    "playerID": "4262921",
+    "playerName": "Justin Jefferson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3515,10 +3648,10 @@
   },
   {
     "teamID": "16",
-    "playerID": "4036133",
-    "playerName": "T.J. Hockenson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "4361112",
+    "playerName": "Devin Culp",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "16",
@@ -3542,247 +3675,16 @@
     "playerScore": -0.5
   },
   {
-    "teamID": "16",
-    "playerID": "4430656",
-    "playerName": "Myles Price",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "16",
-    "playerID": "4710865",
-    "playerName": "Jakobe Thomas",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4573398",
-    "playerName": "Max Brosmer",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "2573079",
-    "playerName": "Carson Wentz",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "3056916",
-    "playerName": "Eric Wilson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4360277",
-    "playerName": "Jalen Redmond",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4430280",
-    "playerName": "Ivan Pace Jr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "3728281",
-    "playerName": "Blake Cashman",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4433959",
-    "playerName": "Ben Yurosek",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4240631",
-    "playerName": "DeeJay Dallas",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4567104",
-    "playerName": "Will Reichard",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4565185",
-    "playerName": "Tai Felton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "3921690",
-    "playerName": "Josh Oliver",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "16",
-    "playerID": "4429205",
-    "playerName": "Jordan Addison",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "14880",
-    "playerName": "Kirk Cousins",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "3042519",
-    "playerName": "Aaron Jones Sr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4360569",
-    "playerName": "Jordan Mason",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4262921",
-    "playerName": "Justin Jefferson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "16",
-    "playerID": "4690210",
-    "playerName": "Joe Huber",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
     "teamID": "17",
-    "playerID": "4240391",
-    "playerName": "Tommy DeVito",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "17",
-    "playerID": "4432710",
-    "playerName": "TreVeyon Henderson",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "17",
-    "playerID": "4047646",
-    "playerName": "A.J. Brown",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "17",
-    "playerID": "3122793",
-    "playerName": "Harold Landry III",
-    "injuryStatus": "Out",
-    "playerScore": 0
-  },
-  {
-    "teamID": "17",
-    "playerID": "4921438",
-    "playerName": "Caleb Lomu",
+    "playerID": "4039505",
+    "playerName": "Reggie Gilliam",
     "injuryStatus": "Doubtful",
     "playerScore": 0.25
   },
   {
     "teamID": "17",
-    "playerID": "4567171",
-    "playerName": "Eric Gregory",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4688779",
-    "playerName": "Channing Canada",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4565293",
-    "playerName": "Marcus Bryant",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4613202",
-    "playerName": "Kyle Williams",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4431526",
-    "playerName": "Dametrious Crownover",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4431452",
-    "playerName": "Drake Maye",
-    "injuryStatus": "Out",
-    "playerScore": 0
-  },
-  {
-    "teamID": "17",
-    "playerID": "4431465",
-    "playerName": "Behren Morton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "2574056",
-    "playerName": "Kevin Byard",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4245273",
-    "playerName": "Christian Elliss",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "3129446",
-    "playerName": "Robert Spillane",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4686772",
-    "playerName": "Christian Gonzalez",
+    "playerID": "4372026",
+    "playerName": "Cameron Latu",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3790,6 +3692,13 @@
     "teamID": "17",
     "playerID": "4695193",
     "playerName": "Efton Chism III",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4613202",
+    "playerName": "Kyle Williams",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3809,8 +3718,50 @@
   },
   {
     "teamID": "17",
-    "playerID": "4431431",
-    "playerName": "Corey Kiner",
+    "playerID": "4427095",
+    "playerName": "DeMario Douglas",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4361432",
+    "playerName": "Romeo Doubs",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4431452",
+    "playerName": "Drake Maye",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "17",
+    "playerID": "4432710",
+    "playerName": "TreVeyon Henderson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "17",
+    "playerID": "4688779",
+    "playerName": "Channing Canada",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4606666",
+    "playerName": "Karon Prunty",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4431526",
+    "playerName": "Dametrious Crownover",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3823,15 +3774,8 @@
   },
   {
     "teamID": "17",
-    "playerID": "4831959",
-    "playerName": "Eli Raridon",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "17",
-    "playerID": "4427095",
-    "playerName": "DeMario Douglas",
+    "playerID": "4240391",
+    "playerName": "Tommy DeVito",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3844,24 +3788,66 @@
   },
   {
     "teamID": "17",
-    "playerID": "4361432",
-    "playerName": "Romeo Doubs",
+    "playerID": "4831959",
+    "playerName": "Eli Raridon",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "18",
-    "playerID": "4426990",
-    "playerName": "Jalen Moreno-Cropper",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "teamID": "17",
+    "playerID": "4569173",
+    "playerName": "Rhamondre Stevenson",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
-    "teamID": "18",
-    "playerID": "4241993",
-    "playerName": "Pete Werner",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "teamID": "17",
+    "playerID": "4431465",
+    "playerName": "Behren Morton",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4921438",
+    "playerName": "Caleb Lomu",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "17",
+    "playerID": "4428072",
+    "playerName": "Darius Muasau",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "3055886",
+    "playerName": "Matt Pryor",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "16771",
+    "playerName": "Morgan Moses",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4685298",
+    "playerName": "Will Campbell",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "17",
+    "playerID": "4241720",
+    "playerName": "Marcus Jones",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "18",
@@ -3872,45 +3858,17 @@
   },
   {
     "teamID": "18",
-    "playerID": "5208518",
-    "playerName": "Charlie Smyth",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "4426339",
+    "playerName": "Spencer Rattler",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "18",
-    "playerID": "4428350",
-    "playerName": "Quincy Riley",
+    "playerID": "4241993",
+    "playerName": "Pete Werner",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
-  },
-  {
-    "teamID": "18",
-    "playerID": "3124890",
-    "playerName": "Kaden Elliss",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "18",
-    "playerID": "4685260",
-    "playerName": "Kelvin Banks Jr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "18",
-    "playerID": "4361194",
-    "playerName": "Isaiah Stalbird",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "18",
-    "playerID": "4360689",
-    "playerName": "Tyler Shough",
-    "injuryStatus": "Out",
-    "playerScore": 0
   },
   {
     "teamID": "18",
@@ -3921,6 +3879,13 @@
   },
   {
     "teamID": "18",
+    "playerID": "5208518",
+    "playerName": "Charlie Smyth",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "18",
     "playerID": "4036131",
     "playerName": "Noah Fant",
     "injuryStatus": "Active",
@@ -3928,10 +3893,17 @@
   },
   {
     "teamID": "18",
-    "playerID": "4569559",
-    "playerName": "Devaughn Vele",
+    "playerID": "3054850",
+    "playerName": "Alvin Kamara",
     "injuryStatus": "Active",
     "playerScore": 1
+  },
+  {
+    "teamID": "18",
+    "playerID": "4360689",
+    "playerName": "Tyler Shough",
+    "injuryStatus": "Out",
+    "playerScore": 0
   },
   {
     "teamID": "18",
@@ -3949,29 +3921,15 @@
   },
   {
     "teamID": "18",
-    "playerID": "4257580",
-    "playerName": "Christian Braswell",
+    "playerID": "4879276",
+    "playerName": "Bryce Lance",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "18",
-    "playerID": "4569682",
-    "playerName": "Audric Estime",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "18",
-    "playerID": "3054850",
-    "playerName": "Alvin Kamara",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "18",
-    "playerID": "3929645",
-    "playerName": "Juwan Johnson",
+    "playerID": "4569559",
+    "playerName": "Devaughn Vele",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -3984,15 +3942,22 @@
   },
   {
     "teamID": "18",
-    "playerID": "4239996",
-    "playerName": "Travis Etienne Jr.",
+    "playerID": "3929645",
+    "playerName": "Juwan Johnson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "18",
-    "playerID": "4426339",
-    "playerName": "Spencer Rattler",
+    "playerID": "4569682",
+    "playerName": "Audric Estime",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "18",
+    "playerID": "4239996",
+    "playerName": "Travis Etienne Jr.",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4005,8 +3970,36 @@
   },
   {
     "teamID": "18",
-    "playerID": "4879276",
-    "playerName": "Bryce Lance",
+    "playerID": "3124890",
+    "playerName": "Kaden Elliss",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "18",
+    "playerID": "4361194",
+    "playerName": "Isaiah Stalbird",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "18",
+    "playerID": "4685260",
+    "playerName": "Kelvin Banks Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "18",
+    "playerID": "4428350",
+    "playerName": "Quincy Riley",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "18",
+    "playerID": "4257580",
+    "playerName": "Christian Braswell",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4025,9 +4018,37 @@
     "playerScore": 1
   },
   {
+    "teamID": "18",
+    "playerID": "5081999",
+    "playerName": "CJ Donaldson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
     "teamID": "19",
-    "playerID": "4427278",
-    "playerName": "Xavier Gipson",
+    "playerID": "4040761",
+    "playerName": "Devin Singletary",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "19",
+    "playerID": "4692590",
+    "playerName": "Jalin Hyatt",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "19",
+    "playerID": "4566158",
+    "playerName": "Ben Sauls",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "19",
+    "playerID": "4242547",
+    "playerName": "Paulson Adebo",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -4047,27 +4068,6 @@
   },
   {
     "teamID": "19",
-    "playerID": "4426489",
-    "playerName": "Bryan Hudson",
-    "injuryStatus": "Doubtful",
-    "playerScore": 0.25
-  },
-  {
-    "teamID": "19",
-    "playerID": "5082424",
-    "playerName": "Dominic Zvada",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "19",
-    "playerID": "4373809",
-    "playerName": "Jevon Holland",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "19",
     "playerID": "4682648",
     "playerName": "Malachi Fields",
     "injuryStatus": "Active",
@@ -4075,15 +4075,15 @@
   },
   {
     "teamID": "19",
-    "playerID": "4334405",
-    "playerName": "Tavierre Thomas",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "3929936",
+    "playerName": "Jon Runyan",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "19",
-    "playerID": "3049339",
-    "playerName": "Aaron Stinnie",
+    "playerID": "13976",
+    "playerName": "Von Miller",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4096,8 +4096,15 @@
   },
   {
     "teamID": "19",
-    "playerID": "5144942",
-    "playerName": "CJ Okoye",
+    "playerID": "5082424",
+    "playerName": "Dominic Zvada",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "19",
+    "playerID": "4361050",
+    "playerName": "Isaiah Likely",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4117,8 +4124,8 @@
   },
   {
     "teamID": "19",
-    "playerID": "4361050",
-    "playerName": "Isaiah Likely",
+    "playerID": "4595348",
+    "playerName": "Malik Nabers",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4131,10 +4138,17 @@
   },
   {
     "teamID": "19",
-    "playerID": "4595348",
-    "playerName": "Malik Nabers",
+    "playerID": "4373809",
+    "playerName": "Jevon Holland",
     "injuryStatus": "Active",
     "playerScore": 1
+  },
+  {
+    "teamID": "19",
+    "playerID": "4428328",
+    "playerName": "Deonte Banks",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "19",
@@ -4145,29 +4159,15 @@
   },
   {
     "teamID": "19",
-    "playerID": "4036132",
-    "playerName": "Chauncey Golston",
+    "playerID": "4429281",
+    "playerName": "Korie Black",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
     "teamID": "19",
-    "playerID": "4921249",
-    "playerName": "Colton Hood",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "19",
-    "playerID": "4725996",
-    "playerName": "Abdul Carter",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "19",
-    "playerID": "4430261",
-    "playerName": "Tyler Nubin",
+    "playerID": "4427278",
+    "playerName": "Xavier Gipson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4180,43 +4180,29 @@
   },
   {
     "teamID": "19",
-    "playerID": "4689114",
-    "playerName": "Jaxson Dart",
+    "playerID": "4426489",
+    "playerName": "Bryan Hudson",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
     "teamID": "19",
-    "playerID": "4371961",
-    "playerName": "Micah McFadden",
+    "playerID": "3049339",
+    "playerName": "Aaron Stinnie",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "19",
-    "playerID": "4950400",
-    "playerName": "Arvell Reese",
+    "playerID": "5144942",
+    "playerName": "CJ Okoye",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "20",
-    "playerID": "4597500",
-    "playerName": "Adonai Mitchell",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "20",
-    "playerID": "3117255",
-    "playerName": "Harrison Phillips",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "20",
-    "playerID": "4682509",
-    "playerName": "Malik McClain",
+    "playerID": "4361372",
+    "playerName": "Jeremy Ruckert",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4229,22 +4215,29 @@
   },
   {
     "teamID": "20",
-    "playerID": "4569371",
-    "playerName": "Isaiah Williams",
+    "playerID": "3124679",
+    "playerName": "Jason Sanders",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "20",
-    "playerID": "4429636",
-    "playerName": "Blake Freeland",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
+    "playerID": "4597500",
+    "playerName": "Adonai Mitchell",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "20",
     "playerID": "4039485",
     "playerName": "Jack Heflin",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "20",
+    "playerID": "4700756",
+    "playerName": "Jaden Keller",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4271,15 +4264,8 @@
   },
   {
     "teamID": "20",
-    "playerID": "3124679",
-    "playerName": "Jason Sanders",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "20",
-    "playerID": "5083315",
-    "playerName": "Kenyon Sadiq",
+    "playerID": "4685413",
+    "playerName": "Cade Klubnik",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4299,15 +4285,15 @@
   },
   {
     "teamID": "20",
-    "playerID": "15864",
-    "playerName": "Geno Smith",
+    "playerID": "5083315",
+    "playerName": "Kenyon Sadiq",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "20",
-    "playerID": "4685247",
-    "playerName": "Braelon Allen",
+    "playerID": "15864",
+    "playerName": "Geno Smith",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4327,50 +4313,106 @@
   },
   {
     "teamID": "20",
-    "playerID": "4361331",
-    "playerName": "Jamien Sherwood",
+    "playerID": "4685247",
+    "playerName": "Braelon Allen",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "20",
-    "playerID": "4692024",
-    "playerName": "Malachi Moore",
+    "playerID": "4243375",
+    "playerName": "Dylan Parham",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "20",
+    "playerID": "4045299",
+    "playerName": "Marcelino McCrary-Ball",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "20",
-    "playerID": "4905597",
-    "playerName": "Anez Cooper",
+    "playerID": "4373656",
+    "playerName": "Max Mitchell",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "20",
+    "playerID": "4692555",
+    "playerName": "Tyler Baron",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "20",
+    "playerID": "3117255",
+    "playerName": "Harrison Phillips",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "20",
+    "playerID": "4682509",
+    "playerName": "Malik McClain",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "20",
+    "playerID": "4569371",
+    "playerName": "Isaiah Williams",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "20",
+    "playerID": "4429636",
+    "playerName": "Blake Freeland",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
-    "teamID": "20",
-    "playerID": "4685248",
-    "playerName": "David Bailey",
+    "teamID": "21",
+    "playerID": "4360698",
+    "playerName": "Joe Milton III",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "21",
+    "playerID": "4879250",
+    "playerName": "Cole Payton",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "20",
-    "playerID": "4002046",
-    "playerName": "David Onyemata",
+    "teamID": "21",
+    "playerID": "4567123",
+    "playerName": "Byron Young",
+    "injuryStatus": "Out",
+    "playerScore": 0
+  },
+  {
+    "teamID": "21",
+    "playerID": "15835",
+    "playerName": "Zach Ertz",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "20",
-    "playerID": "4035824",
-    "playerName": "Brandon Stephens",
+    "teamID": "21",
+    "playerID": "4372414",
+    "playerName": "Elijah Moore",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "20",
-    "playerID": "3925345",
-    "playerName": "Minkah Fitzpatrick",
+    "teamID": "21",
+    "playerID": "4432777",
+    "playerName": "Jeremiah Trotter Jr.",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4383,38 +4425,73 @@
   },
   {
     "teamID": "21",
-    "playerID": "4240456",
-    "playerName": "Michael Carter II",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "21",
-    "playerID": "3121023",
-    "playerName": "Dallas Goedert",
+    "playerID": "4431574",
+    "playerName": "Eli Stowers",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "21",
-    "playerID": "4372414",
-    "playerName": "Elijah Moore",
+    "playerID": "4431545",
+    "playerName": "Will Shipley",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "21",
+    "playerID": "3121023",
+    "playerName": "Dallas Goedert",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "21",
-    "playerID": "3052096",
-    "playerName": "Johnny Mundt",
+    "playerID": "4241478",
+    "playerName": "DeVonta Smith",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "21",
-    "playerID": "4240585",
-    "playerName": "A.J. Epenesa",
+    "playerID": "3929630",
+    "playerName": "Saquon Barkley",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "21",
+    "playerID": "4685201",
+    "playerName": "Tanner McKee",
     "injuryStatus": "Active",
     "playerScore": 1
+  },
+  {
+    "teamID": "21",
+    "playerID": "4245185",
+    "playerName": "Riq Woolen",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "21",
+    "playerID": "4428992",
+    "playerName": "Kelee Ringo",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "21",
+    "playerID": "4685287",
+    "playerName": "Jihaad Campbell",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "21",
+    "playerID": "4567802",
+    "playerName": "Drew Kendall",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "21",
@@ -4432,71 +4509,15 @@
   },
   {
     "teamID": "21",
-    "playerID": "4432777",
-    "playerName": "Jeremiah Trotter Jr.",
+    "playerID": "4035624",
+    "playerName": "Landon Dickerson",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "21",
-    "playerID": "4685287",
-    "playerName": "Jihaad Campbell",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "21",
-    "playerID": "4245185",
-    "playerName": "Riq Woolen",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "21",
-    "playerID": "4567802",
-    "playerName": "Drew Kendall",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "21",
-    "playerID": "4571162",
-    "playerName": "Jalyx Hunt",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "21",
-    "playerID": "3916409",
-    "playerName": "Jonathan Greenard",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "21",
-    "playerID": "4360698",
-    "playerName": "Joe Milton III",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "21",
-    "playerID": "4428992",
-    "playerName": "Kelee Ringo",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "21",
-    "playerID": "4431574",
-    "playerName": "Eli Stowers",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "21",
-    "playerID": "4431545",
-    "playerName": "Will Shipley",
+    "playerID": "4696203",
+    "playerName": "Ajani Cornelius",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4509,15 +4530,8 @@
   },
   {
     "teamID": "21",
-    "playerID": "4696203",
-    "playerName": "Ajani Cornelius",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "21",
-    "playerID": "15835",
-    "playerName": "Zach Ertz",
+    "playerID": "4870795",
+    "playerName": "Makai Lemon",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4530,57 +4544,22 @@
   },
   {
     "teamID": "21",
-    "playerID": "4870795",
-    "playerName": "Makai Lemon",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "21",
-    "playerID": "4241478",
-    "playerName": "DeVonta Smith",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "21",
-    "playerID": "3929630",
-    "playerName": "Saquon Barkley",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "23",
-    "playerID": "17372",
-    "playerName": "Chris Boswell",
+    "playerID": "4426331",
+    "playerName": "Nolan Smith Jr.",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "23",
-    "playerID": "4429775",
-    "playerName": "Zach Frazier",
-    "injuryStatus": "Doubtful",
-    "playerScore": 0.25
+    "playerID": "3116407",
+    "playerName": "Mason Rudolph",
+    "injuryStatus": "Out",
+    "playerScore": 0
   },
   {
     "teamID": "23",
-    "playerID": "3116689",
-    "playerName": "Cole Holcomb",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "23",
-    "playerID": "4037457",
-    "playerName": "Travis Homer",
-    "injuryStatus": "IR",
-    "playerScore": -0.5
-  },
-  {
-    "teamID": "23",
-    "playerID": "4428119",
-    "playerName": "Lew Nichols",
+    "playerID": "4429955",
+    "playerName": "Will Howard",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4600,27 +4579,6 @@
   },
   {
     "teamID": "23",
-    "playerID": "4430802",
-    "playerName": "Darnell Washington",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "23",
-    "playerID": "4685261",
-    "playerName": "Germie Bernard",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "23",
-    "playerID": "4035687",
-    "playerName": "Michael Pittman Jr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "23",
     "playerID": "4431590",
     "playerName": "Jack Sawyer",
     "injuryStatus": "Questionable",
@@ -4628,15 +4586,43 @@
   },
   {
     "teamID": "23",
-    "playerID": "4567979",
-    "playerName": "Brandin Echols",
+    "playerID": "3932886",
+    "playerName": "Sean Murphy-Bunting",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "23",
-    "playerID": "4431533",
-    "playerName": "Gabriel Rubio",
+    "playerID": "17372",
+    "playerName": "Chris Boswell",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "23",
+    "playerID": "4430802",
+    "playerName": "Darnell Washington",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "23",
+    "playerID": "4426694",
+    "playerName": "Keeanu Benton",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "23",
+    "playerID": "4714771",
+    "playerName": "Drew Allar",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "23",
+    "playerID": "4240759",
+    "playerName": "Esezi Otomewo",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4656,6 +4642,13 @@
   },
   {
     "teamID": "23",
+    "playerID": "4035687",
+    "playerName": "Michael Pittman Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "23",
     "playerID": "4361411",
     "playerName": "Pat Freiermuth",
     "injuryStatus": "Active",
@@ -4663,15 +4656,8 @@
   },
   {
     "teamID": "23",
-    "playerID": "4038815",
-    "playerName": "Rico Dowdle",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "23",
-    "playerID": "3116407",
-    "playerName": "Mason Rudolph",
+    "playerID": "4685261",
+    "playerName": "Germie Bernard",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4691,15 +4677,8 @@
   },
   {
     "teamID": "23",
-    "playerID": "3932886",
-    "playerName": "Sean Murphy-Bunting",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "23",
-    "playerID": "4714771",
-    "playerName": "Drew Allar",
+    "playerID": "4038815",
+    "playerName": "Rico Dowdle",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4712,8 +4691,22 @@
   },
   {
     "teamID": "23",
-    "playerID": "2975674",
-    "playerName": "Robert Tonyan",
+    "playerID": "4429775",
+    "playerName": "Zach Frazier",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "23",
+    "playerID": "4567979",
+    "playerName": "Brandin Echols",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "23",
+    "playerID": "3116689",
+    "playerName": "Cole Holcomb",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4725,128 +4718,37 @@
     "playerScore": -0.5
   },
   {
-    "teamID": "25",
-    "playerID": "4242488",
-    "playerName": "Deommodore Lenoir",
-    "injuryStatus": "Out",
-    "playerScore": 0
-  },
-  {
-    "teamID": "25",
-    "playerID": "4241807",
-    "playerName": "Garret Wallow",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "3057524",
-    "playerName": "Siran Neal",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "3116097",
-    "playerName": "Luke Gifford",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "4565200",
-    "playerName": "Upton Stout",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "4241464",
-    "playerName": "Mac Jones",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "3126486",
-    "playerName": "Deebo Samuel Sr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "25",
-    "playerID": "16737",
-    "playerName": "Mike Evans",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "25",
-    "playerID": "4685397",
-    "playerName": "Jordan James",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "4040612",
-    "playerName": "Luke Farrell",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "3043116",
-    "playerName": "Demarcus Robinson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "4431466",
-    "playerName": "Jordan Watkins",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "25",
-    "playerID": "4710714",
-    "playerName": "De'Zhaun Stribling",
+    "teamID": "23",
+    "playerID": "4037457",
+    "playerName": "Travis Homer",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
     "teamID": "25",
-    "playerID": "3916903",
-    "playerName": "Dre Greenlaw",
+    "playerID": "4242488",
+    "playerName": "Deommodore Lenoir",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "25",
-    "playerID": "5092959",
-    "playerName": "Dominick Puni",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "25",
-    "playerID": "4034949",
-    "playerName": "Eddy Pineiro",
+    "playerID": "4691556",
+    "playerName": "Enrique Cruz Jr.",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "25",
-    "playerID": "15818",
-    "playerName": "Keenan Allen",
+    "playerID": "16731",
+    "playerName": "Brandin Cooks",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "25",
-    "playerID": "4685523",
-    "playerName": "Ephesians Prysock",
+    "playerID": "4430431",
+    "playerName": "Kurtis Rourke",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4866,8 +4768,113 @@
   },
   {
     "teamID": "25",
-    "playerID": "4691556",
-    "playerName": "Enrique Cruz Jr.",
+    "playerID": "4693644",
+    "playerName": "Ji'Ayir Brown",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "4040605",
+    "playerName": "Nick Bosa",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "4035840",
+    "playerName": "Osa Odighizuwa",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "2971282",
+    "playerName": "DeForest Buckner",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "3916903",
+    "playerName": "Dre Greenlaw",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "3138826",
+    "playerName": "Fred Warner",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "4685397",
+    "playerName": "Jordan James",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "16002",
+    "playerName": "Kyle Juszczyk",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "4034949",
+    "playerName": "Eddy Pineiro",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "4431466",
+    "playerName": "Jordan Watkins",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "3043116",
+    "playerName": "Demarcus Robinson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "3126486",
+    "playerName": "Deebo Samuel Sr.",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "25",
+    "playerID": "16737",
+    "playerName": "Mike Evans",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "25",
+    "playerID": "4710714",
+    "playerName": "De'Zhaun Stribling",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "25",
+    "playerID": "4696044",
+    "playerName": "Kaelon Black",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "25",
+    "playerID": "15818",
+    "playerName": "Keenan Allen",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4893,27 +4900,6 @@
     "playerScore": 1
   },
   {
-    "teamID": "25",
-    "playerID": "4696044",
-    "playerName": "Kaelon Black",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "26",
-    "playerID": "4032473",
-    "playerName": "Rashid Shaheed",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "26",
-    "playerID": "4432734",
-    "playerName": "Jalen Milroe",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
     "teamID": "26",
     "playerID": "4597703",
     "playerName": "Tory Horton",
@@ -4922,15 +4908,15 @@
   },
   {
     "teamID": "26",
-    "playerID": "4245171",
-    "playerName": "Abraham Lucas",
+    "playerID": "4567222",
+    "playerName": "Nehemiah Pritchett",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "26",
-    "playerID": "3115312",
-    "playerName": "Jarran Reed",
+    "playerID": "4686540",
+    "playerName": "Tyrice Knight",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4938,13 +4924,20 @@
     "teamID": "26",
     "playerID": "16802",
     "playerName": "DeMarcus Lawrence",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "26",
-    "playerID": "3929636",
-    "playerName": "Irv Charles",
+    "playerID": "4247808",
+    "playerName": "Ty Okada",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "26",
+    "playerID": "4426385",
+    "playerName": "Zach Charbonnet",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -4957,29 +4950,36 @@
   },
   {
     "teamID": "26",
-    "playerID": "4247808",
-    "playerName": "Ty Okada",
-    "injuryStatus": "Out",
-    "playerScore": 0
+    "playerID": "4684543",
+    "playerName": "Julian Neal",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
     "teamID": "26",
-    "playerID": "4567222",
-    "playerName": "Nehemiah Pritchett",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "4429835",
+    "playerName": "George Holani",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
     "teamID": "26",
-    "playerID": "2977187",
-    "playerName": "Cooper Kupp",
+    "playerID": "4609203",
+    "playerName": "Deven Eastern",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "26",
-    "playerID": "2473037",
-    "playerName": "Jason Myers",
+    "playerID": "2576789",
+    "playerName": "Bobby Hart",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "26",
+    "playerID": "3059989",
+    "playerName": "Nick Mullens",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -4992,8 +4992,8 @@
   },
   {
     "teamID": "26",
-    "playerID": "4609203",
-    "playerName": "Deven Eastern",
+    "playerID": "4032473",
+    "playerName": "Rashid Shaheed",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5001,6 +5001,20 @@
     "teamID": "26",
     "playerID": "4576297",
     "playerName": "AJ Barner",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "26",
+    "playerID": "2473037",
+    "playerName": "Jason Myers",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "26",
+    "playerID": "2977187",
+    "playerName": "Cooper Kupp",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5020,13 +5034,6 @@
   },
   {
     "teamID": "26",
-    "playerID": "4426385",
-    "playerName": "Zach Charbonnet",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "26",
     "playerID": "4430878",
     "playerName": "Jaxon Smith-Njigba",
     "injuryStatus": "Active",
@@ -5034,43 +5041,78 @@
   },
   {
     "teamID": "26",
-    "playerID": "3059989",
-    "playerName": "Nick Mullens",
+    "playerID": "4372020",
+    "playerName": "Josh Jobe",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "26",
+    "playerID": "3115312",
+    "playerName": "Jarran Reed",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "26",
-    "playerID": "3929851",
-    "playerName": "Michael Dickson",
+    "playerID": "3929636",
+    "playerName": "Irv Charles",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "26",
-    "playerID": "4362851",
-    "playerName": "Ernest Jones IV",
+    "playerID": "4245171",
+    "playerName": "Abraham Lucas",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "26",
-    "playerID": "4364623",
-    "playerName": "Patrick O'Connell",
+    "playerID": "4432734",
+    "playerName": "Jalen Milroe",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
-    "teamID": "26",
-    "playerID": "4429211",
-    "playerName": "Anthony Bradford",
+    "teamID": "27",
+    "playerID": "4596448",
+    "playerName": "Bucky Irving",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
+  },
+  {
+    "teamID": "27",
+    "playerID": "3134362",
+    "playerName": "Vita Vea",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
   {
-    "teamID": "26",
-    "playerID": "4685512",
-    "playerName": "Jadarian Price",
+    "teamID": "27",
+    "playerID": "5097554",
+    "playerName": "Kameron Johnson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "27",
+    "playerID": "4608810",
+    "playerName": "Tez Johnson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4890373",
+    "playerName": "Bauer Sharp",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4240589",
+    "playerName": "Tristan Wirfs",
     "injuryStatus": "IR",
     "playerScore": -0.5
   },
@@ -5083,41 +5125,6 @@
   },
   {
     "teamID": "27",
-    "playerID": "3043107",
-    "playerName": "Alex Anzalone",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "27",
-    "playerID": "3894856",
-    "playerName": "Anthony Nelson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "27",
-    "playerID": "4596448",
-    "playerName": "Bucky Irving",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "27",
-    "playerID": "3116165",
-    "playerName": "Chris Godwin Jr.",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "5097554",
-    "playerName": "Kameron Johnson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
     "playerID": "3915777",
     "playerName": "Justin Skule",
     "injuryStatus": "Questionable",
@@ -5125,64 +5132,8 @@
   },
   {
     "teamID": "27",
-    "playerID": "4890373",
-    "playerName": "Bauer Sharp",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4608810",
-    "playerName": "Tez Johnson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
     "playerID": "3150744",
     "playerName": "Chase McLaughlin",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "3120590",
-    "playerName": "Easton Stick",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4568024",
-    "playerName": "Josh Williams",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4430871",
-    "playerName": "Sean Tucker",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4243331",
-    "playerName": "Cade Otton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4567750",
-    "playerName": "Emeka Egbuka",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "5220680",
-    "playerName": "Ted Hurst III",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5195,8 +5146,92 @@
   },
   {
     "teamID": "27",
+    "playerID": "5220680",
+    "playerName": "Ted Hurst III",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4243331",
+    "playerName": "Cade Otton",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4690795",
+    "playerName": "Elijah Roberts",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "3120590",
+    "playerName": "Easton Stick",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4870998",
+    "playerName": "Josiah Trotter",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "3116165",
+    "playerName": "Chris Godwin Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4568024",
+    "playerName": "Josh Williams",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4567750",
+    "playerName": "Emeka Egbuka",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
     "playerID": "3052587",
     "playerName": "Baker Mayfield",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4430871",
+    "playerName": "Sean Tucker",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "3043107",
+    "playerName": "Alex Anzalone",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "4428522",
+    "playerName": "Tykee Smith",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "27",
+    "playerID": "3894856",
+    "playerName": "Anthony Nelson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5215,86 +5250,23 @@
     "playerScore": 1
   },
   {
-    "teamID": "27",
-    "playerID": "4870998",
-    "playerName": "Josiah Trotter",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4428522",
-    "playerName": "Tykee Smith",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4690795",
-    "playerName": "Elijah Roberts",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4566165",
-    "playerName": "JJ Roberts",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "27",
-    "playerID": "4685549",
-    "playerName": "Billy Schrauth",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "teamID": "10",
+    "playerID": "4569587",
+    "playerName": "Wan'Dale Robinson",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
     "teamID": "10",
-    "playerID": "3120464",
-    "playerName": "John Franklin-Myers",
+    "playerID": "4871023",
+    "playerName": "Carnell Tate",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
-  },
-  {
-    "teamID": "10",
-    "playerID": "4240532",
-    "playerName": "Tony Adams",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "10",
-    "playerID": "3916148",
-    "playerName": "Tony Pollard",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
-  },
-  {
-    "teamID": "10",
-    "playerID": "4573318",
-    "playerName": "Dorian Mausi",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "10",
-    "playerID": "3925357",
-    "playerName": "Calvin Ridley",
-    "injuryStatus": "Active",
-    "playerScore": 1
   },
   {
     "teamID": "10",
     "playerID": "4685555",
     "playerName": "Nicholas Singleton",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "10",
-    "playerID": "4429007",
-    "playerName": "DeMonte Capehart",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5307,10 +5279,10 @@
   },
   {
     "teamID": "10",
-    "playerID": "4240920",
-    "playerName": "Dan Moore Jr.",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "3124084",
+    "playerName": "Joey Slye",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "10",
@@ -5321,22 +5293,15 @@
   },
   {
     "teamID": "10",
-    "playerID": "3124084",
-    "playerName": "Joey Slye",
+    "playerID": "3925357",
+    "playerName": "Calvin Ridley",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "10",
-    "playerID": "4431252",
-    "playerName": "Garrett Dellinger",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "10",
-    "playerID": "4373320",
-    "playerName": "Erick Hallett II",
+    "playerID": "4426698",
+    "playerName": "Tatum Bethune",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5349,15 +5314,22 @@
   },
   {
     "teamID": "10",
-    "playerID": "4431353",
-    "playerName": "Xavier Restrepo",
+    "playerID": "4710661",
+    "playerName": "Chandler Zavala",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "10",
-    "playerID": "4883647",
-    "playerName": "Elic Ayomanor",
+    "playerID": "4429007",
+    "playerName": "DeMonte Capehart",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "10",
+    "playerID": "4431353",
+    "playerName": "Xavier Restrepo",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5370,6 +5342,13 @@
   },
   {
     "teamID": "10",
+    "playerID": "4883647",
+    "playerName": "Elic Ayomanor",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "10",
     "playerID": "4688380",
     "playerName": "Cam Ward",
     "injuryStatus": "Active",
@@ -5377,31 +5356,38 @@
   },
   {
     "teamID": "10",
-    "playerID": "4871023",
-    "playerName": "Carnell Tate",
+    "playerID": "3916148",
+    "playerName": "Tony Pollard",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "10",
-    "playerID": "4431437",
-    "playerName": "JC Latham",
+    "playerID": "3120464",
+    "playerName": "John Franklin-Myers",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
   {
     "teamID": "10",
-    "playerID": "4710661",
-    "playerName": "Chandler Zavala",
+    "playerID": "4431437",
+    "playerName": "JC Latham",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "10",
-    "playerID": "4695280",
-    "playerName": "Micah Robinson",
+    "playerID": "4429100",
+    "playerName": "Peter Skoronski",
     "injuryStatus": "Active",
     "playerScore": 1
+  },
+  {
+    "teamID": "10",
+    "playerID": "3915398",
+    "playerName": "Tommy Townsend",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
   },
   {
     "teamID": "10",
@@ -5412,36 +5398,57 @@
   },
   {
     "teamID": "10",
-    "playerID": "4429607",
-    "playerName": "Cor'Dale Flott",
+    "playerID": "4431613",
+    "playerName": "James Williams Sr.",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "10",
+    "playerID": "3916566",
+    "playerName": "K.J. Osborn",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "10",
-    "playerID": "4035663",
-    "playerName": "Terrell Burgess",
+    "playerID": "4240920",
+    "playerName": "Dan Moore Jr.",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "10",
+    "playerID": "4917635",
+    "playerName": "Joshua Williams",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "28",
-    "playerID": "4239694",
-    "playerName": "Amik Robertson",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "4567156",
+    "playerName": "Treylon Burks",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
   },
   {
     "teamID": "28",
-    "playerID": "4361088",
-    "playerName": "Colson Yankoff",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "4683111",
+    "playerName": "Jaden Bradley",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "28",
-    "playerID": "2576736",
-    "playerName": "Lucas Patrick",
+    "playerID": "3930066",
+    "playerName": "Van Jefferson",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "28",
+    "playerID": "2980080",
+    "playerName": "Deatrich Wise Jr.",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -5461,8 +5468,22 @@
   },
   {
     "teamID": "28",
-    "playerID": "4697815",
-    "playerName": "Rachaad White",
+    "playerID": "4239694",
+    "playerName": "Amik Robertson",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "28",
+    "playerID": "3127273",
+    "playerName": "Frankie Luvu",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
+  },
+  {
+    "teamID": "28",
+    "playerID": "4262199",
+    "playerName": "Sam Cosmi",
     "injuryStatus": "Questionable",
     "playerScore": 0.5
   },
@@ -5475,24 +5496,10 @@
   },
   {
     "teamID": "28",
-    "playerID": "4690923",
-    "playerName": "Ben Sinnott",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "28",
-    "playerID": "3930066",
-    "playerName": "Van Jefferson",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "28",
-    "playerID": "4048228",
-    "playerName": "John Bates",
-    "injuryStatus": "Active",
-    "playerScore": 1
+    "playerID": "2976212",
+    "playerName": "Stefon Diggs",
+    "injuryStatus": "Questionable",
+    "playerScore": 0.5
   },
   {
     "teamID": "28",
@@ -5503,29 +5510,43 @@
   },
   {
     "teamID": "28",
-    "playerID": "4567156",
-    "playerName": "Treylon Burks",
+    "playerID": "4697815",
+    "playerName": "Rachaad White",
     "injuryStatus": "Active",
     "playerScore": 1
   },
   {
     "teamID": "28",
-    "playerID": "4262199",
-    "playerName": "Sam Cosmi",
-    "injuryStatus": "Questionable",
-    "playerScore": 0.5
+    "playerID": "3068267",
+    "playerName": "Austin Ekeler",
+    "injuryStatus": "Active",
+    "playerScore": 1
   },
   {
     "teamID": "28",
-    "playerID": "4361577",
-    "playerName": "Dyami Brown",
-    "injuryStatus": "Out",
-    "playerScore": 0
+    "playerID": "4360635",
+    "playerName": "Chig Okonkwo",
+    "injuryStatus": "Active",
+    "playerScore": 1
+  },
+  {
+    "teamID": "28",
+    "playerID": "4360378",
+    "playerName": "Quan Martin",
+    "injuryStatus": "Doubtful",
+    "playerScore": 0.25
   },
   {
     "teamID": "28",
     "playerID": "5081335",
     "playerName": "Drew Stevens",
+    "injuryStatus": "IR",
+    "playerScore": -0.5
+  },
+  {
+    "teamID": "28",
+    "playerID": "4243371",
+    "playerName": "Riley Patterson",
     "injuryStatus": "Active",
     "playerScore": 1
   },
@@ -5566,29 +5587,8 @@
   },
   {
     "teamID": "28",
-    "playerID": "4360635",
-    "playerName": "Chig Okonkwo",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "28",
-    "playerID": "3068267",
-    "playerName": "Austin Ekeler",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "28",
-    "playerID": "2976212",
-    "playerName": "Stefon Diggs",
-    "injuryStatus": "Active",
-    "playerScore": 1
-  },
-  {
-    "teamID": "28",
-    "playerID": "4426348",
-    "playerName": "Jayden Daniels",
+    "playerID": "5081807",
+    "playerName": "Sonny Styles",
     "injuryStatus": "Active",
     "playerScore": 1
   },
